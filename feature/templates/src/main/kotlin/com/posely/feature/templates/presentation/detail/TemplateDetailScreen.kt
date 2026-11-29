@@ -45,8 +45,10 @@ import com.posely.designsystem.image.ImagePlaceholder
 import com.posely.designsystem.image.PhotoImage
 import com.posely.designsystem.image.rememberPoseImage
 import com.posely.designsystem.theme.Posely
+import com.posely.feature.templates.presentation.detail.components.BlockedDialog
 import com.posely.feature.templates.presentation.detail.components.ConsentDialog
 import com.posely.feature.templates.presentation.detail.components.ReportDialog
+import com.posely.feature.templates.presentation.detail.components.SafetyDownloadDialog
 
 @Composable
 fun TemplateDetailScreen(state: TemplateDetailUiState, snackbar: SnackbarHostState, onAction: (TemplateDetailUiAction) -> Unit) {
@@ -69,10 +71,16 @@ fun TemplateDetailScreen(state: TemplateDetailUiState, snackbar: SnackbarHostSta
             } else {
                 PickSection(state, onAction)
             }
-            state.failure?.let { FailureCard(it) }
+            state.failure?.takeUnless { it.isBlock() }?.let { FailureCard(it) }
         }
         SnackbarHost(snackbar, modifier = Modifier.align(Alignment.BottomCenter))
-        if (state.phase == DetailPhase.Generating) GeneratingOverlay()
+        if (state.phase == DetailPhase.Generating && !state.downloadingSafety) GeneratingOverlay()
+        state.failure?.takeIf { it.isBlock() }?.let { kind ->
+            BlockedDialog(kind = kind, onDismiss = { onAction(TemplateDetailUiAction.OnBlockedDismiss) })
+        }
+        if (state.downloadingSafety) {
+            SafetyDownloadDialog(percent = state.safetyPercent, onCancel = { onAction(TemplateDetailUiAction.OnSafetyCancel) })
+        }
         if (state.showConsent) {
             ConsentDialog(onAccept = { onAction(TemplateDetailUiAction.OnConsentAccept) }, onDismiss = { onAction(TemplateDetailUiAction.OnConsentDismiss) })
         }
@@ -130,7 +138,7 @@ private fun ColumnScope.PickSection(state: TemplateDetailUiState, onAction: (Tem
         onClick = { onAction(TemplateDetailUiAction.OnCreateClick) },
         modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp),
     )
-    state.triesLeft?.let {
+    state.triesLeft?.takeIf { state.showTries }?.let {
         Text(stringResource(R.string.template_tries_left, it), style = Posely.type.caption, color = colors.inkMuted, modifier = Modifier.align(Alignment.CenterHorizontally))
     }
 }
@@ -181,7 +189,7 @@ private fun ColumnScope.ResultSection(state: TemplateDetailUiState, onAction: (T
         style = StickerButtonStyle.Surface,
         modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp),
     )
-    state.triesLeft?.let {
+    state.triesLeft?.takeIf { state.showTries }?.let {
         Text(stringResource(R.string.template_tries_left, it), style = Posely.type.caption, color = colors.inkMuted, modifier = Modifier.align(Alignment.CenterHorizontally))
     }
 }
@@ -198,6 +206,8 @@ private fun TemplateImage(template: Template) {
     }
 }
 
+private fun FailureKind.isBlock() = this == FailureKind.BlockedInput || this == FailureKind.BlockedOutput || this == FailureKind.BlockedText
+
 @Composable
 private fun FailureCard(kind: FailureKind) {
     @StringRes val message = when (kind) {
@@ -209,6 +219,7 @@ private fun FailureCard(kind: FailureKind) {
         FailureKind.Unavailable -> R.string.template_failure_unavailable
         FailureKind.NotConfigured -> R.string.template_failure_not_configured
         FailureKind.BadPhoto -> R.string.template_failure_bad_photo
+        FailureKind.SafetyUnavailable -> R.string.template_failure_safety
     }
     StickerCard(modifier = Modifier.fillMaxWidth(), color = Posely.colors.pink) {
         Text(stringResource(message), style = Posely.type.label, color = Posely.colors.onSticker)

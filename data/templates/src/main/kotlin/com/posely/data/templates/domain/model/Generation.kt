@@ -39,3 +39,13 @@ sealed class GenerationFailure(message: String) : Exception(message) {
     /** The photo could not be read from the phone. */
     class BadPhoto : GenerationFailure("bad_photo")
 }
+
+/** Progress of getting the on-device safety check (a one-time download from Google Play). */
+sealed interface SafetyCheckState {
+    data object Ready : SafetyCheckState
+
+    /** [percent] is null until Play reports sizes. */
+    data class Downloading(val percent: Int?) : SafetyCheckState
+
+    data object Failed : SafetyCheckState
+}

@@ -15,6 +15,8 @@ dependencies {
     implementation(libs.kotlinx.serialization.json)
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.config)
+    implementation(libs.litert)
+    implementation(libs.play.asset.delivery)
     implementation(libs.koin.core)
     implementation(libs.koin.annotations)
 }

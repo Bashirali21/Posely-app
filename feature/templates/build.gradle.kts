@@ -13,6 +13,7 @@ dependencies {
     implementation(projects.core.designsystem)
     implementation(projects.data.templates)
     implementation(projects.data.photos)
+    implementation(projects.data.monetization)
     implementation(projects.data.settings)
     implementation(libs.koin.core)
     implementation(libs.koin.annotations)

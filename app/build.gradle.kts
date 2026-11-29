@@ -12,6 +12,7 @@ if (file("google-services.json").exists()) {
 }
 
 android {
+    assetPacks += listOf(":nsfwpack")
     namespace = "com.posely.app"
     compileSdk = 37
 

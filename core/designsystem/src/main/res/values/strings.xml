@@ -194,6 +194,17 @@
     <string name="template_failure_no_tries">You\'re out of free tries for today. Come back tomorrow.</string>
     <string name="template_failure_slow_down">Slow down a little and try again.</string>
     <string name="template_failure_unavailable">The AI is busy right now. Try again soon.</string>
+    <string name="template_blocked_input_title">We can\'t use this photo</string>
+    <string name="template_blocked_input_body">This photo may show something that isn\'t allowed in Posely. Unsafe photos are checked on your phone and are never sent anywhere. Please choose a different photo.</string>
+    <string name="template_blocked_output_title">We couldn\'t make that one</string>
+    <string name="template_blocked_output_body">The result didn\'t pass our safety check, so it was thrown away and no try was used. Try another photo or look.</string>
+    <string name="template_blocked_text_title">That change isn\'t allowed</string>
+    <string name="template_blocked_text_body">Your edit asks for something Posely can\'t make. Try something else.</string>
+    <string name="template_blocked_choose_another">Choose another photo</string>
+    <string name="template_blocked_ok">OK</string>
     <string name="template_failure_not_configured">AI templates are coming soon.</string>
+    <string name="template_failure_safety">We could not get the safety check ready. Check your connection and try again.</string>
+    <string name="template_safety_title">Getting the safety check ready</string>
+    <string name="template_safety_body">One-time download of about 23 MB. Posely checks your photo on your phone before it is sent, so unsafe photos never leave it.</string>
     <string name="template_failure_bad_photo">We couldn\'t read that photo. Try another one.</string>
 </resources>

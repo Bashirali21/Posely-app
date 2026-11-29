@@ -1,7 +1,9 @@
 package com.posely.data.templates.domain.repository
 
+import kotlinx.coroutines.flow.Flow
 import com.posely.data.templates.domain.model.AiConfig
 import com.posely.data.templates.domain.model.GeneratedImage
+import com.posely.data.templates.domain.model.SafetyCheckState
 import com.posely.data.templates.domain.model.ReportReason
 import com.posely.data.templates.domain.model.TemplateCatalog
 import kotlinx.coroutines.flow.StateFlow
@@ -16,6 +18,9 @@ interface TemplateRepository {
 interface GenerationRepository {
     /** Free tries left today on this phone. */
     fun triesLeft(): Int
+
+    /** Gets the on-device safety check ready, reporting download progress. Ends with Ready or Failed. */
+    fun prepareSafetyCheck(): Flow<SafetyCheckState>
 
     /** True once the user accepted the "your photo is sent to an AI service" note. */
     fun hasConsent(): Boolean

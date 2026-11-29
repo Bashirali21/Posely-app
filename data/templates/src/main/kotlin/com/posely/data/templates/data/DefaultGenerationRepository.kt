@@ -1,5 +1,8 @@
 package com.posely.data.templates.data
 
+import com.posely.data.templates.domain.model.SafetyCheckState
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.last
 import android.content.Context
 import android.util.Base64
 import com.posely.core.error.NetworkException
@@ -40,6 +43,7 @@ internal class DefaultGenerationRepository(
     context: Context,
     private val templates: TemplateRepository,
     private val photos: PhotoPreparer,
+    private val nsfw: OnDeviceNsfwDetector,
     private val client: RunwareClient,
 ) : GenerationRepository {
 
@@ -51,6 +55,8 @@ internal class DefaultGenerationRepository(
     override fun giveConsent() {
         prefs.edit().putBoolean(KEY_CONSENT, true).apply()
     }
+
+    override fun prepareSafetyCheck(): Flow<SafetyCheckState> = nsfw.prepare()
 
     override fun triesLeft(): Int {
         val used = prefs.getInt(todayKey(), 0)
@@ -66,6 +72,10 @@ internal class DefaultGenerationRepository(
             if (TextCheck.problem(tweak)) throw GenerationFailure.BlockedText()
             if (triesLeft() <= 0) throw GenerationFailure.NoTriesLeft()
             val jpeg = photos.prepare(photoUri) ?: throw GenerationFailure.BadPhoto()
+            // First safety layer, on the phone: a flagged photo is never uploaded.
+            // If the check model cannot be fetched we do not upload at all.
+            if (nsfw.prepare().last() != SafetyCheckState.Ready) throw GenerationFailure.Unavailable()
+            if (nsfw.isUnsafe(jpeg)) throw GenerationFailure.BlockedInput()
             val references = listOf(
                 "data:image/jpeg;base64," + Base64.encodeToString(jpeg, Base64.NO_WRAP),
                 template.sceneUrl,

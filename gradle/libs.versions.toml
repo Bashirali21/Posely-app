@@ -33,6 +33,7 @@ play-services-ads = "25.4.0"
 ump = "3.2.0"
 firebase-bom = "35.1.0"
 play-review = "2.0.2"
+play-asset-delivery = "2.3.0"
 coil = "3.3.0"
 
 [libraries]
@@ -74,6 +75,7 @@ kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serializa
 
 # ---- Koin ----
 koin-core = { module = "io.insert-koin:koin-core", version.ref = "koin" }
+litert = { module = "com.google.ai.edge.litert:litert", version = "1.4.2" }
 koin-annotations = { module = "io.insert-koin:koin-annotations", version.ref = "koin" }
 koin-core-viewmodel = { module = "io.insert-koin:koin-core-viewmodel", version.ref = "koin" }
 koin-android = { module = "io.insert-koin:koin-android", version.ref = "koin" }
@@ -88,6 +90,7 @@ firebase-config = { module = "com.google.firebase:firebase-config" }
 firebase-analytics = { module = "com.google.firebase:firebase-analytics" }
 coil-compose = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coil" }
 coil-network-okhttp = { module = "io.coil-kt.coil3:coil-network-okhttp", version.ref = "coil" }
+play-asset-delivery = { module = "com.google.android.play:asset-delivery-ktx", version.ref = "play-asset-delivery" }
 play-review = { module = "com.google.android.play:review", version.ref = "play-review" }
 
 # ---- Build logic (compileOnly) ----

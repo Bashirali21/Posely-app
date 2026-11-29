@@ -1,5 +1,8 @@
 package com.posely.feature.templates.presentation.detail
 
+import com.posely.data.monetization.domain.repository.EntitlementRepository
+import com.posely.data.templates.domain.model.SafetyCheckState
+import kotlinx.coroutines.Job
 import com.posely.core.analytics.Analytics
 import com.posely.core.analytics.AnalyticsEvents
 import com.posely.core.mvi.BaseViewModel
@@ -20,6 +23,7 @@ class TemplateDetailViewModel(
     private val templates: TemplateRepository,
     private val generation: GenerationRepository,
     private val photos: PhotoRepository,
+    private val entitlement: EntitlementRepository,
     private val analytics: Analytics,
 ) : BaseViewModel<TemplateDetailUiAction, TemplateDetailUiState, TemplateDetailUiEffect>(
     TemplateDetailUiState(
@@ -31,6 +35,9 @@ class TemplateDetailViewModel(
 
     init {
         analytics.log(AnalyticsEvents.TEMPLATE_DETAIL_VIEW)
+        launchGuarded(onError = {}) {
+            entitlement.getAccessStream().collect { access -> updateState { copy(showTries = !access.isPremium) } }
+        }
     }
 
     override fun onAction(action: TemplateDetailUiAction) {
@@ -64,6 +71,12 @@ class TemplateDetailViewModel(
             }
             TemplateDetailUiAction.OnReportDismiss -> updateState { copy(showReport = false) }
             is TemplateDetailUiAction.OnReportReason -> report(action.reason)
+            TemplateDetailUiAction.OnSafetyCancel -> cancelSafetyDownload()
+            TemplateDetailUiAction.OnBlockedDismiss -> {
+                val wasPhoto = currentState.failure == FailureKind.BlockedInput
+                updateState { copy(failure = null, photoUri = if (wasPhoto) null else photoUri) }
+                if (wasPhoto) sendEffect(TemplateDetailUiEffect.PickPhoto)
+            }
             TemplateDetailUiAction.OnTryAnotherClick -> updateState {
                 copy(phase = DetailPhase.Idle, result = null, generationId = null, savedUri = null, reported = false, failure = null)
             }
@@ -82,18 +95,42 @@ class TemplateDetailViewModel(
         }
     }
 
+    private var generateJob: Job? = null
+
+    /** Waits for the on-device safety check, showing download progress. False when it could not be fetched. */
+    private suspend fun prepareSafetyCheck(): Boolean {
+        var ready = false
+        generation.prepareSafetyCheck().collect { state ->
+            when (state) {
+                is SafetyCheckState.Downloading -> updateState { copy(downloadingSafety = true, safetyPercent = state.percent) }
+                SafetyCheckState.Ready -> { ready = true; updateState { copy(downloadingSafety = false, safetyPercent = null) } }
+                SafetyCheckState.Failed -> updateState { copy(downloadingSafety = false, safetyPercent = null) }
+            }
+        }
+        return ready
+    }
+
+    private fun cancelSafetyDownload() {
+        generateJob?.cancel()
+        updateState { copy(phase = DetailPhase.Idle, downloadingSafety = false, safetyPercent = null) }
+    }
+
     private fun generate() {
         val state = currentState
         val uri = state.photoUri ?: return
         if (state.phase == DetailPhase.Generating) return
-        launchGuarded(
+        generateJob = launchGuarded(
             onError = { error ->
-                updateState { copy(phase = DetailPhase.Idle) }
+                updateState { copy(phase = DetailPhase.Idle, downloadingSafety = false) }
                 emitError(error)
             },
             onStart = { updateState { copy(phase = DetailPhase.Generating, failure = null, reported = false, savedUri = null) } },
         ) {
             try {
+                if (!prepareSafetyCheck()) {
+                    updateState { copy(phase = DetailPhase.Idle, downloadingSafety = false, failure = FailureKind.SafetyUnavailable) }
+                    return@launchGuarded
+                }
                 val image = generation.generate(templateId, uri, state.tweak)
                 analytics.log(AnalyticsEvents.TEMPLATE_GENERATED)
                 updateState {

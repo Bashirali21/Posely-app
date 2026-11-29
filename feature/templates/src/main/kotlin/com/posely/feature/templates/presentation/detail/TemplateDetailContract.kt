@@ -9,7 +9,7 @@ import com.posely.data.templates.domain.model.Template
 enum class DetailPhase { Idle, Generating, Done }
 
 /** Why the last attempt gave no photo; each maps to a plain message. */
-enum class FailureKind { BlockedInput, BlockedOutput, BlockedText, NoTriesLeft, SlowDown, Unavailable, NotConfigured, BadPhoto }
+enum class FailureKind { BlockedInput, BlockedOutput, BlockedText, NoTriesLeft, SlowDown, Unavailable, NotConfigured, BadPhoto, SafetyUnavailable }
 
 class TemplateDetailUiState(
     val template: Template? = null,
@@ -28,6 +28,11 @@ class TemplateDetailUiState(
     val reported: Boolean = false,
     val savedUri: String? = null,
     val isSaving: Boolean = false,
+    /** True while the one-time safety check download runs; [safetyPercent] is null until sizes are known. */
+    val downloadingSafety: Boolean = false,
+    val safetyPercent: Int? = null,
+    /** The "N free tries left" line only makes sense while Pro exists; hidden when everyone has Pro. */
+    val showTries: Boolean = false,
 ) : UiState {
     fun copy(
         template: Template? = this.template,
@@ -44,9 +49,12 @@ class TemplateDetailUiState(
         reported: Boolean = this.reported,
         savedUri: String? = this.savedUri,
         isSaving: Boolean = this.isSaving,
+        downloadingSafety: Boolean = this.downloadingSafety,
+        safetyPercent: Int? = this.safetyPercent,
+        showTries: Boolean = this.showTries,
     ) = TemplateDetailUiState(
         template, aiReady, photoUri, tweak, phase, result, generationId, triesLeft, failure,
-        showConsent, showReport, reported, savedUri, isSaving,
+        showConsent, showReport, reported, savedUri, isSaving, downloadingSafety, safetyPercent, showTries,
     )
 }
 
@@ -64,6 +72,9 @@ sealed interface TemplateDetailUiAction : UiAction {
     data object OnReportDismiss : TemplateDetailUiAction
     data class OnReportReason(val reason: ReportReason) : TemplateDetailUiAction
     data object OnTryAnotherClick : TemplateDetailUiAction
+    data object OnSafetyCancel : TemplateDetailUiAction
+    /** Closes the "blocked" dialog; for a blocked photo it also clears it and opens the picker again. */
+    data object OnBlockedDismiss : TemplateDetailUiAction
 }
 
 sealed interface TemplateDetailUiEffect : UiEffect {

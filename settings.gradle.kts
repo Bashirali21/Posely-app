@@ -20,6 +20,7 @@ dependencyResolutionManagement {
 }
 
 include(":app")
+include(":nsfwpack")
 include(":core:mvi")
 include(":core:error")
 include(":core:analytics")
