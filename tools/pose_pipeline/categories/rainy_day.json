@@ -1,0 +1,341 @@
+{
+  "category": {
+    "id": "rainy_day",
+    "name": "Rainy Day",
+    "color": "#868E96",
+    "season": null,
+    "order": 25,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, outside on a rainy day"
+  },
+  "research": "Pinterest 'rainy day photo ideas' (instagram, at home, men, nature, selfie). Pins: under a clear umbrella, at the rainy window, walking in the rain, puddle reflection.",
+  "poses": [
+    {
+      "id": "rain_umbrella_look",
+      "name": "Umbrella Look",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "umbrella over your shoulder",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look up at the rain",
+          "anchor": "head"
+        },
+        {
+          "text": "free hand out",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Hold a clear umbrella over your shoulder",
+        "Look up at the rain",
+        "Hold your other hand out"
+      ],
+      "prompt": {
+        "action": "holds a clear umbrella over the shoulder, looking up at the rain through it, other hand held out to the drops",
+        "outfit": {
+          "women": "a beige trench coat, black turtleneck"
+        },
+        "scene": "Rainy city street with blurred lights and wet reflections"
+      }
+    },
+    {
+      "id": "rain_window_sit",
+      "name": "Rainy Window",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "cozy"
+      ],
+      "hints": [
+        {
+          "text": "knees up on the window seat",
+          "anchor": "legs"
+        },
+        {
+          "text": "mug in your hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the rain",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the window seat",
+        "Pull your knees up with a mug",
+        "Watch the rain on the glass"
+      ],
+      "prompt": {
+        "action": "sits on a window seat with knees up and a mug in both hands, watching raindrops on the glass",
+        "outfit": {
+          "women": "an oversized grey sweater, fuzzy socks"
+        },
+        "scene": "Cosy room, rain-streaked window, grey daylight"
+      }
+    },
+    {
+      "id": "rain_walk_hood",
+      "name": "Rain Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hood up",
+          "anchor": "head"
+        },
+        {
+          "text": "hands in your pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "splash mid-step",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Pull your hood up",
+        "Hands in your pockets",
+        "Walk through the rain"
+      ],
+      "prompt": {
+        "action": "walks through the rain with the hood up and hands in pockets, mid-step splashing a puddle",
+        "outfit": {
+          "women": "a yellow rain jacket, black jeans, black boots"
+        },
+        "scene": "Wet cobblestone street in the rain, reflections everywhere"
+      }
+    },
+    {
+      "id": "rain_puddle_reflection",
+      "name": "Puddle Reflection",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "stand at the puddle's edge",
+          "anchor": "feet"
+        },
+        {
+          "text": "umbrella up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look down at the water",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand at the edge of a big puddle",
+        "Hold your umbrella up",
+        "Look down at your reflection"
+      ],
+      "prompt": {
+        "action": "stands at the edge of a large puddle holding a black umbrella, looking down at the reflection in the water",
+        "outfit": {
+          "women": "a long black coat, red scarf, black boots"
+        },
+        "scene": "Rainy city square at dusk, the person reflected in a big puddle"
+      }
+    },
+    {
+      "id": "rain_m_umbrella_walk",
+      "name": "Umbrella Walk",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "black umbrella up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "other hand in your pocket",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "look ahead",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold a big black umbrella",
+        "Other hand in your pocket",
+        "Walk and look ahead"
+      ],
+      "prompt": {
+        "action": "walks down a rainy street holding a big black umbrella, other hand in a coat pocket, looking ahead",
+        "outfit": {
+          "men": "a long navy coat, black turtleneck, black trousers, boots"
+        },
+        "scene": "Rainy city street at dusk with wet reflections"
+      }
+    },
+    {
+      "id": "rain_m_doorway_wait",
+      "name": "Doorway Wait",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "lean in the doorway",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "look up at the rain",
+          "anchor": "head"
+        },
+        {
+          "text": "arms crossed",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Lean in a doorway out of the rain",
+        "Cross your arms",
+        "Look up at the sky"
+      ],
+      "prompt": {
+        "action": "leans in a sheltered doorway with arms crossed, looking up at the rain falling outside",
+        "outfit": {
+          "men": "a beige trench coat, grey hoodie, dark jeans"
+        },
+        "scene": "Old brick doorway on a rainy street"
+      }
+    },
+    {
+      "id": "rain_m_cafe_window",
+      "name": "Window Watch",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "cozy"
+      ],
+      "hints": [
+        {
+          "text": "coffee in your hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look out at the rain",
+          "anchor": "head"
+        },
+        {
+          "text": "elbow on the table",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Sit by a rainy café window",
+        "Hold your coffee",
+        "Watch the rain outside"
+      ],
+      "prompt": {
+        "action": "sits by a café window streaked with rain, holding a coffee, watching the rain outside",
+        "outfit": {
+          "men": "a dark green knit sweater"
+        },
+        "scene": "Café interior, rain on the glass, blurred street lights"
+      }
+    },
+    {
+      "id": "rain_m_soaked_laugh",
+      "name": "Caught in the Rain",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hands up to the rain",
+          "anchor": "hands"
+        },
+        {
+          "text": "laugh",
+          "anchor": "head"
+        },
+        {
+          "text": "wet hair",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Step into the rain",
+        "Hold your hands up",
+        "Laugh as you get wet"
+      ],
+      "prompt": {
+        "action": "stands in the rain with hands up, laughing, hair and shirt getting wet",
+        "outfit": {
+          "men": "a white tee"
+        },
+        "scene": "Rainy park with green trees, raindrops visible"
+      }
+    }
+  ]
+}

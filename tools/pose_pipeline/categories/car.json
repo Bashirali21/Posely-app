@@ -1,0 +1,349 @@
+{
+  "category": {
+    "id": "car",
+    "name": "Car",
+    "color": "#FF5D73",
+    "season": null,
+    "order": 8,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, next to a car"
+  },
+  "research": "Pinterest 'car photo poses aesthetic': in the driver's seat with an arm on the wheel, sitting sideways in an open door with feet on the ground, leaning on the car with the phone covering the face.",
+  "poses": [
+    {
+      "id": "car_driver_seat",
+      "name": "Driver Seat",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "hand on the wheel",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look out the window",
+          "anchor": "head"
+        },
+        {
+          "text": "lean back",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Sit in the driver's seat",
+        "Rest one hand on top of the wheel",
+        "Lean back and look out of the window"
+      ],
+      "prompt": {
+        "action": "sits in the driver's seat of a car, one hand resting on top of the steering wheel, leaning back and looking out of the side window",
+        "outfit": {
+          "women": "a black puffer jacket, white tee, silver hoops",
+          "men": "a black puffer jacket, white tee, silver watch"
+        },
+        "scene": "Inside a car at night, city lights through the windows, black and white photo"
+      }
+    },
+    {
+      "id": "car_open_door",
+      "name": "Open Door Sit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "sit sideways in the door",
+          "anchor": "hips"
+        },
+        {
+          "text": "feet on the ground",
+          "anchor": "feet"
+        },
+        {
+          "text": "phone in your hands",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Open the car door and sit sideways",
+        "Put your feet out on the ground",
+        "Look down at your phone"
+      ],
+      "prompt": {
+        "action": "sits sideways in the open driver's door of a car with feet out on the ground, looking down at a phone",
+        "outfit": {
+          "women": "a white ribbed tank, light baggy jeans, white sneakers",
+          "men": "a white tee, light baggy jeans, white sneakers"
+        },
+        "scene": "Black SUV parked under palm trees at night, interior light on"
+      }
+    },
+    {
+      "id": "car_hood_lean",
+      "name": "Car Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "no-face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "lean on the car",
+          "anchor": "hips"
+        },
+        {
+          "text": "phone covers your face",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "cross your ankles",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Lean back against the side of the car",
+        "Hold your phone up in front of your face",
+        "Cross your ankles"
+      ],
+      "prompt": {
+        "action": "leans back against the side of a white sports car, phone held up in front of the face hiding it, ankles crossed",
+        "outfit": {
+          "women": "an olive bomber jacket, black jeans, white sneakers",
+          "men": "an olive bomber jacket, black jeans, white sneakers"
+        },
+        "scene": "Empty parking lot at night under bright street lamps"
+      }
+    },
+    {
+      "id": "car_window_out",
+      "name": "Window Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "medium",
+      "tags": [
+        "sitting",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "arm out of the window",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "chin on your arm",
+          "anchor": "head"
+        },
+        {
+          "text": "smile at the camera",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Sit in the passenger seat",
+        "Rest your arm on the open window",
+        "Put your chin on your arm and smile"
+      ],
+      "prompt": {
+        "action": "sits in the passenger seat with the window down, one arm resting on the door frame and the chin on the arm, smiling at the camera from outside",
+        "outfit": {
+          "women": "a red cardigan, sunglasses pushed up on the head",
+          "men": "a red overshirt, sunglasses pushed up on the head"
+        },
+        "scene": "Vintage car on a sunny coastal road, blue sky"
+      }
+    },
+    {
+      "id": "car_driver_seat_m",
+      "name": "Driver Seat",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "hand on the wheel",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look out the window",
+          "anchor": "head"
+        },
+        {
+          "text": "lean back",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Sit in the driver's seat",
+        "Rest one hand on top of the wheel",
+        "Lean back and look out of the window"
+      ],
+      "prompt": {
+        "action": "sits in the driver's seat of a car, one hand resting on top of the steering wheel, leaning back and looking out of the side window",
+        "outfit": {
+          "women": "a black puffer jacket, white tee, silver hoops",
+          "men": "a black puffer jacket, white tee, silver watch"
+        },
+        "scene": "Inside a car at night, city lights through the windows, black and white photo"
+      }
+    },
+    {
+      "id": "car_open_door_m",
+      "name": "Open Door Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "sit sideways in the door",
+          "anchor": "hips"
+        },
+        {
+          "text": "feet on the ground",
+          "anchor": "feet"
+        },
+        {
+          "text": "phone in your hands",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Open the car door and sit sideways",
+        "Put your feet out on the ground",
+        "Look down at your phone"
+      ],
+      "prompt": {
+        "action": "sits sideways in the open driver's door of a car with feet out on the ground, looking down at a phone",
+        "outfit": {
+          "women": "a white ribbed tank, light baggy jeans, white sneakers",
+          "men": "a white tee, light baggy jeans, white sneakers"
+        },
+        "scene": "Black SUV parked under palm trees at night, interior light on"
+      }
+    },
+    {
+      "id": "car_hood_lean_m",
+      "name": "Car Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "no-face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "lean on the car",
+          "anchor": "hips"
+        },
+        {
+          "text": "phone covers your face",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "cross your ankles",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Lean back against the side of the car",
+        "Hold your phone up in front of your face",
+        "Cross your ankles"
+      ],
+      "prompt": {
+        "action": "leans back against the side of a white sports car, phone held up in front of the face hiding it, ankles crossed",
+        "outfit": {
+          "women": "an olive bomber jacket, black jeans, white sneakers",
+          "men": "an olive bomber jacket, black jeans, white sneakers"
+        },
+        "scene": "Empty parking lot at night under bright street lamps"
+      }
+    },
+    {
+      "id": "car_window_out_m",
+      "name": "Window Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "medium",
+      "tags": [
+        "sitting",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "arm out of the window",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "chin on your arm",
+          "anchor": "head"
+        },
+        {
+          "text": "smile at the camera",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Sit in the passenger seat",
+        "Rest your arm on the open window",
+        "Put your chin on your arm and smile"
+      ],
+      "prompt": {
+        "action": "sits in the passenger seat with the window down, one arm resting on the door frame and the chin on the arm, smiling at the camera from outside",
+        "outfit": {
+          "women": "a red cardigan, sunglasses pushed up on the head",
+          "men": "a red overshirt, sunglasses pushed up on the head"
+        },
+        "scene": "Vintage car on a sunny coastal road, blue sky"
+      }
+    }
+  ]
+}

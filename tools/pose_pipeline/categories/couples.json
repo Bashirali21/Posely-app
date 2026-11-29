@@ -1,0 +1,169 @@
+{
+  "category": {
+    "id": "couples",
+    "name": "Couples",
+    "color": "#FF6FAE",
+    "season": null,
+    "order": 13,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, of a couple"
+  },
+  "research": "Pinterest 'couple photo poses aesthetic': forehead or temple kiss in a field, back hug selfie, arm over the shoulder selfie, shadow silhouettes. 'Ideas hide face' is a top refinement.",
+  "poses": [
+    {
+      "id": "couple_temple_kiss",
+      "name": "Temple Kiss",
+      "genders": [
+        "couple"
+      ],
+      "type": "couple",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "kiss on the temple",
+          "anchor": "head"
+        },
+        {
+          "text": "arms around each other",
+          "anchor": "hands"
+        },
+        {
+          "text": "stand close",
+          "anchor": "hips"
+        }
+      ],
+      "steps": [
+        "Stand close side by side",
+        "Put your arms around each other",
+        "One kisses the other's temple"
+      ],
+      "prompt": {
+        "action": "stand close together in a field, arms around each other, he kisses her temple and she smiles with eyes closed",
+        "outfit": "she wears a sage top and white jeans, he wears a white tee and blue jeans",
+        "scene": "Green hills and mountains behind, golden hour"
+      }
+    },
+    {
+      "id": "couple_back_hug",
+      "name": "Back Hug",
+      "genders": [
+        "couple"
+      ],
+      "type": "couple",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "cozy"
+      ],
+      "hints": [
+        {
+          "text": "hug from behind",
+          "anchor": "hands"
+        },
+        {
+          "text": "chin on the shoulder",
+          "anchor": "head"
+        },
+        {
+          "text": "lean back into him",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "One stands behind and hugs the other",
+        "Rest your chin on their shoulder",
+        "Both smile at the camera"
+      ],
+      "prompt": {
+        "action": "he hugs her from behind with his chin on her shoulder, both smiling at the camera",
+        "outfit": "both wear black hoodies",
+        "scene": "Park with trees and a blue sky"
+      }
+    },
+    {
+      "id": "couple_walk_hands",
+      "name": "Hand-in-Hand Walk",
+      "genders": [
+        "couple"
+      ],
+      "type": "couple",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "no-face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hold hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "walk away together",
+          "anchor": "legs"
+        },
+        {
+          "text": "look at each other",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold hands",
+        "Walk away from the camera together",
+        "Turn to look at each other"
+      ],
+      "prompt": {
+        "action": "walk away from the camera holding hands, turning to look at each other and laughing",
+        "outfit": "she wears a beige trench coat and jeans, he wears a navy coat and jeans",
+        "scene": "Autumn city street with golden leaves"
+      }
+    },
+    {
+      "id": "couple_forehead_touch",
+      "name": "Forehead Touch",
+      "genders": [
+        "couple"
+      ],
+      "type": "couple",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "foreheads together",
+          "anchor": "head"
+        },
+        {
+          "text": "hands on the face",
+          "anchor": "hands"
+        },
+        {
+          "text": "eyes closed",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Stand face to face",
+        "Touch foreheads",
+        "Close your eyes and smile"
+      ],
+      "prompt": {
+        "action": "stand face to face with foreheads touching, her hands on his cheeks, both eyes closed, smiling",
+        "outfit": "she wears a white sundress, he wears a light-blue linen shirt",
+        "scene": "Beach at sunset, soft pink sky"
+      }
+    }
+  ]
+}

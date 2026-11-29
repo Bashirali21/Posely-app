@@ -1,0 +1,341 @@
+{
+  "category": {
+    "id": "concert",
+    "name": "Concert & Festival",
+    "color": "#E64980",
+    "season": null,
+    "order": 21,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a music festival"
+  },
+  "research": "Pinterest 'concert photo ideas' (men, instagram, aesthetic, couple, outside, group, standing). Pins: hand up to the stage lights, in the crowd, festival field outfits.",
+  "poses": [
+    {
+      "id": "concert_hand_up",
+      "name": "Hand Up",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "no-face",
+        "night"
+      ],
+      "hints": [
+        {
+          "text": "hand up to the stage",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "back to the camera",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "head tilted up",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Face the stage, back to the camera",
+        "Raise one hand up high",
+        "Tilt your head up to the lights"
+      ],
+      "prompt": {
+        "action": "raises her right arm straight up above her head with the hand open toward the stage, seen from behind and slightly to the side a few steps back, her raised arm and the lit stage both clearly in the photo, head tilted up",
+        "outfit": {
+          "women": "a black band tee, silver rings"
+        },
+        "scene": "Big outdoor concert at night, bright stage lights, smoke and a cheering crowd around her"
+      }
+    },
+    {
+      "id": "festival_field_walk",
+      "name": "Festival Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "wristband up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "walk and laugh",
+          "anchor": "legs"
+        },
+        {
+          "text": "sunglasses on",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk through the festival field",
+        "Hold up your wristband hand",
+        "Laugh mid-step"
+      ],
+      "prompt": {
+        "action": "walks through a festival field laughing, one hand raised showing a wristband, sunglasses on",
+        "outfit": {
+          "women": "a crochet top, denim shorts, cowboy boots"
+        },
+        "scene": "Summer music festival with a ferris wheel and crowds in the background"
+      }
+    },
+    {
+      "id": "concert_shoulders",
+      "name": "On Shoulders",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "sitting",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "arms up",
+          "anchor": "hands"
+        },
+        {
+          "text": "sit on shoulders",
+          "anchor": "hips"
+        },
+        {
+          "text": "cheer",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on a friend's shoulders",
+        "Throw both arms up",
+        "Cheer at the stage"
+      ],
+      "prompt": {
+        "action": "sits on a friend's shoulders in a festival crowd with both arms up, cheering",
+        "outfit": {
+          "women": "a white tank top, denim shorts, glitter on the cheeks"
+        },
+        "scene": "Festival crowd at sunset in front of a big outdoor stage"
+      }
+    },
+    {
+      "id": "festival_grass_sit",
+      "name": "Grass Break",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "lean back on your hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "knees up",
+          "anchor": "legs"
+        },
+        {
+          "text": "drink beside you",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the grass",
+        "Lean back on your hands",
+        "Pull your knees up and relax"
+      ],
+      "prompt": {
+        "action": "sits on the grass at a festival leaning back on both hands with knees up, a drink beside, relaxed smile",
+        "outfit": {
+          "women": "a floral mini dress, white sneakers"
+        },
+        "scene": "Festival lawn with flags and stages in the distance, golden hour"
+      }
+    },
+    {
+      "id": "concert_m_crowd_jump",
+      "name": "Crowd Jump",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "jumping",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "jump with the crowd",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "fist up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "shout along",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Jump with the crowd",
+        "Throw one fist up",
+        "Sing along"
+      ],
+      "prompt": {
+        "action": "jumps in a concert crowd with one fist in the air, singing along, stage lights behind",
+        "outfit": {
+          "men": "a black band tee"
+        },
+        "scene": "Concert crowd with bright stage lights and smoke"
+      }
+    },
+    {
+      "id": "festival_m_hat_tip",
+      "name": "Hat Tip",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "hand on your hat",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "other hand in your pocket",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold the brim of your hat",
+        "Other hand in your pocket",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "stands in a festival field holding the brim of a bucket hat, other hand in a pocket, looking at the camera",
+        "outfit": {
+          "men": "an open patterned shirt, white tank, denim shorts, boots"
+        },
+        "scene": "Summer festival with a ferris wheel behind, golden hour"
+      }
+    },
+    {
+      "id": "festival_m_wristband",
+      "name": "Wristband Shot",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "show your wristband",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "big smile",
+          "anchor": "head"
+        },
+        {
+          "text": "drink in your other hand",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Raise your wristband to the camera",
+        "Hold a drink in your other hand",
+        "Smile big"
+      ],
+      "prompt": {
+        "action": "raises a festival wristband toward the camera, holding a drink in the other hand, smiling big",
+        "outfit": {
+          "men": "a white tee, sunglasses on the head"
+        },
+        "scene": "Festival crowd and stages at sunset"
+      }
+    },
+    {
+      "id": "festival_m_fence_lean",
+      "name": "Fence Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "lean on the fence",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "cross your ankles",
+          "anchor": "feet"
+        },
+        {
+          "text": "look away",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean back on the barrier",
+        "Cross your ankles",
+        "Look off to the side"
+      ],
+      "prompt": {
+        "action": "leans back on a festival barrier fence with ankles crossed, looking off to the side",
+        "outfit": {
+          "men": "a black tee, cargo shorts, white sneakers"
+        },
+        "scene": "Festival grounds with flags and tents"
+      }
+    }
+  ]
+}

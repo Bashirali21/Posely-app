@@ -1,0 +1,349 @@
+{
+  "category": {
+    "id": "gym",
+    "name": "Gym",
+    "color": "#B8F35A",
+    "season": null,
+    "order": 12,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a gym"
+  },
+  "research": "Pinterest 'gym photo poses': mirror selfie flexing a bicep, sitting on a bench with elbows on knees and phone covering the face, side-profile flex, post-workout sitting on the floor.",
+  "poses": [
+    {
+      "id": "gym_mirror_flex",
+      "name": "Mirror Flex",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "no-face",
+        "mirror"
+      ],
+      "hints": [
+        {
+          "text": "flex one arm",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "phone over your face",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "shoulders back",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Stand at the gym mirror",
+        "Hold the phone over your face",
+        "Flex your other arm"
+      ],
+      "prompt": {
+        "action": "takes a gym mirror selfie, phone held in front of the face hiding it, flexing the other arm's bicep",
+        "outfit": {
+          "women": "a black sports bra, high-waisted grey leggings",
+          "men": "a fitted grey tee, black shorts"
+        },
+        "scene": "Gym mirror, dumbbell racks behind, dark moody gym lighting"
+      }
+    },
+    {
+      "id": "gym_bench_sit",
+      "name": "Bench Rest",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "no-face",
+        "mirror"
+      ],
+      "hints": [
+        {
+          "text": "elbows on your knees",
+          "anchor": "hands"
+        },
+        {
+          "text": "phone covers your face",
+          "anchor": "head"
+        },
+        {
+          "text": "feet wide",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Sit on a bench facing the mirror",
+        "Rest your elbows on your knees",
+        "Hold your phone in front of your face"
+      ],
+      "prompt": {
+        "action": "sits on a gym bench facing a mirror, elbows on knees, holding the phone in front of the face, feet wide apart",
+        "outfit": {
+          "women": "a black tank top, black cap, beige joggers, white sneakers",
+          "men": "a black tank top, black cap, beige joggers, white sneakers"
+        },
+        "scene": "Dark gym with machines and a wall mirror, warm overhead light"
+      }
+    },
+    {
+      "id": "gym_side_profile",
+      "name": "Side Profile",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "mirror"
+      ],
+      "hints": [
+        {
+          "text": "turn sideways",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "hand on your hip",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "phone at chest height",
+          "anchor": "rightHand"
+        }
+      ],
+      "steps": [
+        "Turn sideways to the mirror",
+        "Put one hand on your hip",
+        "Hold the phone at chest height"
+      ],
+      "prompt": {
+        "action": "stands side-on to a gym mirror, one hand on the hip, phone held at chest height, face visible looking at the screen",
+        "outfit": {
+          "women": "a matching sage-green sports bra and leggings, white sneakers",
+          "men": "a black stringer tank, black shorts, white sneakers"
+        },
+        "scene": "Gym with a big mirror and racks of weights, bright lights"
+      }
+    },
+    {
+      "id": "gym_floor_rest",
+      "name": "Floor Rest",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "lean back on your hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "knees up",
+          "anchor": "legs"
+        },
+        {
+          "text": "catch your breath",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the gym floor after your workout",
+        "Lean back on your hands",
+        "Look up and catch your breath"
+      ],
+      "prompt": {
+        "action": "sits on the gym floor after a workout, leaning back on both hands with knees up, a water bottle beside, looking up, slightly sweaty",
+        "outfit": {
+          "women": "a white sports bra, black biker shorts, white sneakers",
+          "men": "a sweaty grey tee, black shorts, white sneakers"
+        },
+        "scene": "Gym floor with rubber mats, a kettlebell nearby, big windows"
+      }
+    },
+    {
+      "id": "gym_mirror_flex_m",
+      "name": "Mirror Flex",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "no-face",
+        "mirror"
+      ],
+      "hints": [
+        {
+          "text": "flex one arm",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "phone over your face",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "shoulders back",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Stand at the gym mirror",
+        "Hold the phone over your face",
+        "Flex your other arm"
+      ],
+      "prompt": {
+        "action": "takes a gym mirror selfie, phone held in front of the face hiding it, flexing the other arm's bicep",
+        "outfit": {
+          "women": "a black sports bra, high-waisted grey leggings",
+          "men": "a fitted grey tee, black shorts"
+        },
+        "scene": "Gym mirror, dumbbell racks behind, dark moody gym lighting"
+      }
+    },
+    {
+      "id": "gym_bench_sit_m",
+      "name": "Bench Rest",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "no-face",
+        "mirror"
+      ],
+      "hints": [
+        {
+          "text": "elbows on your knees",
+          "anchor": "hands"
+        },
+        {
+          "text": "phone covers your face",
+          "anchor": "head"
+        },
+        {
+          "text": "feet wide",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Sit on a bench facing the mirror",
+        "Rest your elbows on your knees",
+        "Hold your phone in front of your face"
+      ],
+      "prompt": {
+        "action": "sits on a gym bench facing a mirror, elbows on knees, holding the phone in front of the face, feet wide apart",
+        "outfit": {
+          "women": "a black tank top, black cap, beige joggers, white sneakers",
+          "men": "a black tank top, black cap, beige joggers, white sneakers"
+        },
+        "scene": "Dark gym with machines and a wall mirror, warm overhead light"
+      }
+    },
+    {
+      "id": "gym_side_profile_m",
+      "name": "Side Profile",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "mirror"
+      ],
+      "hints": [
+        {
+          "text": "turn sideways",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "hand on your hip",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "phone at chest height",
+          "anchor": "rightHand"
+        }
+      ],
+      "steps": [
+        "Turn sideways to the mirror",
+        "Put one hand on your hip",
+        "Hold the phone at chest height"
+      ],
+      "prompt": {
+        "action": "stands side-on to a gym mirror, one hand on the hip, phone held at chest height, face visible looking at the screen",
+        "outfit": {
+          "women": "a matching sage-green sports bra and leggings, white sneakers",
+          "men": "a black stringer tank, black shorts, white sneakers"
+        },
+        "scene": "Gym with a big mirror and racks of weights, bright lights"
+      }
+    },
+    {
+      "id": "gym_floor_rest_m",
+      "name": "Floor Rest",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "lean back on your hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "knees up",
+          "anchor": "legs"
+        },
+        {
+          "text": "catch your breath",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the gym floor after your workout",
+        "Lean back on your hands",
+        "Look up and catch your breath"
+      ],
+      "prompt": {
+        "action": "sits on the gym floor after a workout, leaning back on both hands with knees up, a water bottle beside, looking up, slightly sweaty",
+        "outfit": {
+          "women": "a white sports bra, black biker shorts, white sneakers",
+          "men": "a sweaty grey tee, black shorts, white sneakers"
+        },
+        "scene": "Gym floor with rubber mats, a kettlebell nearby, big windows"
+      }
+    }
+  ]
+}

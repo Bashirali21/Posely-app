@@ -1,0 +1,169 @@
+{
+  "category": {
+    "id": "friends",
+    "name": "Friends",
+    "color": "#FFB347",
+    "season": null,
+    "order": 14,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, of a group of friends"
+  },
+  "research": "Pinterest 'friends photo poses group': power pose with arms up in a V, lying in the grass heads together shot from above, sitting close on steps, jumping together.",
+  "poses": [
+    {
+      "id": "friends_power_pose",
+      "name": "Power Pose",
+      "genders": [
+        "group_mix"
+      ],
+      "type": "group",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "arms up",
+          "anchor": "hands"
+        },
+        {
+          "text": "big smiles",
+          "anchor": "head"
+        },
+        {
+          "text": "stand in a V",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand in a V shape",
+        "Middle person in front",
+        "Everyone throws their arms up"
+      ],
+      "prompt": {
+        "action": "stand in a V shape with the middle friend in front, everyone throwing their arms up and laughing",
+        "outfit": "casual mix of jeans, white tees, and sunglasses",
+        "scene": "Sunny street with a white wall behind"
+      }
+    },
+    {
+      "id": "friends_grass_circle",
+      "name": "Grass Circle",
+      "genders": [
+        "group_mix"
+      ],
+      "type": "group",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "lying",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "heads together",
+          "anchor": "head"
+        },
+        {
+          "text": "peace signs up",
+          "anchor": "hands"
+        },
+        {
+          "text": "lie in a circle",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Lie on your backs in a circle",
+        "Put your heads together in the middle",
+        "Make peace signs at the camera above"
+      ],
+      "prompt": {
+        "action": "lie on their backs in the grass with heads together in a circle, making peace signs, photographed from directly above",
+        "outfit": "colourful casual tees and shirts",
+        "scene": "Green lawn in sunshine"
+      }
+    },
+    {
+      "id": "friends_steps_sit",
+      "name": "Steps Squad",
+      "genders": [
+        "group_mix"
+      ],
+      "type": "group",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "sit on different steps",
+          "anchor": "legs"
+        },
+        {
+          "text": "lean on each other",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on different steps",
+        "Lean on each other",
+        "Everyone looks at the camera"
+      ],
+      "prompt": {
+        "action": "sit together on different stone steps, leaning on each other's shoulders, looking at the camera and smiling",
+        "outfit": "denim jackets, black jeans, white sneakers",
+        "scene": "Wide stone steps outside a city building"
+      }
+    },
+    {
+      "id": "friends_jump",
+      "name": "Jump Shot",
+      "genders": [
+        "group_mix"
+      ],
+      "type": "group",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "jumping",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "jump together",
+          "anchor": "legs"
+        },
+        {
+          "text": "arms in the air",
+          "anchor": "hands"
+        },
+        {
+          "text": "laugh",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Count to three",
+        "Everyone jumps at the same time",
+        "Throw your arms up"
+      ],
+      "prompt": {
+        "action": "jump in the air at the same time, arms up, laughing",
+        "outfit": "summer outfits, shorts and tees",
+        "scene": "Beach with blue sky"
+      }
+    }
+  ]
+}

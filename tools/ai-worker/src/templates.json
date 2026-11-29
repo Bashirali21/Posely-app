@@ -1,0 +1,336 @@
+{
+ "version": 1,
+ "scene_base_url": "https://posely-poses.pages.dev/templates/",
+ "categories": [
+  {
+   "id": "time_travel",
+   "title": "Time Travel",
+   "templates": [
+    {
+     "id": "tt_80s_studio_m",
+     "name": "80s studio",
+     "gender": "m",
+     "scene": "time_travel/tt_80s_studio_m.jpg"
+    },
+    {
+     "id": "tt_70s_disco_m",
+     "name": "70s disco",
+     "gender": "m",
+     "scene": "time_travel/tt_70s_disco_m.jpg"
+    },
+    {
+     "id": "tt_90s_yearbook_m",
+     "name": "90s yearbook",
+     "gender": "m",
+     "scene": "time_travel/tt_90s_yearbook_m.jpg"
+    },
+    {
+     "id": "tt_1912_liner_m",
+     "name": "1912 liner",
+     "gender": "m",
+     "scene": "time_travel/tt_1912_liner_m.jpg"
+    },
+    {
+     "id": "tt_50s_diner_m",
+     "name": "50s diner",
+     "gender": "m",
+     "scene": "time_travel/tt_50s_diner_m.jpg"
+    },
+    {
+     "id": "tt_80s_mall_w",
+     "name": "80s mall",
+     "gender": "w",
+     "scene": "time_travel/tt_80s_mall_w.jpg"
+    },
+    {
+     "id": "tt_60s_mod_w",
+     "name": "60s mod",
+     "gender": "w",
+     "scene": "time_travel/tt_60s_mod_w.jpg"
+    },
+    {
+     "id": "tt_90s_flash_w",
+     "name": "90s flash",
+     "gender": "w",
+     "scene": "time_travel/tt_90s_flash_w.jpg"
+    },
+    {
+     "id": "tt_20s_flapper_w",
+     "name": "20s flapper",
+     "gender": "w",
+     "scene": "time_travel/tt_20s_flapper_w.jpg"
+    },
+    {
+     "id": "tt_y2k_digicam_w",
+     "name": "Y2k digicam",
+     "gender": "w",
+     "scene": "time_travel/tt_y2k_digicam_w.jpg"
+    }
+   ]
+  },
+  {
+   "id": "collectibles",
+   "title": "Collectibles",
+   "templates": [
+    {
+     "id": "co_toy_box_m",
+     "name": "Toy box",
+     "gender": "m",
+     "scene": "collectibles/co_toy_box_m.jpg"
+    },
+    {
+     "id": "co_3d_animated_m",
+     "name": "3d animated",
+     "gender": "m",
+     "scene": "collectibles/co_3d_animated_m.jpg"
+    },
+    {
+     "id": "co_trading_card_m",
+     "name": "Trading card",
+     "gender": "m",
+     "scene": "collectibles/co_trading_card_m.jpg"
+    },
+    {
+     "id": "co_comic_cover_m",
+     "name": "Comic cover",
+     "gender": "m",
+     "scene": "collectibles/co_comic_cover_m.jpg"
+    },
+    {
+     "id": "co_caricature_m",
+     "name": "Caricature",
+     "gender": "m",
+     "scene": "collectibles/co_caricature_m.jpg"
+    },
+    {
+     "id": "co_fashion_doll_w",
+     "name": "Fashion doll",
+     "gender": "w",
+     "scene": "collectibles/co_fashion_doll_w.jpg"
+    },
+    {
+     "id": "co_anime_w",
+     "name": "Anime",
+     "gender": "w",
+     "scene": "collectibles/co_anime_w.jpg"
+    },
+    {
+     "id": "co_sticker_sheet_w",
+     "name": "Sticker sheet",
+     "gender": "w",
+     "scene": "collectibles/co_sticker_sheet_w.jpg"
+    },
+    {
+     "id": "co_pop_art_w",
+     "name": "Pop art",
+     "gender": "w",
+     "scene": "collectibles/co_pop_art_w.jpg"
+    },
+    {
+     "id": "co_vinyl_figure_w",
+     "name": "Vinyl figure",
+     "gender": "w",
+     "scene": "collectibles/co_vinyl_figure_w.jpg"
+    }
+   ]
+  },
+  {
+   "id": "lofi_film",
+   "title": "Lo-fi and Film",
+   "templates": [
+    {
+     "id": "lf_35mm_park_m",
+     "name": "35mm park",
+     "gender": "m",
+     "scene": "lofi_film/lf_35mm_park_m.jpg"
+    },
+    {
+     "id": "lf_mirror_flash_m",
+     "name": "Mirror flash",
+     "gender": "m",
+     "scene": "lofi_film/lf_mirror_flash_m.jpg"
+    },
+    {
+     "id": "lf_ultrawide_m",
+     "name": "Ultrawide",
+     "gender": "m",
+     "scene": "lofi_film/lf_ultrawide_m.jpg"
+    },
+    {
+     "id": "lf_blurry_m",
+     "name": "Blurry",
+     "gender": "m",
+     "scene": "lofi_film/lf_blurry_m.jpg"
+    },
+    {
+     "id": "lf_polaroid_m",
+     "name": "Polaroid",
+     "gender": "m",
+     "scene": "lofi_film/lf_polaroid_m.jpg"
+    },
+    {
+     "id": "lf_window_light_w",
+     "name": "Window light",
+     "gender": "w",
+     "scene": "lofi_film/lf_window_light_w.jpg"
+    },
+    {
+     "id": "lf_party_flash_w",
+     "name": "Party flash",
+     "gender": "w",
+     "scene": "lofi_film/lf_party_flash_w.jpg"
+    },
+    {
+     "id": "lf_scrapbook_w",
+     "name": "Scrapbook",
+     "gender": "w",
+     "scene": "lofi_film/lf_scrapbook_w.jpg"
+    },
+    {
+     "id": "lf_disposable_beach_w",
+     "name": "Disposable beach",
+     "gender": "w",
+     "scene": "lofi_film/lf_disposable_beach_w.jpg"
+    },
+    {
+     "id": "lf_notes_candid_w",
+     "name": "Notes candid",
+     "gender": "w",
+     "scene": "lofi_film/lf_notes_candid_w.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cinematic",
+   "title": "Cinematic",
+   "templates": [
+    {
+     "id": "ci_noir_m",
+     "name": "Noir",
+     "gender": "m",
+     "scene": "cinematic/ci_noir_m.jpg"
+    },
+    {
+     "id": "ci_western_m",
+     "name": "Western",
+     "gender": "m",
+     "scene": "cinematic/ci_western_m.jpg"
+    },
+    {
+     "id": "ci_spy_tuxedo_m",
+     "name": "Spy tuxedo",
+     "gender": "m",
+     "scene": "cinematic/ci_spy_tuxedo_m.jpg"
+    },
+    {
+     "id": "ci_space_m",
+     "name": "Space",
+     "gender": "m",
+     "scene": "cinematic/ci_space_m.jpg"
+    },
+    {
+     "id": "ci_neon_rain_m",
+     "name": "Neon rain",
+     "gender": "m",
+     "scene": "cinematic/ci_neon_rain_m.jpg"
+    },
+    {
+     "id": "ci_romance_rain_w",
+     "name": "Romance rain",
+     "gender": "w",
+     "scene": "cinematic/ci_romance_rain_w.jpg"
+    },
+    {
+     "id": "ci_scifi_hero_w",
+     "name": "Scifi hero",
+     "gender": "w",
+     "scene": "cinematic/ci_scifi_hero_w.jpg"
+    },
+    {
+     "id": "ci_period_w",
+     "name": "Period",
+     "gender": "w",
+     "scene": "cinematic/ci_period_w.jpg"
+    },
+    {
+     "id": "ci_thriller_car_w",
+     "name": "Thriller car",
+     "gender": "w",
+     "scene": "cinematic/ci_thriller_car_w.jpg"
+    },
+    {
+     "id": "ci_road_desert_w",
+     "name": "Road desert",
+     "gender": "w",
+     "scene": "cinematic/ci_road_desert_w.jpg"
+    }
+   ]
+  },
+  {
+   "id": "luxury",
+   "title": "Luxury",
+   "templates": [
+    {
+     "id": "lx_old_money_villa_m",
+     "name": "Old money villa",
+     "gender": "m",
+     "scene": "luxury/lx_old_money_villa_m.jpg"
+    },
+    {
+     "id": "lx_yacht_m",
+     "name": "Yacht",
+     "gender": "m",
+     "scene": "luxury/lx_yacht_m.jpg"
+    },
+    {
+     "id": "lx_private_jet_m",
+     "name": "Private jet",
+     "gender": "m",
+     "scene": "luxury/lx_private_jet_m.jpg"
+    },
+    {
+     "id": "lx_opera_m",
+     "name": "Opera",
+     "gender": "m",
+     "scene": "luxury/lx_opera_m.jpg"
+    },
+    {
+     "id": "lx_ski_chalet_m",
+     "name": "Ski chalet",
+     "gender": "m",
+     "scene": "luxury/lx_ski_chalet_m.jpg"
+    },
+    {
+     "id": "lx_magazine_w",
+     "name": "Magazine",
+     "gender": "w",
+     "scene": "luxury/lx_magazine_w.jpg"
+    },
+    {
+     "id": "lx_neo_deco_w",
+     "name": "Neo deco",
+     "gender": "w",
+     "scene": "luxury/lx_neo_deco_w.jpg"
+    },
+    {
+     "id": "lx_vamp_w",
+     "name": "Vamp",
+     "gender": "w",
+     "scene": "luxury/lx_vamp_w.jpg"
+    },
+    {
+     "id": "lx_penthouse_w",
+     "name": "Penthouse",
+     "gender": "w",
+     "scene": "luxury/lx_penthouse_w.jpg"
+    },
+    {
+     "id": "lx_paris_balcony_w",
+     "name": "Paris balcony",
+     "gender": "w",
+     "scene": "luxury/lx_paris_balcony_w.jpg"
+    }
+   ]
+  }
+ ]
+}

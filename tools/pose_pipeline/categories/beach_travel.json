@@ -1,0 +1,349 @@
+{
+  "category": {
+    "id": "beach_travel",
+    "name": "Beach & Travel",
+    "color": "#7CC6FE",
+    "season": null,
+    "order": 7,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, on vacation"
+  },
+  "research": "Pinterest 'beach vacation photo poses': sitting on the sand with knees up watching the sunset, walking out of the water with head down and hand in hair, standing with back to the camera facing the sea, airport and landmark shots.",
+  "poses": [
+    {
+      "id": "beach_sunset_sit",
+      "name": "Sunset Sit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "hug your knees",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the sunset",
+          "anchor": "head"
+        },
+        {
+          "text": "knees up",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Sit on the sand facing the sunset",
+        "Pull your knees up and rest your arms on them",
+        "Look out to the sea"
+      ],
+      "prompt": {
+        "action": "sits on the sand with knees pulled up and arms resting on them, looking out at the sunset over the sea",
+        "outfit": {
+          "women": "a loose white linen shirt over a bikini top, linen shorts",
+          "men": "a loose white linen shirt, beige linen trousers"
+        },
+        "scene": "Sandy beach at golden sunset, rocks on one side, calm sea"
+      }
+    },
+    {
+      "id": "beach_water_walk",
+      "name": "Water Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hand in your hair",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look down",
+          "anchor": "head"
+        },
+        {
+          "text": "walk through the water",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Walk towards the camera through shallow water",
+        "Run one hand through your hair",
+        "Look down and smile"
+      ],
+      "prompt": {
+        "action": "walks towards the camera through ankle-deep sea water, one hand running through the hair, looking down with a smile",
+        "outfit": {
+          "women": "a light-blue linen button-up shirt over a swimsuit",
+          "men": "an open light-blue linen shirt, white swim shorts"
+        },
+        "scene": "Shallow sea waves at sunset, pink and orange sky"
+      }
+    },
+    {
+      "id": "beach_back_view",
+      "name": "Back View",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "no-face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "back to the camera",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "arms out wide",
+          "anchor": "hands"
+        },
+        {
+          "text": "feet in the sand",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Stand with your back to the camera",
+        "Face the sea",
+        "Stretch your arms out wide"
+      ],
+      "prompt": {
+        "action": "stands with the back to the camera facing the sea, arms stretched out wide, face not visible",
+        "outfit": {
+          "women": "a flowing white maxi dress",
+          "men": "a white linen shirt, beige shorts"
+        },
+        "scene": "Wide empty beach, turquoise water, blue sky with a few clouds"
+      }
+    },
+    {
+      "id": "travel_landmark_look",
+      "name": "Landmark Look",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "travel"
+      ],
+      "hints": [
+        {
+          "text": "look up at the view",
+          "anchor": "head"
+        },
+        {
+          "text": "hand on your sunglasses",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand in front of the landmark",
+        "Push your sunglasses up with one hand",
+        "Look up at the view"
+      ],
+      "prompt": {
+        "action": "stands in front of a famous European landmark, one hand pushing sunglasses up onto the head, looking up at the view, weight on one leg",
+        "outfit": {
+          "women": "a striped linen shirt, white wide trousers, a straw tote bag",
+          "men": "a striped linen shirt, white trousers, a canvas tote bag"
+        },
+        "scene": "Sunny Italian piazza with an old stone fountain and cathedral behind"
+      }
+    },
+    {
+      "id": "beach_sunset_sit_m",
+      "name": "Sunset Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "hug your knees",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the sunset",
+          "anchor": "head"
+        },
+        {
+          "text": "knees up",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Sit on the sand facing the sunset",
+        "Pull your knees up and rest your arms on them",
+        "Look out to the sea"
+      ],
+      "prompt": {
+        "action": "sits on the sand with knees pulled up and arms resting on them, looking out at the sunset over the sea",
+        "outfit": {
+          "women": "a loose white linen shirt over a bikini top, linen shorts",
+          "men": "a loose white linen shirt, beige linen trousers"
+        },
+        "scene": "Sandy beach at golden sunset, rocks on one side, calm sea"
+      }
+    },
+    {
+      "id": "beach_water_walk_m",
+      "name": "Water Walk",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hand in your hair",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look down",
+          "anchor": "head"
+        },
+        {
+          "text": "walk through the water",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Walk towards the camera through shallow water",
+        "Run one hand through your hair",
+        "Look down and smile"
+      ],
+      "prompt": {
+        "action": "walks towards the camera through ankle-deep sea water, one hand running through the hair, looking down with a smile",
+        "outfit": {
+          "women": "a light-blue linen button-up shirt over a swimsuit",
+          "men": "an open light-blue linen shirt, white swim shorts"
+        },
+        "scene": "Shallow sea waves at sunset, pink and orange sky"
+      }
+    },
+    {
+      "id": "beach_back_view_m",
+      "name": "Back View",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "no-face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "back to the camera",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "arms out wide",
+          "anchor": "hands"
+        },
+        {
+          "text": "feet in the sand",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Stand with your back to the camera",
+        "Face the sea",
+        "Stretch your arms out wide"
+      ],
+      "prompt": {
+        "action": "stands with the back to the camera facing the sea, arms stretched out wide, face not visible",
+        "outfit": {
+          "women": "a flowing white maxi dress",
+          "men": "a white linen shirt, beige shorts"
+        },
+        "scene": "Wide empty beach, turquoise water, blue sky with a few clouds"
+      }
+    },
+    {
+      "id": "travel_landmark_look_m",
+      "name": "Landmark Look",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "travel"
+      ],
+      "hints": [
+        {
+          "text": "look up at the view",
+          "anchor": "head"
+        },
+        {
+          "text": "hand on your sunglasses",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand in front of the landmark",
+        "Push your sunglasses up with one hand",
+        "Look up at the view"
+      ],
+      "prompt": {
+        "action": "stands in front of a famous European landmark, one hand pushing sunglasses up onto the head, looking up at the view, weight on one leg",
+        "outfit": {
+          "women": "a striped linen shirt, white wide trousers, a straw tote bag",
+          "men": "a striped linen shirt, white trousers, a canvas tote bag"
+        },
+        "scene": "Sunny Italian piazza with an old stone fountain and cathedral behind"
+      }
+    }
+  ]
+}

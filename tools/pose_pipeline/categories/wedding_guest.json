@@ -1,0 +1,349 @@
+{
+  "category": {
+    "id": "wedding_guest",
+    "name": "Wedding Guest",
+    "color": "#E6C27A",
+    "season": null,
+    "order": 10,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a wedding"
+  },
+  "research": "Pinterest 'wedding guest poses solo': walking or glancing over the shoulder in the venue, standing with a clutch looking down, leaning on a railing by the sea with a hand in the hair.",
+  "poses": [
+    {
+      "id": "wedding_shoulder_glance",
+      "name": "Shoulder Glance",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "look over your shoulder",
+          "anchor": "head"
+        },
+        {
+          "text": "clutch in your hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "one foot forward",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Turn your back slightly to the camera",
+        "Look back over your shoulder",
+        "Hold your clutch low"
+      ],
+      "prompt": {
+        "action": "stands slightly turned away and looks back over the shoulder at the camera, a clutch held low in one hand",
+        "outfit": {
+          "women": "a long chocolate-brown satin halter gown, gold heels, small black clutch",
+          "men": "a navy suit, white shirt, brown loafers"
+        },
+        "scene": "Elegant wedding venue at night, tall white columns and warm lights"
+      }
+    },
+    {
+      "id": "wedding_aisle_walk",
+      "name": "Aisle Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hold your dress or jacket",
+          "anchor": "hands"
+        },
+        {
+          "text": "look down and smile",
+          "anchor": "head"
+        },
+        {
+          "text": "walk slowly",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Walk slowly down the aisle",
+        "Hold your dress or jacket lightly",
+        "Look down and smile"
+      ],
+      "prompt": {
+        "action": "walks slowly down a flower-lined wedding aisle, one hand lightly holding the outfit, looking down with a smile",
+        "outfit": {
+          "women": "a sage-green flowing chiffon gown",
+          "men": "a light grey suit with a sage-green tie"
+        },
+        "scene": "Wedding hall with hanging white flowers and candles along the aisle"
+      }
+    },
+    {
+      "id": "wedding_railing_lean",
+      "name": "Railing Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "hand in your hair",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hip against the railing",
+          "anchor": "hips"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean your hip against the railing",
+        "Run one hand through your hair",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "leans one hip against a wooden railing by the sea, one hand in the hair, looking at the camera",
+        "outfit": {
+          "women": "a sage satin slip gown, strappy heels",
+          "men": "a beige linen suit, white shirt open at the collar"
+        },
+        "scene": "Clifftop wedding venue above the sea at golden hour"
+      }
+    },
+    {
+      "id": "wedding_toast",
+      "name": "Champagne Toast",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "raise your glass",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "laugh",
+          "anchor": "head"
+        },
+        {
+          "text": "relax your shoulders",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold a glass of champagne",
+        "Raise it towards the camera",
+        "Laugh naturally"
+      ],
+      "prompt": {
+        "action": "raises a glass of champagne towards the camera, laughing naturally",
+        "outfit": {
+          "women": "a dusty-pink one-shoulder dress, gold earrings",
+          "men": "a black tuxedo, bow tie"
+        },
+        "scene": "Wedding reception with string lights and candle-lit tables"
+      }
+    },
+    {
+      "id": "wedding_shoulder_glance_m",
+      "name": "Shoulder Glance",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "look over your shoulder",
+          "anchor": "head"
+        },
+        {
+          "text": "clutch in your hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "one foot forward",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Turn your back slightly to the camera",
+        "Look back over your shoulder",
+        "Hold your clutch low"
+      ],
+      "prompt": {
+        "action": "stands slightly turned away and looks back over the shoulder at the camera, a clutch held low in one hand",
+        "outfit": {
+          "women": "a long chocolate-brown satin halter gown, gold heels, small black clutch",
+          "men": "a navy suit, white shirt, brown loafers"
+        },
+        "scene": "Elegant wedding venue at night, tall white columns and warm lights"
+      }
+    },
+    {
+      "id": "wedding_aisle_walk_m",
+      "name": "Aisle Walk",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hold your dress or jacket",
+          "anchor": "hands"
+        },
+        {
+          "text": "look down and smile",
+          "anchor": "head"
+        },
+        {
+          "text": "walk slowly",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Walk slowly down the aisle",
+        "Hold your dress or jacket lightly",
+        "Look down and smile"
+      ],
+      "prompt": {
+        "action": "walks slowly down a flower-lined wedding aisle, one hand lightly holding the outfit, looking down with a smile",
+        "outfit": {
+          "women": "a sage-green flowing chiffon gown",
+          "men": "a light grey suit with a sage-green tie"
+        },
+        "scene": "Wedding hall with hanging white flowers and candles along the aisle"
+      }
+    },
+    {
+      "id": "wedding_railing_lean_m",
+      "name": "Railing Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "hand in your hair",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hip against the railing",
+          "anchor": "hips"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean your hip against the railing",
+        "Run one hand through your hair",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "leans one hip against a wooden railing by the sea, one hand in the hair, looking at the camera",
+        "outfit": {
+          "women": "a sage satin slip gown, strappy heels",
+          "men": "a beige linen suit, white shirt open at the collar"
+        },
+        "scene": "Clifftop wedding venue above the sea at golden hour"
+      }
+    },
+    {
+      "id": "wedding_toast_m",
+      "name": "Champagne Toast",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "raise your glass",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "laugh",
+          "anchor": "head"
+        },
+        {
+          "text": "relax your shoulders",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold a glass of champagne",
+        "Raise it towards the camera",
+        "Laugh naturally"
+      ],
+      "prompt": {
+        "action": "raises a glass of champagne towards the camera, laughing naturally",
+        "outfit": {
+          "women": "a dusty-pink one-shoulder dress, gold earrings",
+          "men": "a black tuxedo, bow tie"
+        },
+        "scene": "Wedding reception with string lights and candle-lit tables"
+      }
+    }
+  ]
+}

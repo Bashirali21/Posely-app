@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_continue">متابعة</string>
+    <string name="action_skip">تخطٍّ</string>
+    <string name="action_get_started">ابدأ</string>
+    <string name="action_retry">حاول مرة أخرى</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_back">رجوع</string>
+
+    <string name="error_no_network">أنت غير متصل. تحقّق من الاتصال وحاول مرة أخرى.</string>
+    <string name="error_timeout">استغرق الأمر وقتًا طويلًا. حاول مرة أخرى.</string>
+    <string name="error_not_found">لم نعثر على ذلك.</string>
+    <string name="error_update_required">حدّث التطبيق للمتابعة.</string>
+    <string name="error_storage">تعذّر الحفظ على هاتفك.</string>
+    <string name="error_generic">حدث خطأ ما. حاول مرة أخرى.</string>
+
+    <string name="language_title">اختر لغتك</string>
+    <string name="language_subtitle">يمكنك تغييرها في أي وقت من الشاشة الرئيسية.</string>
+
+    <string name="onboarding_1_title">لا تتجمّد أمام الكاميرا بعد اليوم</string>
+    <string name="onboarding_1_body">اختر وضعية رائجة وسنريك بالضبط كيف تقف.</string>
+    <string name="onboarding_2_title">طابِق الدليل</string>
+    <string name="onboarding_2_body">يظهر رسم الوضعية على الكاميرا مع تلميحات صغيرة. طابِقه والتقط الصورة.</string>
+    <string name="onboarding_3_title">اعرض لي وضعيات</string>
+    <string name="onboarding_3_body">يمكنك تغيير هذا في أي وقت.</string>
+    <string name="gender_women">نساء</string>
+    <string name="gender_men">رجال</string>
+    <string name="gender_everyone">الجميع</string>
+
+    <string name="home_filter_for_you">لك</string>
+    <string name="home_filter_no_face">بدون وجه</string>
+    <string name="home_saved">الوضعيات المحفوظة</string>
+    <string name="home_pro">Posely Pro</string>
+
+    <string name="poses_filter_all">الكل</string>
+    <string name="poses_filter_solo">فردي</string>
+    <string name="poses_filter_couple">ثنائي</string>
+    <string name="poses_filter_group">أصدقاء</string>
+    <string name="poses_empty">لا توجد وضعيات هنا بعد.</string>
+    <string name="poses_saved_title">المحفوظة</string>
+    <string name="poses_saved_empty">اضغط على القلب في أي وضعية لحفظها هنا.</string>
+    <string name="pose_pro">Pro</string>
+    <string name="pose_save">احفظ الوضعية</string>
+    <string name="pose_unsave">أزل من المحفوظة</string>
+    <string name="pose_open">افتح %1$s</string>
+
+    <string name="unlock_title">افتح هذه الوضعية</string>
+    <plurals name="unlock_body">
+        <item quantity="zero">اشترك في Pro لكل الوضعيات، أو شاهد إعلانًا قصيرًا لاستخدام هذه الوضعية لمدة %d ساعة.</item>
+        <item quantity="one">اشترك في Pro لكل الوضعيات، أو شاهد إعلانًا قصيرًا لاستخدام هذه الوضعية لمدة ساعة.</item>
+        <item quantity="two">اشترك في Pro لكل الوضعيات، أو شاهد إعلانًا قصيرًا لاستخدام هذه الوضعية لمدة ساعتين.</item>
+        <item quantity="few">اشترك في Pro لكل الوضعيات، أو شاهد إعلانًا قصيرًا لاستخدام هذه الوضعية لمدة %d ساعات.</item>
+        <item quantity="many">اشترك في Pro لكل الوضعيات، أو شاهد إعلانًا قصيرًا لاستخدام هذه الوضعية لمدة %d ساعة.</item>
+        <item quantity="other">اشترك في Pro لكل الوضعيات، أو شاهد إعلانًا قصيرًا لاستخدام هذه الوضعية لمدة %d ساعة.</item>
+    </plurals>
+    <string name="unlock_go_pro">اشترك في Pro</string>
+    <string name="unlock_watch_ad">شاهد إعلانًا</string>
+    <string name="unlock_ad_unavailable">لا يوجد إعلان الآن. حاول بعد قليل.</string>
+    <string name="unlock_ad_no_reward">شاهد الإعلان كاملًا لفتح الوضعية.</string>
+
+    <string name="camera_permission_title">مطلوب إذن الكاميرا</string>
+    <string name="camera_permission_body">يعرض Posely دليل الوضعية على الكاميرا المباشرة. تبقى الصور على هاتفك.</string>
+    <string name="camera_permission_allow">السماح بالكاميرا</string>
+    <string name="camera_guide">الدليل</string>
+    <string name="camera_size">الحجم</string>
+    <string name="camera_take_photo">التقط صورة</string>
+    <string name="camera_switch">بدّل الكاميرا</string>
+    <string name="camera_mirror_guide">اعكس الدليل</string>
+    <string name="camera_show_example">أظهر أو أخفِ صورة المثال</string>
+    <string name="camera_gesture_hint">قرّب الإصبعين لتغيير الحجم، واسحب للتحريك</string>
+    <string name="camera_outline_missing">دليل هذه الوضعية غير جاهز بعد.</string>
+    <string name="camera_example_photo">مثال على الوضعية</string>
+
+    <string name="paywall_title">Posely Pro</string>
+    <string name="paywall_subtitle">كل وضعية، كل إصدار جديد، بلا إعلانات.</string>
+    <string name="paywall_benefit_1">كل الوضعيات والحزم الموسمية</string>
+    <string name="paywall_benefit_2">وضعيات جديدة كل أسبوع</string>
+    <string name="paywall_benefit_3">بلا إعلانات أبدًا</string>
+    <string name="paywall_benefit_4">ادعم تطبيقًا مستقلًا صغيرًا</string>
+    <string name="paywall_cta">متابعة</string>
+    <string name="paywall_restore">استعادة الشراء</string>
+    <string name="paywall_terms">يتجدد تلقائيًا. ألغِ في أي وقت من Google Play.</string>
+    <string name="paywall_period_week">في الأسبوع</string>
+    <string name="paywall_period_month">في الشهر</string>
+    <string name="paywall_period_year">في السنة</string>
+    <string name="paywall_best_value">أفضل قيمة</string>
+    <string name="paywall_free_trial">تجربة مجانية %1$s</string>
+    <string name="paywall_unavailable">الخطط غير متاحة الآن. حاول لاحقًا.</string>
+
+    <!-- Edge cases -->
+    <string name="offline_banner">أنت غير متصل. الوضعيات والكاميرا تعمل رغم ذلك.</string>
+    <string name="unlock_offline">اتصل بالإنترنت لمشاهدة إعلان.</string>
+    <string name="paywall_offline">أنت غير متصل. اتصل بالإنترنت لرؤية الخطط.</string>
+    <string name="paywall_pending">الدفع قيد الانتظار. سيُفتح Pro فور اكتماله.</string>
+    <string name="camera_permission_settings">افتح الإعدادات</string>
+    <string name="camera_permission_denied_body">إذن الكاميرا متوقف. فعّله من الإعدادات لاستخدام دليل الوضعية.</string>
+    <string name="camera_unavailable">تعذّر تشغيل الكاميرا. أغلق تطبيقات الكاميرا الأخرى وحاول مرة أخرى.</string>
+
+    <!-- Settings, my photos, photo preview, splash -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_general">عام</string>
+    <string name="settings_about">الدعم والمعلومات</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_show_poses_for">اعرض لي وضعيات</string>
+    <string name="settings_my_photos">صوري</string>
+    <string name="settings_rate">قيّم Posely</string>
+    <string name="settings_share">شارك Posely</string>
+    <string name="settings_privacy">سياسة الخصوصية</string>
+    <string name="settings_contact">تواصل معنا</string>
+    <string name="settings_version">الإصدار %1$s</string>
+    <string name="settings_share_text">لم أعد أتجمد أمام الكاميرا. جرّب Posely: %1$s</string>
+    <string name="settings_feedback_subject">ملاحظات Posely</string>
+    <string name="rate_title">هل يعجبك Posely؟</string>
+    <string name="rate_body">اضغط على نجمة لتقييم التطبيق.</string>
+    <string name="rate_submit">قيّم</string>
+    <string name="rate_not_now">ليس الآن</string>
+    <string name="rate_star">%1$d نجوم</string>
+    <string name="photos_title">صوري</string>
+    <string name="photos_empty_title">لا توجد صور بعد</string>
+    <string name="photos_empty_body">الصور التي تحفظها من الكاميرا تظهر هنا.</string>
+    <string name="photos_share">مشاركة</string>
+    <string name="photos_delete">حذف</string>
+    <string name="photos_delete_title">حذف هذه الصورة؟</string>
+    <string name="photos_delete_body">ستُحذف أيضًا من معرض هاتفك.</string>
+    <string name="photos_open">افتح الصورة</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="preview_save">حفظ</string>
+    <string name="preview_retake">إعادة</string>
+    <string name="preview_saved">حُفظت في صوري</string>
+    <string name="home_loading_title">نبحث لك عن وضعيات جديدة…</string>
+    <string name="home_loading_body">نجهّز أحدث الإطلالات. لحظة من فضلك.</string>
+    <string name="home_settings">الإعدادات</string>
+    <string name="home_my_photos">صوري</string>
+    <string name="splash_tag_mirror">سيلفي المرآة</string>
+    <string name="splash_tag_cafe">مقهى</string>
+    <string name="splash_tag_night">سهرة</string>
+</resources>

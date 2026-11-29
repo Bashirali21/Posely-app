@@ -1,0 +1,349 @@
+{
+  "category": {
+    "id": "at_home",
+    "name": "At Home",
+    "color": "#C9B8FF",
+    "season": null,
+    "order": 2,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, inside a lived-in apartment"
+  },
+  "research": "Pinterest 'photo ideas at home poses': sitting on couch with knee up and arm resting on it, reclining on bed with arm over head, sitting backwards on a chair, sitting on the floor against the bed.",
+  "poses": [
+    {
+      "id": "home_couch_knee",
+      "name": "Couch Knee-Up",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "look off to the side",
+          "anchor": "head"
+        },
+        {
+          "text": "arm resting on your knee",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "one knee up",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Sit back on the couch",
+        "Pull one knee up and rest your arm on it",
+        "Look away from the camera"
+      ],
+      "prompt": {
+        "action": "sits on a couch with one knee pulled up and an arm resting loosely on it, other leg down, leaning back, looking away to the side",
+        "outfit": {
+          "women": "an oversized cream knit sweater, light-wash baggy jeans, white socks",
+          "men": "a plain black t-shirt, light-wash baggy jeans, black and white sneakers"
+        },
+        "scene": "Living room with a wall covered in posters and photos, warm lamp light"
+      }
+    },
+    {
+      "id": "home_bed_recline",
+      "name": "Bed Recline",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "lying",
+        "face",
+        "cozy"
+      ],
+      "hints": [
+        {
+          "text": "arm over your head",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "eyes to the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "cross your ankles",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Lie back on the bed propped on pillows",
+        "Rest one arm above your head",
+        "Cross your ankles and look at the camera"
+      ],
+      "prompt": {
+        "action": "lies back on a bed propped on pillows, one arm resting above the head, ankles crossed, looking softly at the camera",
+        "outfit": {
+          "women": "a white ribbed tank top, grey sweatpants, fuzzy socks",
+          "men": "a grey crewneck sweatshirt, black sweatpants, white socks"
+        },
+        "scene": "Cosy bedroom, rumpled white sheets, fairy lights on the wall, soft evening light"
+      }
+    },
+    {
+      "id": "home_chair_backwards",
+      "name": "Backwards Chair",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "sitting",
+        "face",
+        "confident"
+      ],
+      "hints": [
+        {
+          "text": "arms crossed on the backrest",
+          "anchor": "hands"
+        },
+        {
+          "text": "chin on your arms",
+          "anchor": "head"
+        },
+        {
+          "text": "legs wide around the chair",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Turn a chair around and sit facing its back",
+        "Cross your arms on top of the backrest",
+        "Rest your chin and look at the camera"
+      ],
+      "prompt": {
+        "action": "straddles a wooden chair that is turned around so the chair back faces the camera and sits in front of her chest, legs on either side of the seat, forearms folded on top of the chair back, chin resting on her forearms, looking at the camera",
+        "outfit": {
+          "women": "a black oversized button-up shirt, black bike shorts, chunky white sneakers",
+          "men": "a white t-shirt, black trousers, white sneakers"
+        },
+        "scene": "Bright apartment, plain white wall, a plant and a stack of books on the floor"
+      }
+    },
+    {
+      "id": "home_floor_lean",
+      "name": "Floor Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "lean back on the bed",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "hand in your hair",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "legs stretched out",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Sit on the floor with your back against the bed",
+        "Stretch one leg out, bend the other",
+        "Run a hand through your hair and look down"
+      ],
+      "prompt": {
+        "action": "sits on the floor leaning back against the side of a bed, one leg stretched out and the other bent, one hand running through the hair, looking down",
+        "outfit": {
+          "women": "a vintage band t-shirt, loose black jeans, silver rings",
+          "men": "a vintage band t-shirt, loose black jeans, silver rings"
+        },
+        "scene": "Bedroom floor with a rug, the bed behind, records and a guitar against the wall, afternoon window light"
+      }
+    },
+    {
+      "id": "home_couch_knee_m",
+      "name": "Couch Knee-Up",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "look off to the side",
+          "anchor": "head"
+        },
+        {
+          "text": "arm resting on your knee",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "one knee up",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Sit back on the couch",
+        "Pull one knee up and rest your arm on it",
+        "Look away from the camera"
+      ],
+      "prompt": {
+        "action": "sits on a couch with one knee pulled up and an arm resting loosely on it, other leg down, leaning back, looking away to the side",
+        "outfit": {
+          "women": "an oversized cream knit sweater, light-wash baggy jeans, white socks",
+          "men": "a plain black t-shirt, light-wash baggy jeans, black and white sneakers"
+        },
+        "scene": "Living room with a wall covered in posters and photos, warm lamp light"
+      }
+    },
+    {
+      "id": "home_bed_recline_m",
+      "name": "Bed Recline",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "lying",
+        "face",
+        "cozy"
+      ],
+      "hints": [
+        {
+          "text": "arm over your head",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "eyes to the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "cross your ankles",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Lie back on the bed propped on pillows",
+        "Rest one arm above your head",
+        "Cross your ankles and look at the camera"
+      ],
+      "prompt": {
+        "action": "lies back on a bed propped on pillows, one arm resting above the head, ankles crossed, looking softly at the camera",
+        "outfit": {
+          "women": "a white ribbed tank top, grey sweatpants, fuzzy socks",
+          "men": "a grey crewneck sweatshirt, black sweatpants, white socks"
+        },
+        "scene": "Cosy bedroom, rumpled white sheets, fairy lights on the wall, soft evening light"
+      }
+    },
+    {
+      "id": "home_chair_backwards_m",
+      "name": "Backwards Chair",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "sitting",
+        "face",
+        "confident"
+      ],
+      "hints": [
+        {
+          "text": "arms crossed on the backrest",
+          "anchor": "hands"
+        },
+        {
+          "text": "chin on your arms",
+          "anchor": "head"
+        },
+        {
+          "text": "legs wide around the chair",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Turn a chair around and sit facing its back",
+        "Cross your arms on top of the backrest",
+        "Rest your chin and look at the camera"
+      ],
+      "prompt": {
+        "action": "sits backwards on a wooden chair, arms folded on top of the backrest, chin resting on the arms, looking at the camera",
+        "outfit": {
+          "women": "a black oversized button-up shirt, black bike shorts, chunky white sneakers",
+          "men": "a white t-shirt, black trousers, white sneakers"
+        },
+        "scene": "Bright apartment, plain white wall, a plant and a stack of books on the floor"
+      }
+    },
+    {
+      "id": "home_floor_lean_m",
+      "name": "Floor Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "lean back on the bed",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "hand in your hair",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "legs stretched out",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Sit on the floor with your back against the bed",
+        "Stretch one leg out, bend the other",
+        "Run a hand through your hair and look down"
+      ],
+      "prompt": {
+        "action": "sits on the floor leaning back against the side of a bed, one leg stretched out and the other bent, one hand running through the hair, looking down",
+        "outfit": {
+          "women": "a vintage band t-shirt, loose black jeans, silver rings",
+          "men": "a vintage band t-shirt, loose black jeans, silver rings"
+        },
+        "scene": "Bedroom floor with a rug, the bed behind, records and a guitar against the wall, afternoon window light"
+      }
+    }
+  ]
+}

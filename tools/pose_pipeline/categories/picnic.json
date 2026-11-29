@@ -1,0 +1,341 @@
+{
+  "category": {
+    "id": "picnic",
+    "name": "Picnic",
+    "color": "#FFC9C9",
+    "season": null,
+    "order": 23,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a picnic in the park"
+  },
+  "research": "Pinterest 'picnic photo ideas' (aesthetic, instagram, couple, friends, boyfriend, bestie). Pins: sitting on a blanket with fruit and a basket, lying back, reading, pouring drinks.",
+  "poses": [
+    {
+      "id": "picnic_blanket_sit",
+      "name": "Blanket Sit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "legs folded to the side",
+          "anchor": "legs"
+        },
+        {
+          "text": "strawberry in your hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "smile",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the blanket",
+        "Fold your legs to one side",
+        "Hold up a strawberry and smile"
+      ],
+      "prompt": {
+        "action": "sits on a gingham picnic blanket with legs folded to the side, holding up a strawberry, smiling",
+        "outfit": {
+          "women": "a white linen sundress, straw hat"
+        },
+        "scene": "Sunny park lawn, picnic basket, fruit and a baguette on the blanket"
+      }
+    },
+    {
+      "id": "picnic_lie_back",
+      "name": "Lie Back",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "lying",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "lie back",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "arm over your eyes",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "one knee up",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Lie back on the blanket",
+        "Rest one arm over your eyes",
+        "Bend one knee up"
+      ],
+      "prompt": {
+        "action": "lies back on a picnic blanket with one arm resting over the eyes and one knee up, smiling, photographed from above",
+        "outfit": {
+          "women": "a pale yellow tee, light jeans"
+        },
+        "scene": "Picnic blanket on green grass with flowers, books and fruit around"
+      }
+    },
+    {
+      "id": "picnic_book_read",
+      "name": "Picnic Reader",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "cozy"
+      ],
+      "hints": [
+        {
+          "text": "book open in your hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "lean on the basket",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "legs crossed",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Lean against the picnic basket",
+        "Open a book",
+        "Cross your legs and read"
+      ],
+      "prompt": {
+        "action": "sits leaning against a wicker picnic basket reading a book, legs crossed at the ankles",
+        "outfit": {
+          "women": "a blue gingham top, white trousers"
+        },
+        "scene": "Under a big tree in a park with dappled light"
+      }
+    },
+    {
+      "id": "picnic_pour",
+      "name": "Pour a Glass",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "pour the drink",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hold the glass",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "look at the glass",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold a glass in one hand",
+        "Pour the drink with the other",
+        "Watch the glass, smile"
+      ],
+      "prompt": {
+        "action": "sits on a picnic blanket pouring lemonade from a glass bottle into a glass, smiling",
+        "outfit": {
+          "women": "a cream knit vest over a white tee"
+        },
+        "scene": "Picnic spread with lemonade, fruit and flowers on a gingham blanket"
+      }
+    },
+    {
+      "id": "picnic_m_lean_tree",
+      "name": "Tree Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "back against the tree",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "one knee up",
+          "anchor": "legs"
+        },
+        {
+          "text": "guitar or book",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Sit with your back against a tree",
+        "Pull one knee up",
+        "Rest a book on it"
+      ],
+      "prompt": {
+        "action": "sits with the back against a big tree, one knee up with a book resting on it, smiling at the camera",
+        "outfit": {
+          "men": "a white tee, beige chinos, white sneakers"
+        },
+        "scene": "Park lawn with a picnic blanket and basket nearby"
+      }
+    },
+    {
+      "id": "picnic_m_lie_hands",
+      "name": "Hands Behind Head",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "lying",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "hands behind your head",
+          "anchor": "hands"
+        },
+        {
+          "text": "cross your ankles",
+          "anchor": "feet"
+        },
+        {
+          "text": "eyes closed",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lie back on the blanket",
+        "Put your hands behind your head",
+        "Cross your ankles and close your eyes"
+      ],
+      "prompt": {
+        "action": "lies back on a picnic blanket with hands behind the head, ankles crossed, eyes closed, photographed from above",
+        "outfit": {
+          "men": "a light-blue linen shirt, white shorts"
+        },
+        "scene": "Gingham picnic blanket on green grass with fruit around"
+      }
+    },
+    {
+      "id": "picnic_m_basket_carry",
+      "name": "Basket Walk",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "basket in your hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "blanket over your shoulder",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "walk and smile",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Carry the picnic basket",
+        "Blanket over your shoulder",
+        "Walk toward the camera smiling"
+      ],
+      "prompt": {
+        "action": "walks across a park toward the camera carrying a wicker picnic basket, a blanket over the shoulder, smiling",
+        "outfit": {
+          "men": "a cream knit polo, light jeans, sneakers"
+        },
+        "scene": "Sunny park with tall trees"
+      }
+    },
+    {
+      "id": "picnic_m_slice",
+      "name": "Watermelon Bite",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "watermelon slice",
+          "anchor": "hands"
+        },
+        {
+          "text": "big bite",
+          "anchor": "head"
+        },
+        {
+          "text": "sit cross-legged",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Sit cross-legged",
+        "Hold a watermelon slice",
+        "Take a big bite and laugh"
+      ],
+      "prompt": {
+        "action": "sits cross-legged on a picnic blanket taking a big bite of a watermelon slice, laughing",
+        "outfit": {
+          "men": "a yellow tee, sunglasses on the head"
+        },
+        "scene": "Picnic spread with fruit and lemonade in the sun"
+      }
+    }
+  ]
+}

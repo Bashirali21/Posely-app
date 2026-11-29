@@ -1,0 +1,28 @@
+name = "posely-ai"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Create these two KV namespaces once, then paste their ids here:
+#   npx wrangler kv namespace create LIMITS
+#   npx wrangler kv namespace create REPORTS
+[[kv_namespaces]]
+binding = "LIMITS"
+id = "REPLACE_WITH_LIMITS_ID"
+
+[[kv_namespaces]]
+binding = "REPORTS"
+id = "REPLACE_WITH_REPORTS_ID"
+
+[vars]
+DEFAULT_MODEL = "flux3-klein"
+FALLBACK_MODELS = "seedream-5.5,nano-banana-2.1"
+ALLOWED_MODELS = "flux3-klein,flux2-klein-4b,seedream-5.5,nano-banana-2.1"
+MAX_COST_PER_IMAGE = "0.1"
+DAILY_FREE_TRIES = "5"
+
+# Secrets (never in this file or in git):
+#   npx wrangler secret put RUNWARE_API_KEY
+#   npx wrangler secret put APP_TOKEN        (optional shared token the app sends as X-Posely-Token)
+#   npx wrangler secret put ADMIN_TOKEN      (for GET /v1/admin/reports)
+# Optional: EXTRA_MODELS = JSON of more models, for example
+#   {"flux3-image": {"air": "<AIR id from its runware.ai page>", "size": {"width": 768, "height": 1024}, "estCost": 0.048}}

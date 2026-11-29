@@ -1,0 +1,341 @@
+{
+  "category": {
+    "id": "laundromat",
+    "name": "Laundromat",
+    "color": "#63E6BE",
+    "season": null,
+    "order": 20,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a laundromat"
+  },
+  "research": "Pinterest 'laundromat photoshoot' (aesthetic, men, couple, editorial, friends, outfit). Pins: sitting on the washers, leaning on the machines, waiting with a basket.",
+  "poses": [
+    {
+      "id": "laundry_washer_sit",
+      "name": "Washer Sit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "sit on the machine",
+          "anchor": "hips"
+        },
+        {
+          "text": "legs crossed",
+          "anchor": "legs"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit up on top of a washer",
+        "Cross your legs",
+        "Look straight at the camera"
+      ],
+      "prompt": {
+        "action": "sits on top of a row of washing machines with legs crossed, hands on the machine, looking at the camera",
+        "outfit": {
+          "women": "a vintage red track jacket, white tee, light jeans, white sneakers"
+        },
+        "scene": "Retro laundromat with rows of white machines and fluorescent light"
+      }
+    },
+    {
+      "id": "laundry_machine_lean",
+      "name": "Machine Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "editorial"
+      ],
+      "hints": [
+        {
+          "text": "lean on the dryers",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "hands in your pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "one knee bent",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Lean back on the dryers",
+        "Hands in your pockets",
+        "Bend one knee"
+      ],
+      "prompt": {
+        "action": "leans back against a wall of round dryer doors, hands in pockets, one knee bent, looking at the camera",
+        "outfit": {
+          "women": "an oversized grey hoodie, black shorts, white socks, slides"
+        },
+        "scene": "Laundromat wall of stainless steel dryers"
+      }
+    },
+    {
+      "id": "laundry_basket_wait",
+      "name": "Basket Wait",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "basket on your lap",
+          "anchor": "hands"
+        },
+        {
+          "text": "sit on the bench",
+          "anchor": "hips"
+        },
+        {
+          "text": "look at your phone",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the bench",
+        "Rest the laundry basket on your lap",
+        "Scroll your phone while you wait"
+      ],
+      "prompt": {
+        "action": "sits on a laundromat bench with a laundry basket on the lap, scrolling a phone while waiting",
+        "outfit": {
+          "women": "a white tee, grey sweatpants, sneakers"
+        },
+        "scene": "Laundromat at night, machines spinning, neon open sign in the window"
+      }
+    },
+    {
+      "id": "laundry_door_peek",
+      "name": "Door Peek",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "crouching",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "crouch by the machine",
+          "anchor": "legs"
+        },
+        {
+          "text": "hand on the open door",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "smile through the door",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Crouch next to a washer",
+        "Open the round door",
+        "Smile at the camera beside it"
+      ],
+      "prompt": {
+        "action": "crouches next to a front-loading washer with its round door open, one hand on the door, smiling at the camera",
+        "outfit": {
+          "women": "a pastel blue sweatshirt, hair clipped back"
+        },
+        "scene": "Clean pastel laundromat with mint machines"
+      }
+    },
+    {
+      "id": "laundry_m_floor_sit",
+      "name": "Floor Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "editorial"
+      ],
+      "hints": [
+        {
+          "text": "back against the washers",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "knees up",
+          "anchor": "legs"
+        },
+        {
+          "text": "arms on your knees",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Sit on the floor against the washers",
+        "Pull your knees up",
+        "Rest your arms on them"
+      ],
+      "prompt": {
+        "action": "sits on the laundromat floor with the back against the washing machines, knees up, arms resting on them",
+        "outfit": {
+          "men": "a white tee, black cargo pants, white socks, slides"
+        },
+        "scene": "Retro laundromat with rows of white machines"
+      }
+    },
+    {
+      "id": "laundry_m_folding",
+      "name": "Folding Table",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "fold a shirt",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "lean on the table",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Stand at the folding table",
+        "Fold a shirt",
+        "Look up at the camera"
+      ],
+      "prompt": {
+        "action": "stands at a laundromat folding table folding a shirt, looking up at the camera with a half smile",
+        "outfit": {
+          "men": "a grey hoodie, black joggers"
+        },
+        "scene": "Laundromat with machines and a neon open sign"
+      }
+    },
+    {
+      "id": "laundry_m_dryer_peek",
+      "name": "Dryer Check",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "crouching",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "crouch down",
+          "anchor": "legs"
+        },
+        {
+          "text": "hand on the dryer door",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look inside",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Crouch in front of a dryer",
+        "Open the round door",
+        "Look inside"
+      ],
+      "prompt": {
+        "action": "crouches in front of a front-loading dryer with a hand on the open door, looking inside",
+        "outfit": {
+          "men": "a red track jacket, white tee, jeans, sneakers"
+        },
+        "scene": "Stainless steel dryers in a laundromat"
+      }
+    },
+    {
+      "id": "laundry_m_sit_machine",
+      "name": "Machine Seat",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "sit on the washer",
+          "anchor": "hips"
+        },
+        {
+          "text": "legs hanging down",
+          "anchor": "legs"
+        },
+        {
+          "text": "hands on the edge",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Sit on top of a washer",
+        "Let your legs hang down",
+        "Hold the edge and look at the camera"
+      ],
+      "prompt": {
+        "action": "sits on top of a washing machine with legs hanging down, hands on the edge, looking at the camera",
+        "outfit": {
+          "men": "an oversized black tee, light jeans, white sneakers"
+        },
+        "scene": "Pastel laundromat with mint machines"
+      }
+    }
+  ]
+}

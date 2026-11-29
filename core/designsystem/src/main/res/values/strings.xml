@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Posely</string>
+
+    <!-- Common -->
+    <string name="action_continue">Continue</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_get_started">Get started</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_close">Close</string>
+    <string name="action_back">Back</string>
+
+    <!-- Errors -->
+    <string name="error_no_network">You\'re offline. Check your connection and try again.</string>
+    <string name="error_timeout">That took too long. Try again.</string>
+    <string name="error_not_found">We couldn\'t find that.</string>
+    <string name="error_update_required">Update the app to keep going.</string>
+    <string name="error_storage">Couldn\'t save that on your phone.</string>
+    <string name="error_generic">Something went wrong. Try again.</string>
+
+    <!-- Language -->
+    <string name="language_title">Pick your language</string>
+    <string name="language_subtitle">You can change it anytime from the home screen.</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_1_title">Never freeze in front of the camera</string>
+    <string name="onboarding_1_body">Pick a trending pose and we\'ll show you exactly how to stand.</string>
+    <string name="onboarding_2_title">Line up with the guide</string>
+    <string name="onboarding_2_body">A sketch of the pose sits on your camera with little hints. Just match it and shoot.</string>
+    <string name="onboarding_3_title">Show me poses for</string>
+    <string name="onboarding_3_body">You can change this anytime.</string>
+    <string name="gender_women">Women</string>
+    <string name="gender_men">Men</string>
+    <string name="gender_everyone">Everyone</string>
+
+    <!-- Home -->
+    <string name="home_filter_for_you">For you</string>
+    <string name="home_filter_no_face">No face</string>
+    <string name="home_saved">Saved poses</string>
+    <string name="home_pro">Posely Pro</string>
+
+    <!-- Pose list -->
+    <string name="poses_filter_all">All</string>
+    <string name="poses_filter_solo">Solo</string>
+    <string name="poses_filter_couple">Couple</string>
+    <string name="poses_filter_group">Friends</string>
+    <string name="poses_empty">No poses here yet.</string>
+    <string name="poses_saved_title">Saved</string>
+    <string name="poses_saved_empty">Tap the heart on a pose to save it here.</string>
+    <string name="pose_pro">Pro</string>
+    <string name="pose_save">Save pose</string>
+    <string name="pose_unsave">Remove from saved</string>
+    <string name="pose_open">Open %1$s</string>
+
+    <!-- Unlock dialog -->
+    <string name="unlock_title">Unlock this pose</string>
+    <plurals name="unlock_body">
+        <item quantity="one">Go Pro for every pose, or watch a short ad to use this one for %d hour.</item>
+        <item quantity="other">Go Pro for every pose, or watch a short ad to use this one for %d hours.</item>
+    </plurals>
+    <string name="unlock_go_pro">Go Pro</string>
+    <string name="unlock_watch_ad">Watch ad</string>
+    <string name="unlock_ad_unavailable">No ad right now. Try again in a bit.</string>
+    <string name="unlock_ad_no_reward">Watch the whole ad to unlock the pose.</string>
+
+    <!-- Camera -->
+    <string name="camera_permission_title">Camera access needed</string>
+    <string name="camera_permission_body">Posely shows the pose guide on your live camera. Photos stay on your phone.</string>
+    <string name="camera_permission_allow">Allow camera</string>
+    <string name="camera_guide">Guide</string>
+    <string name="camera_size">Size</string>
+    <string name="camera_take_photo">Take photo</string>
+    <string name="camera_switch">Switch camera</string>
+    <string name="camera_mirror_guide">Mirror the guide</string>
+    <string name="camera_show_example">Show or hide the example photo</string>
+    <string name="camera_gesture_hint">Pinch to resize, drag to move</string>
+    <string name="camera_outline_missing">This pose\'s guide isn\'t ready yet.</string>
+    <string name="camera_example_photo">Example of the pose</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">Posely Pro</string>
+    <string name="paywall_subtitle">Every pose, every drop, no ads.</string>
+    <string name="paywall_benefit_1">All poses and seasonal packs</string>
+    <string name="paywall_benefit_2">New poses every week</string>
+    <string name="paywall_benefit_3">No ads, ever</string>
+    <string name="paywall_benefit_4">Support a small indie app</string>
+    <string name="paywall_cta">Continue</string>
+    <string name="paywall_restore">Restore purchase</string>
+    <string name="paywall_terms">Renews automatically. Cancel anytime in Google Play.</string>
+    <string name="paywall_period_week">per week</string>
+    <string name="paywall_period_month">per month</string>
+    <string name="paywall_period_year">per year</string>
+    <string name="paywall_best_value">best value</string>
+    <string name="paywall_free_trial">%1$s free trial</string>
+    <string name="paywall_unavailable">Plans aren\'t available right now. Try again later.</string>
+
+    <!-- Edge cases -->
+    <string name="offline_banner">You\'re offline. Poses and the camera still work.</string>
+    <string name="unlock_offline">Connect to the internet to watch an ad.</string>
+    <string name="paywall_offline">You\'re offline. Connect to see the plans.</string>
+    <string name="paywall_pending">Payment pending. Pro unlocks as soon as it goes through.</string>
+    <string name="camera_permission_settings">Open settings</string>
+    <string name="camera_permission_denied_body">Camera access is turned off. Turn it on in Settings to use the pose guide.</string>
+    <string name="camera_unavailable">Couldn\'t start the camera. Close other camera apps and try again.</string>
+
+    <!-- Settings, my photos, photo preview, splash -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_general">General</string>
+    <string name="settings_about">Support and info</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_show_poses_for">Show me poses for</string>
+    <string name="settings_my_photos">My photos</string>
+    <string name="settings_rate">Rate Posely</string>
+    <string name="settings_share">Share Posely</string>
+    <string name="settings_privacy">Privacy policy</string>
+    <string name="settings_contact">Contact us</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_share_text">I never freeze in front of the camera any more. Try Posely: %1$s</string>
+    <string name="settings_feedback_subject">Posely feedback</string>
+    <string name="rate_title">Enjoying Posely?</string>
+    <string name="rate_body">Tap a star to rate the app.</string>
+    <string name="rate_submit">Rate</string>
+    <string name="rate_not_now">Not now</string>
+    <string name="rate_star">%1$d stars</string>
+    <string name="photos_title">My photos</string>
+    <string name="photos_empty_title">No photos yet</string>
+    <string name="photos_empty_body">Photos you save from the camera show up here.</string>
+    <string name="photos_share">Share</string>
+    <string name="photos_delete">Delete</string>
+    <string name="photos_delete_title">Delete this photo?</string>
+    <string name="photos_delete_body">It\'s also removed from your phone\'s gallery.</string>
+    <string name="photos_open">Open photo</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="preview_save">Save</string>
+    <string name="preview_retake">Retake</string>
+    <string name="preview_saved">Saved to My photos</string>
+    <string name="home_loading_title">Finding fresh poses for you…</string>
+    <string name="home_loading_body">Getting the newest looks ready. This takes a moment.</string>
+    <string name="home_settings">Settings</string>
+    <string name="home_my_photos">My photos</string>
+    <string name="splash_tag_mirror">Mirror Selfie</string>
+    <string name="splash_tag_cafe">Café</string>
+    <string name="splash_tag_night">Night Out</string>
+
+    <!-- Bottom tabs -->
+    <string name="nav_poses">Poses</string>
+    <string name="nav_templates">Templates</string>
+    <string name="nav_my_photos">My photos</string>
+    <string name="nav_new">NEW</string>
+
+    <!-- AI templates -->
+    <string name="templates_title">Templates</string>
+    <string name="templates_subtitle">Pick a scene. Add your photo. Done.</string>
+    <string name="templates_all">All</string>
+    <string name="templates_for_you">For you</string>
+    <string name="templates_demo_before">Before</string>
+    <string name="templates_demo_after">After</string>
+    <string name="templates_see_all">See all</string>
+    <string name="home_templates_title">Put yourself in a scene</string>
+    <string name="templates_promo_tag">AI Templates</string>
+    <string name="templates_promo_body">Pick a look, add your photo, and AI does the rest.</string>
+    <string name="templates_promo_try">Try it</string>
+    <string name="templates_promo_hide">Hide this card</string>
+    <string name="templates_coming_soon">AI templates are coming very soon. You can already browse the looks.</string>
+    <string name="template_detail_template">TEMPLATE</string>
+    <string name="template_detail_your_photo">YOUR PHOTO</string>
+    <string name="template_add_photo">Add your photo</string>
+    <string name="template_add_photo_hint">A clear face, looking at the camera, works best</string>
+    <string name="template_change_photo">Change photo</string>
+    <string name="template_change_label">Anything to change?</string>
+    <string name="template_change_hint">Make the sweater navy</string>
+    <string name="template_create">Create my photo</string>
+    <string name="template_tries_left">%1$d free tries left today</string>
+    <string name="template_generating">Creating your photo…</string>
+    <string name="template_generating_hint">This can take a little while.</string>
+    <string name="template_ai_label">AI generated</string>
+    <string name="template_save">Save</string>
+    <string name="template_saved">Saved to My photos</string>
+    <string name="template_share">Share</string>
+    <string name="template_report">Report</string>
+    <string name="template_try_another">Try another look</string>
+    <string name="template_consent_title">Before we start</string>
+    <string name="template_consent_body">Your photo is sent to an AI service to make this image. We do not keep it or use it to train AI. Only use photos you have the right to use, and never photos of children.</string>
+    <string name="template_consent_accept">I agree</string>
+    <string name="template_report_title">Report this photo</string>
+    <string name="template_report_sexual">Sexual content</string>
+    <string name="template_report_hateful">Hateful or harassing</string>
+    <string name="template_report_misleading">Misleading or fake</string>
+    <string name="template_report_other">Something else</string>
+    <string name="template_report_thanks">Thanks. We\'ll take a look.</string>
+    <string name="template_failure_blocked_input">We can\'t use that photo. Try a different one.</string>
+    <string name="template_failure_blocked_output">We couldn\'t make that one, and no try was used. Try another photo or look.</string>
+    <string name="template_failure_blocked_text">That change isn\'t allowed. Try something else.</string>
+    <string name="template_failure_no_tries">You\'re out of free tries for today. Come back tomorrow.</string>
+    <string name="template_failure_slow_down">Slow down a little and try again.</string>
+    <string name="template_failure_unavailable">The AI is busy right now. Try again soon.</string>
+    <string name="template_failure_not_configured">AI templates are coming soon.</string>
+    <string name="template_failure_bad_photo">We couldn\'t read that photo. Try another one.</string>
+</resources>

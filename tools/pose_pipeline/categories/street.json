@@ -1,0 +1,349 @@
+{
+  "category": {
+    "id": "street",
+    "name": "Street",
+    "color": "#FFD23F",
+    "season": null,
+    "order": 4,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a city sidewalk"
+  },
+  "research": "Pinterest 'street photo poses outfit': leaning on a pole, leaning in a doorway with one foot up, walking across a crosswalk, sitting on steps.",
+  "poses": [
+    {
+      "id": "street_pole_lean",
+      "name": "Pole Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "shoulder on the pole",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "look at your phone",
+          "anchor": "head"
+        },
+        {
+          "text": "cross your ankles",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Lean one shoulder against a pole",
+        "Cross your ankles",
+        "Look down at your phone"
+      ],
+      "prompt": {
+        "action": "leans one shoulder against a street pole, ankles crossed, looking down at a phone in one hand",
+        "outfit": {
+          "women": "a white oversized hoodie, wide light-grey cargo pants, white sneakers",
+          "men": "a white oversized hoodie, wide light-grey cargo pants, white sneakers"
+        },
+        "scene": "Old city street, stone building wall and a no-parking sign, afternoon sun"
+      }
+    },
+    {
+      "id": "street_doorway_foot",
+      "name": "Doorway Foot-Up",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "back against the wall",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "one foot up on the wall",
+          "anchor": "feet"
+        },
+        {
+          "text": "hand in your pocket",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Lean your back against a wall or doorway",
+        "Put one foot flat against the wall behind you",
+        "Hand in pocket, look to the side"
+      ],
+      "prompt": {
+        "action": "leans back against a dark wooden doorway with one foot flat against the wall behind, one hand in a pocket, looking to the side",
+        "outfit": {
+          "women": "a fitted white tee, baggy light-wash jeans, black loafers",
+          "men": "a fitted white tee, baggy light-wash jeans, black loafers"
+        },
+        "scene": "Brick building entrance with a big black door and stone steps"
+      }
+    },
+    {
+      "id": "street_crosswalk_walk",
+      "name": "Crosswalk Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "mid-step walk",
+          "anchor": "legs"
+        },
+        {
+          "text": "look back over your shoulder",
+          "anchor": "head"
+        },
+        {
+          "text": "hands in jacket pockets",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Walk across the crosswalk",
+        "Look back over your shoulder mid-step",
+        "Keep your hands in your pockets"
+      ],
+      "prompt": {
+        "action": "walks across a city crosswalk mid-step, looking back over the shoulder at the camera, hands in jacket pockets",
+        "outfit": {
+          "women": "a black leather jacket, black mini skirt, knee-high black boots",
+          "men": "a black leather jacket, straight blue jeans, black boots"
+        },
+        "scene": "Busy downtown crosswalk at dusk, glass towers, car headlights, street lights coming on"
+      }
+    },
+    {
+      "id": "street_steps_sit",
+      "name": "Steps Sit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "elbows on your knees",
+          "anchor": "hands"
+        },
+        {
+          "text": "feet on different steps",
+          "anchor": "feet"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on outdoor steps",
+        "Put your feet on different steps",
+        "Rest your elbows on your knees and look up"
+      ],
+      "prompt": {
+        "action": "sits on wide stone steps with feet on different steps, elbows resting on the knees, hands loosely clasped, looking up at the camera",
+        "outfit": {
+          "women": "a beige trench coat, black turtleneck, dark jeans, white sneakers",
+          "men": "a beige trench coat, black turtleneck, dark jeans, white sneakers"
+        },
+        "scene": "Wide stone steps of an old city building, pigeons, soft overcast light"
+      }
+    },
+    {
+      "id": "street_pole_lean_m",
+      "name": "Pole Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "shoulder on the pole",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "look at your phone",
+          "anchor": "head"
+        },
+        {
+          "text": "cross your ankles",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Lean one shoulder against a pole",
+        "Cross your ankles",
+        "Look down at your phone"
+      ],
+      "prompt": {
+        "action": "leans one shoulder against a street pole, ankles crossed, looking down at a phone in one hand",
+        "outfit": {
+          "women": "a white oversized hoodie, wide light-grey cargo pants, white sneakers",
+          "men": "a white oversized hoodie, wide light-grey cargo pants, white sneakers"
+        },
+        "scene": "Old city street, stone building wall and a no-parking sign, afternoon sun"
+      }
+    },
+    {
+      "id": "street_doorway_foot_m",
+      "name": "Doorway Foot-Up",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "back against the wall",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "one foot up on the wall",
+          "anchor": "feet"
+        },
+        {
+          "text": "hand in your pocket",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Lean your back against a wall or doorway",
+        "Put one foot flat against the wall behind you",
+        "Hand in pocket, look to the side"
+      ],
+      "prompt": {
+        "action": "leans back against a dark wooden doorway with one foot flat against the wall behind, one hand in a pocket, looking to the side",
+        "outfit": {
+          "women": "a fitted white tee, baggy light-wash jeans, black loafers",
+          "men": "a fitted white tee, baggy light-wash jeans, black loafers"
+        },
+        "scene": "Brick building entrance with a big black door and stone steps"
+      }
+    },
+    {
+      "id": "street_crosswalk_walk_m",
+      "name": "Crosswalk Walk",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "mid-step walk",
+          "anchor": "legs"
+        },
+        {
+          "text": "look back over your shoulder",
+          "anchor": "head"
+        },
+        {
+          "text": "hands in jacket pockets",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Walk across the crosswalk",
+        "Look back over your shoulder mid-step",
+        "Keep your hands in your pockets"
+      ],
+      "prompt": {
+        "action": "walks across a city crosswalk mid-step, looking back over the shoulder at the camera, hands in jacket pockets",
+        "outfit": {
+          "women": "a black leather jacket, black mini skirt, knee-high black boots",
+          "men": "a black leather jacket, straight blue jeans, black boots"
+        },
+        "scene": "Busy downtown crosswalk at dusk, glass towers, car headlights, street lights coming on"
+      }
+    },
+    {
+      "id": "street_steps_sit_m",
+      "name": "Steps Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "elbows on your knees",
+          "anchor": "hands"
+        },
+        {
+          "text": "feet on different steps",
+          "anchor": "feet"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on outdoor steps",
+        "Put your feet on different steps",
+        "Rest your elbows on your knees and look up"
+      ],
+      "prompt": {
+        "action": "sits on wide stone steps with feet on different steps, elbows resting on the knees, hands loosely clasped, looking up at the camera",
+        "outfit": {
+          "women": "a beige trench coat, black turtleneck, dark jeans, white sneakers",
+          "men": "a beige trench coat, black turtleneck, dark jeans, white sneakers"
+        },
+        "scene": "Wide stone steps of an old city building, pigeons, soft overcast light"
+      }
+    }
+  ]
+}

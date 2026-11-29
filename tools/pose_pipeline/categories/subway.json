@@ -1,0 +1,341 @@
+{
+  "category": {
+    "id": "subway",
+    "name": "Subway & Train",
+    "color": "#5C7CFA",
+    "season": null,
+    "order": 16,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a city subway"
+  },
+  "research": "Pinterest 'subway photo ideas' (NYC, London, couple, men). Pins: metro stairs, leaning on a pole inside the train, waiting on the platform as the train passes.",
+  "poses": [
+    {
+      "id": "subway_pole_lean",
+      "name": "Pole Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hold the pole",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look out the window",
+          "anchor": "head"
+        },
+        {
+          "text": "cross your feet",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Hold the pole with one hand",
+        "Lean your shoulder against it",
+        "Look out of the window"
+      ],
+      "prompt": {
+        "action": "stands inside a subway car holding the metal pole with one hand, shoulder leaning on it, looking out of the window, feet crossed",
+        "outfit": {
+          "women": "a long black coat, grey knit scarf, black jeans, white sneakers"
+        },
+        "scene": "Inside a New York subway car with orange seats and fluorescent light"
+      }
+    },
+    {
+      "id": "subway_stairs_walk",
+      "name": "Station Stairs",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "walk up the stairs",
+          "anchor": "legs"
+        },
+        {
+          "text": "look back down",
+          "anchor": "head"
+        },
+        {
+          "text": "hand on the rail",
+          "anchor": "rightHand"
+        }
+      ],
+      "steps": [
+        "Walk up the station stairs",
+        "Hold the rail lightly",
+        "Look back down at the camera"
+      ],
+      "prompt": {
+        "action": "walks up subway station stairs holding the handrail, looking back down over the shoulder at the camera",
+        "outfit": {
+          "women": "a beige trench coat, white tee, straight jeans, loafers"
+        },
+        "scene": "Tiled subway station stairs with posters on the walls, daylight from the exit above"
+      }
+    },
+    {
+      "id": "subway_platform_wait",
+      "name": "Platform Wait",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "hands in your pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "train rushing past",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand on the platform",
+        "Hands in your coat pockets",
+        "Hold still while the train passes"
+      ],
+      "prompt": {
+        "action": "stands still on the platform with hands in coat pockets while a train rushes past behind in a motion blur, looking at the camera",
+        "outfit": {
+          "women": "a red wool coat, black turtleneck, black trousers"
+        },
+        "scene": "London Underground platform with the tube sign and curved tiled wall"
+      }
+    },
+    {
+      "id": "subway_seat_window",
+      "name": "Window Seat",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "head against the window",
+          "anchor": "head"
+        },
+        {
+          "text": "earbuds in",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "hands in your lap",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Sit by the window",
+        "Lean your head against it",
+        "Look out, lost in thought"
+      ],
+      "prompt": {
+        "action": "sits by the window of a train with the head resting against the glass, earbuds in, looking out, hands in the lap",
+        "outfit": {
+          "women": "a grey hoodie under a denim jacket"
+        },
+        "scene": "Commuter train at golden hour, warm sunlight streaming through the windows"
+      }
+    },
+    {
+      "id": "subway_m_bench_wait",
+      "name": "Bench Wait",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "elbows on your knees",
+          "anchor": "hands"
+        },
+        {
+          "text": "look down the tracks",
+          "anchor": "head"
+        },
+        {
+          "text": "feet wide",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Sit on the platform bench",
+        "Lean forward, elbows on your knees",
+        "Look down the tracks"
+      ],
+      "prompt": {
+        "action": "sits on a subway platform bench leaning forward with elbows on knees, looking down the tracks",
+        "outfit": {
+          "men": "a black puffer jacket, grey hoodie, black jeans, white sneakers"
+        },
+        "scene": "Underground platform with tiled walls and station signs"
+      }
+    },
+    {
+      "id": "subway_m_door_lean",
+      "name": "Door Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "back against the doors",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "hands in your pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean back against the train doors",
+        "Hands in your pockets",
+        "Look straight at the camera"
+      ],
+      "prompt": {
+        "action": "leans back against closed subway train doors, hands in coat pockets, looking straight at the camera",
+        "outfit": {
+          "men": "a long camel coat, black turtleneck, black trousers, boots"
+        },
+        "scene": "Inside a quiet subway car with fluorescent light"
+      }
+    },
+    {
+      "id": "subway_m_turnstile",
+      "name": "Turnstile Walk",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "walk through mid-step",
+          "anchor": "legs"
+        },
+        {
+          "text": "card in your hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look ahead",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk through the turnstile",
+        "Hold your card in one hand",
+        "Look ahead mid-step"
+      ],
+      "prompt": {
+        "action": "walks through a subway turnstile mid-step holding a metro card, looking ahead",
+        "outfit": {
+          "men": "a navy bomber jacket, white tee, grey trousers, sneakers"
+        },
+        "scene": "Busy subway station entrance with turnstiles and signs"
+      }
+    },
+    {
+      "id": "subway_m_stairs_sit",
+      "name": "Stairs Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "sit on the stairs",
+          "anchor": "hips"
+        },
+        {
+          "text": "arms on your knees",
+          "anchor": "hands"
+        },
+        {
+          "text": "headphones on",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the station stairs",
+        "Rest your arms on your knees",
+        "Headphones on, look at the camera"
+      ],
+      "prompt": {
+        "action": "sits on station stairs with arms resting on the knees, headphones around the neck, looking at the camera",
+        "outfit": {
+          "men": "an olive overshirt, black tee, black jeans, sneakers"
+        },
+        "scene": "Tiled subway station stairway with daylight from above"
+      }
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "version": 2,
+  "categories": [
+    {
+      "id": "mirror_selfie",
+      "name": "Mirror Selfie",
+      "color": "#FF9EC7",
+      "season": null
+    },
+    {
+      "id": "cafe",
+      "name": "Café",
+      "color": "#FF8A5B",
+      "season": null
+    },
+    {
+      "id": "street",
+      "name": "Street",
+      "color": "#FFD23F",
+      "season": null
+    }
+  ],
+  "poses": [
+    {
+      "id": "mirror_face_cover",
+      "category": "mirror_selfie",
+      "name": "Face Cover",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "tags": [
+        "no-face",
+        "standing",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "phone covers your face",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hand in pocket",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand facing the mirror, feet hip-width apart",
+        "Hold the phone right in front of your face",
+        "Slip your other hand into a pocket and relax one knee"
+      ]
+    },
+    {
+      "id": "mirror_face_cover_m",
+      "category": "mirror_selfie",
+      "name": "Face Cover",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "tags": [
+        "no-face",
+        "standing",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "phone covers your face",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hand in pocket",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand facing the mirror, feet hip-width apart",
+        "Hold the phone right in front of your face",
+        "Slip your other hand into a pocket and relax one knee"
+      ]
+    },
+    {
+      "id": "cafe_chin_rest",
+      "category": "cafe",
+      "name": "Chin Rest",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "tags": [
+        "sitting",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "chin on your hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look out the window",
+          "anchor": "head"
+        },
+        {
+          "text": "drink on the table",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Sit at the table with a drink in front of you",
+        "Rest your chin on one hand",
+        "Look away towards the window"
+      ]
+    },
+    {
+      "id": "street_pole_lean_m",
+      "category": "street",
+      "name": "Pole Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "tags": [
+        "standing",
+        "face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "shoulder on the pole",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "look at your phone",
+          "anchor": "head"
+        },
+        {
+          "text": "cross your ankles",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Lean one shoulder against a pole",
+        "Cross your ankles",
+        "Look down at your phone"
+      ]
+    }
+  ]
+}

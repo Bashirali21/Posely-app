@@ -1,0 +1,341 @@
+{
+  "category": {
+    "id": "museum",
+    "name": "Museum & Gallery",
+    "color": "#F2E8CF",
+    "season": null,
+    "order": 18,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, in an art museum"
+  },
+  "research": "Pinterest 'museum photo ideas' (aesthetic, couple, friends, alone, sitting, outfit). Pins: sitting on the gallery bench, looking at a painting from behind, walking past sculptures.",
+  "poses": [
+    {
+      "id": "museum_bench_sit",
+      "name": "Gallery Bench",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "no-face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "sit facing the art",
+          "anchor": "hips"
+        },
+        {
+          "text": "back to the camera",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "hands on the bench",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Sit on the gallery bench",
+        "Face the painting, back to the camera",
+        "Rest your hands beside you"
+      ],
+      "prompt": {
+        "action": "sits on a gallery bench with the back to the camera, looking up at a huge painting, hands resting on the bench",
+        "outfit": {
+          "women": "a black slip dress, white sneakers, hair in a low bun"
+        },
+        "scene": "Art museum gallery with a giant classical painting and polished wooden floor"
+      }
+    },
+    {
+      "id": "museum_painting_side",
+      "name": "Side by Art",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "turn to the painting",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "hands behind your back",
+          "anchor": "hands"
+        },
+        {
+          "text": "profile to the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand next to a painting",
+        "Turn your body towards it",
+        "Hold your hands behind your back"
+      ],
+      "prompt": {
+        "action": "stands in profile next to a framed painting, hands clasped behind the back, looking at the art",
+        "outfit": {
+          "women": "a cream knit vest over a white shirt, long pleated skirt, loafers"
+        },
+        "scene": "White gallery wall with a single framed painting and a soft spotlight"
+      }
+    },
+    {
+      "id": "museum_sculpture_walk",
+      "name": "Sculpture Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "walk slowly",
+          "anchor": "legs"
+        },
+        {
+          "text": "glance at the sculpture",
+          "anchor": "head"
+        },
+        {
+          "text": "hand in your pocket",
+          "anchor": "rightHand"
+        }
+      ],
+      "steps": [
+        "Walk slowly through the hall",
+        "Glance at a sculpture as you pass",
+        "Keep one hand in your pocket"
+      ],
+      "prompt": {
+        "action": "walks slowly past white marble sculptures, glancing at one, one hand in a coat pocket",
+        "outfit": {
+          "women": "a long camel coat, black turtleneck, black trousers"
+        },
+        "scene": "Grand museum hall with marble statues and high arched windows"
+      }
+    },
+    {
+      "id": "museum_stairs_lean",
+      "name": "Grand Stairs",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "hand on the banister",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "one foot on a higher step",
+          "anchor": "feet"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand on the grand staircase",
+        "Rest a hand on the banister",
+        "Put one foot a step higher"
+      ],
+      "prompt": {
+        "action": "stands on a grand marble staircase with one hand on the banister and one foot on the step above, looking at the camera",
+        "outfit": {
+          "women": "a burgundy midi dress, black boots"
+        },
+        "scene": "Ornate museum staircase with marble columns"
+      }
+    },
+    {
+      "id": "museum_m_hands_pockets",
+      "name": "Gallery Stand",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "no-face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "back to the camera",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "hands in your pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "feet apart",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Stand facing a big painting",
+        "Back to the camera",
+        "Hands in your pockets"
+      ],
+      "prompt": {
+        "action": "stands with the back to the camera in front of a huge painting, hands in pockets, feet apart",
+        "outfit": {
+          "men": "a long black coat, black trousers, white sneakers"
+        },
+        "scene": "Museum gallery with a giant classical painting"
+      }
+    },
+    {
+      "id": "museum_m_bench_lean",
+      "name": "Bench Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "lean back on your hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "legs crossed",
+          "anchor": "legs"
+        },
+        {
+          "text": "look up at the art",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the gallery bench",
+        "Lean back on your hands",
+        "Look up at the art"
+      ],
+      "prompt": {
+        "action": "sits on a wooden gallery bench leaning back on both hands, legs crossed at the ankles, looking up at a painting",
+        "outfit": {
+          "men": "a cream knit sweater, brown trousers, loafers"
+        },
+        "scene": "Bright modern art gallery with white walls"
+      }
+    },
+    {
+      "id": "museum_m_sculpture_mimic",
+      "name": "Statue Mimic",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "copy the statue's pose",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "hand on your chin",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "serious face",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand next to a statue",
+        "Copy its pose",
+        "Keep a straight face"
+      ],
+      "prompt": {
+        "action": "stands next to a marble statue copying its thinking pose, hand on chin, straight serious face",
+        "outfit": {
+          "men": "a black turtleneck, grey trousers, white sneakers"
+        },
+        "scene": "Museum hall with marble sculptures"
+      }
+    },
+    {
+      "id": "museum_m_corridor",
+      "name": "Corridor Walk",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "walk slowly",
+          "anchor": "legs"
+        },
+        {
+          "text": "glance at a painting",
+          "anchor": "head"
+        },
+        {
+          "text": "hand in your pocket",
+          "anchor": "rightHand"
+        }
+      ],
+      "steps": [
+        "Walk down the gallery corridor",
+        "Glance at a painting as you pass",
+        "One hand in your pocket"
+      ],
+      "prompt": {
+        "action": "walks down a long gallery corridor glancing at a painting, one hand in a pocket",
+        "outfit": {
+          "men": "a navy blazer over a white tee, beige trousers, loafers"
+        },
+        "scene": "Long museum corridor lined with framed paintings"
+      }
+    }
+  ]
+}

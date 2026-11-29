@@ -1,0 +1,341 @@
+{
+  "category": {
+    "id": "rooftop",
+    "name": "Rooftop",
+    "color": "#FF922B",
+    "season": null,
+    "order": 19,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a city rooftop"
+  },
+  "research": "Pinterest 'rooftop photo ideas' (aesthetic, sunset, night, friends, couple, dinner). Pins: leaning on the railing with the skyline, sitting on the ledge at sunset, rooftop dinner table.",
+  "poses": [
+    {
+      "id": "rooftop_railing_lean",
+      "name": "Skyline Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "elbows on the railing",
+          "anchor": "hands"
+        },
+        {
+          "text": "look over your shoulder",
+          "anchor": "head"
+        },
+        {
+          "text": "cross your ankles",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Lean back on the railing",
+        "Rest your elbows on it",
+        "Look over your shoulder"
+      ],
+      "prompt": {
+        "action": "leans back against a rooftop railing with elbows resting on it, ankles crossed, looking over the shoulder at the camera",
+        "outfit": {
+          "women": "a white linen co-ord set, gold sandals"
+        },
+        "scene": "City skyline at sunset behind, warm golden light"
+      }
+    },
+    {
+      "id": "rooftop_ledge_sit",
+      "name": "Ledge Sit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "sit on the ledge",
+          "anchor": "hips"
+        },
+        {
+          "text": "legs dangling",
+          "anchor": "legs"
+        },
+        {
+          "text": "look at the city",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on a safe low ledge",
+        "Let your legs hang down",
+        "Look out at the city"
+      ],
+      "prompt": {
+        "action": "sits on a low safe rooftop wall with legs hanging down, looking out at the city lights",
+        "outfit": {
+          "women": "a black leather jacket, white tee, black jeans, boots"
+        },
+        "scene": "Rooftop at blue hour, city lights coming on"
+      }
+    },
+    {
+      "id": "rooftop_dinner",
+      "name": "Rooftop Dinner",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "glass in your hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "laugh",
+          "anchor": "head"
+        },
+        {
+          "text": "elbow on the table",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Sit at the table",
+        "Hold up your glass",
+        "Laugh at something off camera"
+      ],
+      "prompt": {
+        "action": "sits at a candle-lit rooftop dinner table holding a glass of wine, laughing at something off camera",
+        "outfit": {
+          "women": "a black satin top, gold earrings"
+        },
+        "scene": "Rooftop restaurant with string lights and the skyline at night"
+      }
+    },
+    {
+      "id": "rooftop_wind_walk",
+      "name": "Windy Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "walk towards the camera",
+          "anchor": "legs"
+        },
+        {
+          "text": "hand pushing your hair back",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "squint at the sun",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk towards the camera",
+        "Push your hair back from your face",
+        "Squint into the sun"
+      ],
+      "prompt": {
+        "action": "walks towards the camera across a sunny rooftop, one hand pushing the hair back in the wind",
+        "outfit": {
+          "women": "a flowing white sundress"
+        },
+        "scene": "Sunny rooftop terrace with plants, water towers and blue sky"
+      }
+    },
+    {
+      "id": "rooftop_m_ledge_lean",
+      "name": "City Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "forearms on the ledge",
+          "anchor": "hands"
+        },
+        {
+          "text": "look over the city",
+          "anchor": "head"
+        },
+        {
+          "text": "one foot crossed",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Lean your forearms on the ledge",
+        "Cross one foot behind the other",
+        "Look out over the city"
+      ],
+      "prompt": {
+        "action": "leans forearms on a rooftop ledge looking out over the city, one foot crossed behind the other",
+        "outfit": {
+          "men": "a black overshirt, white tee, black trousers, boots"
+        },
+        "scene": "City skyline at sunset from a rooftop"
+      }
+    },
+    {
+      "id": "rooftop_m_chair_sit",
+      "name": "Lounge Chair",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "lean back",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "drink in hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "ankle on your knee",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Sit back in a lounge chair",
+        "Hold a drink",
+        "Rest one ankle on your knee"
+      ],
+      "prompt": {
+        "action": "sits back in a rooftop lounge chair holding a drink, one ankle on the other knee",
+        "outfit": {
+          "men": "a white linen shirt, beige trousers, loafers"
+        },
+        "scene": "Rooftop bar with string lights at dusk"
+      }
+    },
+    {
+      "id": "rooftop_m_stairs_walk",
+      "name": "Rooftop Stairs",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "walk down the stairs",
+          "anchor": "legs"
+        },
+        {
+          "text": "hand on the rail",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk down the rooftop stairs",
+        "Hold the rail",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "walks down metal rooftop stairs holding the rail, looking at the camera",
+        "outfit": {
+          "men": "a denim jacket, white tee, black jeans, white sneakers"
+        },
+        "scene": "Industrial rooftop with water towers and blue sky"
+      }
+    },
+    {
+      "id": "rooftop_m_night_skyline",
+      "name": "Night Skyline",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "no-face",
+        "night"
+      ],
+      "hints": [
+        {
+          "text": "back to the camera",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "hands in your pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the lights",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand facing the skyline",
+        "Back to the camera",
+        "Hands in your pockets"
+      ],
+      "prompt": {
+        "action": "stands with the back to the camera facing the city lights at night, hands in pockets",
+        "outfit": {
+          "men": "a black leather jacket"
+        },
+        "scene": "Rooftop at night with the glowing skyline"
+      }
+    }
+  ]
+}

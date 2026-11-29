@@ -1,0 +1,341 @@
+{
+  "category": {
+    "id": "snow_day",
+    "name": "Snow Day",
+    "color": "#D0EBFF",
+    "season": null,
+    "order": 24,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, outside on a snowy day"
+  },
+  "research": "Pinterest 'snow photo ideas' (men, aesthetic, instagram, couple, night, friends). Pins: catching snowflakes, lying in the snow, walking a snowy street, cosy knits.",
+  "poses": [
+    {
+      "id": "snow_catch_flakes",
+      "name": "Catch Snowflakes",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "tongue out or look up",
+          "anchor": "head"
+        },
+        {
+          "text": "palm up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "scarf up",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Look up at the falling snow",
+        "Hold out one palm",
+        "Catch the flakes and laugh"
+      ],
+      "prompt": {
+        "action": "looks up at falling snow with one gloved palm held out, catching snowflakes, laughing",
+        "outfit": {
+          "women": "a red knit beanie, cream scarf, black puffer jacket"
+        },
+        "scene": "Snow falling in a city park, snowy trees behind"
+      }
+    },
+    {
+      "id": "snow_angel",
+      "name": "Snow Angel",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "lying",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "arms out wide",
+          "anchor": "hands"
+        },
+        {
+          "text": "legs apart",
+          "anchor": "legs"
+        },
+        {
+          "text": "smile up",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lie on your back in the snow",
+        "Spread your arms and legs",
+        "Smile up at the camera"
+      ],
+      "prompt": {
+        "action": "lies on the back in fresh snow making a snow angel, arms and legs spread, smiling up, photographed from above",
+        "outfit": {
+          "women": "a white puffer jacket, beige beanie, black snow pants, boots"
+        },
+        "scene": "Fresh untouched snow on a field"
+      }
+    },
+    {
+      "id": "snow_street_walk",
+      "name": "Snowy Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hands in your pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "walk towards the camera",
+          "anchor": "legs"
+        },
+        {
+          "text": "chin in the scarf",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk towards the camera",
+        "Hands deep in your pockets",
+        "Tuck your chin into your scarf"
+      ],
+      "prompt": {
+        "action": "walks towards the camera down a snowy street, hands in coat pockets, chin tucked into a big scarf",
+        "outfit": {
+          "women": "a long grey wool coat, chunky white scarf, black boots"
+        },
+        "scene": "Snowy European street with warm shop windows and snow falling"
+      }
+    },
+    {
+      "id": "snow_cabin_mug",
+      "name": "Cabin Mug",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "cozy"
+      ],
+      "hints": [
+        {
+          "text": "mug with both hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "steam near your face",
+          "anchor": "head"
+        },
+        {
+          "text": "lean on the doorframe",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Lean in the cabin doorway",
+        "Hold a hot drink with both hands",
+        "Blow on the steam"
+      ],
+      "prompt": {
+        "action": "leans in a wooden cabin doorway holding a steaming mug with both hands, blowing on it",
+        "outfit": {
+          "women": "a chunky cream knit sweater, wool socks"
+        },
+        "scene": "Snowy mountain cabin porch, snow-covered pine trees"
+      }
+    },
+    {
+      "id": "snow_m_snowball",
+      "name": "Snowball Throw",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "action",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "arm back to throw",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "aim at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "feet wide",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Pack a snowball",
+        "Pull your arm back",
+        "Aim at the camera and grin"
+      ],
+      "prompt": {
+        "action": "pulls an arm back to throw a snowball toward the camera, grinning, feet wide in the snow",
+        "outfit": {
+          "men": "a black puffer jacket, grey beanie, black snow pants, boots"
+        },
+        "scene": "Snowy park with snow-covered trees"
+      }
+    },
+    {
+      "id": "snow_m_bench_sit",
+      "name": "Snowy Bench",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "cozy"
+      ],
+      "hints": [
+        {
+          "text": "sit on the snowy bench",
+          "anchor": "hips"
+        },
+        {
+          "text": "coffee in both hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "breath in the air",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on a snowy bench",
+        "Hold a hot coffee with both hands",
+        "Look away, breath visible"
+      ],
+      "prompt": {
+        "action": "sits on a snow-covered park bench holding a hot coffee with both hands, looking away, breath visible in the cold",
+        "outfit": {
+          "men": "a long grey wool coat, black scarf, beanie, boots"
+        },
+        "scene": "Snowy park path with old lamps"
+      }
+    },
+    {
+      "id": "snow_m_hood_walk",
+      "name": "Hood Up Walk",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hood up",
+          "anchor": "head"
+        },
+        {
+          "text": "hands in your pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "walk through the snow",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Pull your hood up",
+        "Hands in your pockets",
+        "Walk toward the camera through the snow"
+      ],
+      "prompt": {
+        "action": "walks toward the camera through falling snow with the hood up, hands in pockets",
+        "outfit": {
+          "men": "an olive parka with a fur hood, black jeans, boots"
+        },
+        "scene": "Snowy city street with warm shop lights"
+      }
+    },
+    {
+      "id": "snow_m_ski_lean",
+      "name": "Ski Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "sport"
+      ],
+      "hints": [
+        {
+          "text": "lean on your skis",
+          "anchor": "hands"
+        },
+        {
+          "text": "goggles on your head",
+          "anchor": "head"
+        },
+        {
+          "text": "one boot crossed",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Stand your skis upright",
+        "Lean on them",
+        "Goggles up on your head"
+      ],
+      "prompt": {
+        "action": "leans on upright skis planted in the snow, goggles pushed up on the head, one boot crossed over the other",
+        "outfit": {
+          "men": "a red ski jacket, black ski pants, ski boots"
+        },
+        "scene": "Ski slope with mountains and pine trees behind"
+      }
+    }
+  ]
+}

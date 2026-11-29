@@ -1,0 +1,349 @@
+{
+  "category": {
+    "id": "graduation",
+    "name": "Graduation",
+    "color": "#3D5AFE",
+    "season": null,
+    "order": 11,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, on graduation day on campus"
+  },
+  "research": "Pinterest 'graduation photo poses': walking towards the camera with the gown open and the cap in hand, adjusting the stole and looking down, cap toss, holding the diploma.",
+  "poses": [
+    {
+      "id": "grad_walk_cap",
+      "name": "Campus Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "cap in your hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "walk towards the camera",
+          "anchor": "legs"
+        },
+        {
+          "text": "big smile",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk towards the camera",
+        "Hold your cap at your side",
+        "Smile wide"
+      ],
+      "prompt": {
+        "action": "walks towards the camera on a campus path holding a graduation cap at the side, gown open, big smile",
+        "outfit": {
+          "women": "an open black graduation gown over a white dress, a gold stole",
+          "men": "an open black graduation gown over a white shirt and tie, a gold stole"
+        },
+        "scene": "Campus path lined with trees and old brick buildings"
+      }
+    },
+    {
+      "id": "grad_stole_fix",
+      "name": "Stole Adjust",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "hold your stole",
+          "anchor": "hands"
+        },
+        {
+          "text": "look down",
+          "anchor": "head"
+        },
+        {
+          "text": "shoulders back",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold both sides of your stole",
+        "Pull it straight",
+        "Look down with a proud smile"
+      ],
+      "prompt": {
+        "action": "holds both sides of the graduation stole, adjusting it, looking down with a proud smile",
+        "outfit": {
+          "women": "a dark green graduation gown, red stole, hair down",
+          "men": "a dark green graduation gown, red stole, white shirt"
+        },
+        "scene": "Green bushes and a garden behind, soft daylight"
+      }
+    },
+    {
+      "id": "grad_cap_toss",
+      "name": "Cap Toss",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "throw the cap up high",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look up",
+          "anchor": "head"
+        },
+        {
+          "text": "arms wide",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Throw your cap up into the air",
+        "Look up at it",
+        "Open your arms wide"
+      ],
+      "prompt": {
+        "action": "throws a graduation cap high into the air, looking up with arms wide and laughing",
+        "outfit": {
+          "women": "a black graduation gown, gold stole",
+          "men": "a black graduation gown, gold stole"
+        },
+        "scene": "University lawn in front of a grand stone building, blue sky"
+      }
+    },
+    {
+      "id": "grad_diploma",
+      "name": "Diploma Hold",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "diploma at your chest",
+          "anchor": "hands"
+        },
+        {
+          "text": "smile at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Hold your diploma at chest height",
+        "Put your weight on one leg",
+        "Smile at the camera"
+      ],
+      "prompt": {
+        "action": "stands holding a diploma at chest height with both hands, weight on one leg, smiling at the camera",
+        "outfit": {
+          "women": "a black graduation gown and cap, white sneakers",
+          "men": "a black graduation gown and cap, black shoes"
+        },
+        "scene": "Long white-columned corridor on campus"
+      }
+    },
+    {
+      "id": "grad_walk_cap_m",
+      "name": "Campus Walk",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "cap in your hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "walk towards the camera",
+          "anchor": "legs"
+        },
+        {
+          "text": "big smile",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk towards the camera",
+        "Hold your cap at your side",
+        "Smile wide"
+      ],
+      "prompt": {
+        "action": "walks towards the camera on a campus path holding a graduation cap at the side, gown open, big smile",
+        "outfit": {
+          "women": "an open black graduation gown over a white dress, a gold stole",
+          "men": "an open black graduation gown over a white shirt and tie, a gold stole"
+        },
+        "scene": "Campus path lined with trees and old brick buildings"
+      }
+    },
+    {
+      "id": "grad_stole_fix_m",
+      "name": "Stole Adjust",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "hold your stole",
+          "anchor": "hands"
+        },
+        {
+          "text": "look down",
+          "anchor": "head"
+        },
+        {
+          "text": "shoulders back",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold both sides of your stole",
+        "Pull it straight",
+        "Look down with a proud smile"
+      ],
+      "prompt": {
+        "action": "holds both sides of the graduation stole, adjusting it, looking down with a proud smile",
+        "outfit": {
+          "women": "a dark green graduation gown, red stole, hair down",
+          "men": "a dark green graduation gown, red stole, white shirt"
+        },
+        "scene": "Green bushes and a garden behind, soft daylight"
+      }
+    },
+    {
+      "id": "grad_cap_toss_m",
+      "name": "Cap Toss",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "throw the cap up high",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look up",
+          "anchor": "head"
+        },
+        {
+          "text": "arms wide",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Throw your cap up into the air",
+        "Look up at it",
+        "Open your arms wide"
+      ],
+      "prompt": {
+        "action": "throws a graduation cap high into the air, looking up with arms wide and laughing",
+        "outfit": {
+          "women": "a black graduation gown, gold stole",
+          "men": "a black graduation gown, gold stole"
+        },
+        "scene": "University lawn in front of a grand stone building, blue sky"
+      }
+    },
+    {
+      "id": "grad_diploma_m",
+      "name": "Diploma Hold",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "diploma at your chest",
+          "anchor": "hands"
+        },
+        {
+          "text": "smile at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Hold your diploma at chest height",
+        "Put your weight on one leg",
+        "Smile at the camera"
+      ],
+      "prompt": {
+        "action": "stands holding a rolled white paper diploma tied with a red ribbon at chest height with both hands, no phone, weight on one leg, smiling at the camera",
+        "outfit": {
+          "women": "a black graduation gown and cap, white sneakers",
+          "men": "a black graduation gown and cap, black shoes"
+        },
+        "scene": "Long white-columned corridor on campus"
+      }
+    }
+  ]
+}

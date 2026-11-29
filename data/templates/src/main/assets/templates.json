@@ -1,0 +1,78 @@
+{
+ "version": 1,
+ "scene_base_url": "",
+ "categories": [
+  {
+   "id": "time_travel",
+   "title": "Time Travel",
+   "templates": [
+    {
+     "id": "tt_80s_studio_m",
+     "name": "80s studio",
+     "gender": "m",
+     "scene": "templates/tt_80s_studio_m.jpg",
+     "url": "https://posely-poses.pages.dev/templates/time_travel/tt_80s_studio_m.jpg"
+    },
+    {
+     "id": "tt_60s_mod_w",
+     "name": "60s mod",
+     "gender": "w",
+     "scene": "templates/tt_60s_mod_w.jpg",
+     "url": "https://posely-poses.pages.dev/templates/time_travel/tt_60s_mod_w.jpg"
+    }
+   ]
+  },
+  {
+   "id": "collectibles",
+   "title": "Collectibles",
+   "templates": [
+    {
+     "id": "co_toy_box_m",
+     "name": "Toy box",
+     "gender": "m",
+     "scene": "templates/co_toy_box_m.jpg",
+     "url": "https://posely-poses.pages.dev/templates/collectibles/co_toy_box_m.jpg"
+    }
+   ]
+  },
+  {
+   "id": "lofi_film",
+   "title": "Lo-fi and Film",
+   "templates": [
+    {
+     "id": "lf_35mm_park_m",
+     "name": "35mm park",
+     "gender": "m",
+     "scene": "templates/lf_35mm_park_m.jpg",
+     "url": "https://posely-poses.pages.dev/templates/lofi_film/lf_35mm_park_m.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cinematic",
+   "title": "Cinematic",
+   "templates": [
+    {
+     "id": "ci_scifi_hero_w",
+     "name": "Scifi hero",
+     "gender": "w",
+     "scene": "templates/ci_scifi_hero_w.jpg",
+     "url": "https://posely-poses.pages.dev/templates/cinematic/ci_scifi_hero_w.jpg"
+    }
+   ]
+  },
+  {
+   "id": "luxury",
+   "title": "Luxury",
+   "templates": [
+    {
+     "id": "lx_old_money_villa_m",
+     "name": "Old money villa",
+     "gender": "m",
+     "scene": "templates/lx_old_money_villa_m.jpg",
+     "url": "https://posely-poses.pages.dev/templates/luxury/lx_old_money_villa_m.jpg"
+    }
+   ]
+  }
+ ]
+}

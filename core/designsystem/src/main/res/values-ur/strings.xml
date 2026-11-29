@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_continue">جاری رکھیں</string>
+    <string name="action_skip">چھوڑیں</string>
+    <string name="action_get_started">شروع کریں</string>
+    <string name="action_retry">دوبارہ کوشش کریں</string>
+    <string name="action_close">بند کریں</string>
+    <string name="action_back">واپس</string>
+
+    <string name="error_no_network">آپ آف لائن ہیں۔ کنکشن چیک کر کے دوبارہ کوشش کریں۔</string>
+    <string name="error_timeout">بہت دیر لگ گئی۔ دوبارہ کوشش کریں۔</string>
+    <string name="error_not_found">یہ نہیں ملا۔</string>
+    <string name="error_update_required">جاری رکھنے کے لیے ایپ اپڈیٹ کریں۔</string>
+    <string name="error_storage">یہ فون میں محفوظ نہیں ہو سکا۔</string>
+    <string name="error_generic">کچھ گڑبڑ ہو گئی۔ دوبارہ کوشش کریں۔</string>
+
+    <string name="language_title">اپنی زبان چنیں</string>
+    <string name="language_subtitle">آپ اسے ہوم اسکرین سے کبھی بھی بدل سکتے ہیں۔</string>
+
+    <string name="onboarding_1_title">کیمرے کے سامنے کبھی مت گھبرائیں</string>
+    <string name="onboarding_1_body">کوئی ٹرینڈنگ پوز چنیں، ہم بتائیں گے بالکل کیسے کھڑا ہونا ہے۔</string>
+    <string name="onboarding_2_title">گائیڈ کے ساتھ لائن اپ کریں</string>
+    <string name="onboarding_2_body">پوز کا خاکہ آپ کے کیمرے پر چھوٹے اشاروں کے ساتھ نظر آتا ہے۔ بس میچ کریں اور تصویر لیں۔</string>
+    <string name="onboarding_3_title">مجھے پوز دکھائیں</string>
+    <string name="onboarding_3_body">آپ اسے کبھی بھی بدل سکتے ہیں۔</string>
+    <string name="gender_women">خواتین</string>
+    <string name="gender_men">مرد</string>
+    <string name="gender_everyone">سب</string>
+
+    <string name="home_filter_for_you">آپ کے لیے</string>
+    <string name="home_filter_no_face">چہرہ چھپا ہوا</string>
+    <string name="home_saved">محفوظ پوز</string>
+    <string name="home_pro">Posely Pro</string>
+
+    <string name="poses_filter_all">سب</string>
+    <string name="poses_filter_solo">اکیلے</string>
+    <string name="poses_filter_couple">کپل</string>
+    <string name="poses_filter_group">دوست</string>
+    <string name="poses_empty">یہاں ابھی کوئی پوز نہیں۔</string>
+    <string name="poses_saved_title">محفوظ</string>
+    <string name="poses_saved_empty">کسی پوز پر دل دبائیں تاکہ وہ یہاں محفوظ ہو جائے۔</string>
+    <string name="pose_pro">Pro</string>
+    <string name="pose_save">پوز محفوظ کریں</string>
+    <string name="pose_unsave">محفوظ سے ہٹائیں</string>
+    <string name="pose_open">%1$s کھولیں</string>
+
+    <string name="unlock_title">یہ پوز ان لاک کریں</string>
+    <plurals name="unlock_body">
+        <item quantity="one">تمام پوز کے لیے Pro لیں، یا ایک مختصر اشتہار دیکھ کر یہ پوز %d گھنٹے کے لیے استعمال کریں۔</item>
+        <item quantity="other">تمام پوز کے لیے Pro لیں، یا ایک مختصر اشتہار دیکھ کر یہ پوز %d گھنٹوں کے لیے استعمال کریں۔</item>
+    </plurals>
+    <string name="unlock_go_pro">Pro لیں</string>
+    <string name="unlock_watch_ad">اشتہار دیکھیں</string>
+    <string name="unlock_ad_unavailable">ابھی کوئی اشتہار نہیں۔ تھوڑی دیر بعد کوشش کریں۔</string>
+    <string name="unlock_ad_no_reward">پوز ان لاک کرنے کے لیے پورا اشتہار دیکھیں۔</string>
+
+    <string name="camera_permission_title">کیمرے کی اجازت درکار ہے</string>
+    <string name="camera_permission_body">Posely آپ کے لائیو کیمرے پر پوز گائیڈ دکھاتا ہے۔ تصاویر آپ کے فون میں ہی رہتی ہیں۔</string>
+    <string name="camera_permission_allow">کیمرے کی اجازت دیں</string>
+    <string name="camera_guide">گائیڈ</string>
+    <string name="camera_size">سائز</string>
+    <string name="camera_take_photo">تصویر لیں</string>
+    <string name="camera_switch">کیمرا بدلیں</string>
+    <string name="camera_mirror_guide">گائیڈ الٹا کریں</string>
+    <string name="camera_show_example">مثال کی تصویر دکھائیں یا چھپائیں</string>
+    <string name="camera_gesture_hint">سائز کے لیے پنچ کریں، ہٹانے کے لیے کھینچیں</string>
+    <string name="camera_outline_missing">اس پوز کی گائیڈ ابھی تیار نہیں۔</string>
+    <string name="camera_example_photo">پوز کی مثال</string>
+
+    <string name="paywall_title">Posely Pro</string>
+    <string name="paywall_subtitle">ہر پوز، ہر نیا ڈراپ، کوئی اشتہار نہیں۔</string>
+    <string name="paywall_benefit_1">تمام پوز اور سیزنل پیکس</string>
+    <string name="paywall_benefit_2">ہر ہفتے نئے پوز</string>
+    <string name="paywall_benefit_3">کبھی کوئی اشتہار نہیں</string>
+    <string name="paywall_benefit_4">ایک چھوٹی انڈی ایپ کی مدد کریں</string>
+    <string name="paywall_cta">جاری رکھیں</string>
+    <string name="paywall_restore">خریداری بحال کریں</string>
+    <string name="paywall_terms">خودکار طور پر رینیو ہوتا ہے۔ Google Play میں کبھی بھی منسوخ کریں۔</string>
+    <string name="paywall_period_week">فی ہفتہ</string>
+    <string name="paywall_period_month">فی مہینہ</string>
+    <string name="paywall_period_year">فی سال</string>
+    <string name="paywall_best_value">بہترین قیمت</string>
+    <string name="paywall_free_trial">%1$s مفت ٹرائل</string>
+    <string name="paywall_unavailable">پلانز ابھی دستیاب نہیں۔ بعد میں کوشش کریں۔</string>
+
+    <!-- Edge cases -->
+    <string name="offline_banner">آپ آف لائن ہیں۔ پوز اور کیمرا پھر بھی چلتے ہیں۔</string>
+    <string name="unlock_offline">اشتہار دیکھنے کے لیے انٹرنیٹ سے جڑیں۔</string>
+    <string name="paywall_offline">آپ آف لائن ہیں۔ پلانز دیکھنے کے لیے انٹرنیٹ سے جڑیں۔</string>
+    <string name="paywall_pending">ادائیگی زیرِ التوا ہے۔ ادائیگی مکمل ہوتے ہی Pro کھل جائے گا۔</string>
+    <string name="camera_permission_settings">سیٹنگز کھولیں</string>
+    <string name="camera_permission_denied_body">کیمرے کی اجازت بند ہے۔ پوز گائیڈ استعمال کرنے کے لیے سیٹنگز میں اسے آن کریں۔</string>
+    <string name="camera_unavailable">کیمرا شروع نہیں ہو سکا۔ دوسری کیمرا ایپس بند کر کے دوبارہ کوشش کریں۔</string>
+
+    <!-- Settings, my photos, photo preview, splash -->
+    <string name="settings_title">سیٹنگز</string>
+    <string name="settings_general">عمومی</string>
+    <string name="settings_about">مدد اور معلومات</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_show_poses_for">پوز دکھائیں</string>
+    <string name="settings_my_photos">میری تصاویر</string>
+    <string name="settings_rate">Posely کو ریٹ کریں</string>
+    <string name="settings_share">Posely شیئر کریں</string>
+    <string name="settings_privacy">پرائیویسی پالیسی</string>
+    <string name="settings_contact">ہم سے رابطہ کریں</string>
+    <string name="settings_version">ورژن %1$s</string>
+    <string name="settings_share_text">اب کیمرے کے سامنے کبھی نہیں رکتا۔ Posely آزمائیں: %1$s</string>
+    <string name="settings_feedback_subject">Posely فیڈبیک</string>
+    <string name="rate_title">Posely پسند آ رہا ہے؟</string>
+    <string name="rate_body">ایپ کو ریٹ کرنے کے لیے ستارے پر ٹیپ کریں۔</string>
+    <string name="rate_submit">ریٹ کریں</string>
+    <string name="rate_not_now">ابھی نہیں</string>
+    <string name="rate_star">%1$d ستارے</string>
+    <string name="photos_title">میری تصاویر</string>
+    <string name="photos_empty_title">ابھی کوئی تصویر نہیں</string>
+    <string name="photos_empty_body">کیمرے سے محفوظ کی گئی تصاویر یہاں نظر آئیں گی۔</string>
+    <string name="photos_share">شیئر</string>
+    <string name="photos_delete">ڈیلیٹ</string>
+    <string name="photos_delete_title">یہ تصویر ڈیلیٹ کریں؟</string>
+    <string name="photos_delete_body">یہ آپ کے فون کی گیلری سے بھی ہٹ جائے گی۔</string>
+    <string name="photos_open">تصویر کھولیں</string>
+    <string name="action_cancel">منسوخ</string>
+    <string name="preview_save">محفوظ کریں</string>
+    <string name="preview_retake">دوبارہ لیں</string>
+    <string name="preview_saved">میری تصاویر میں محفوظ ہو گئی</string>
+    <string name="home_loading_title">آپ کے لیے نئے پوز تلاش ہو رہے ہیں…</string>
+    <string name="home_loading_body">تازہ ترین انداز تیار ہو رہے ہیں۔ بس ایک لمحہ۔</string>
+    <string name="home_settings">سیٹنگز</string>
+    <string name="home_my_photos">میری تصاویر</string>
+    <string name="splash_tag_mirror">مرر سیلفی</string>
+    <string name="splash_tag_cafe">کیفے</string>
+    <string name="splash_tag_night">نائٹ آؤٹ</string>
+</resources>

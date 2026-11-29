@@ -1,0 +1,349 @@
+{
+  "category": {
+    "id": "birthday",
+    "name": "Birthday",
+    "color": "#FF9EC7",
+    "season": null,
+    "order": 9,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a birthday celebration"
+  },
+  "research": "Pinterest 'birthday photoshoot poses women': chin on hands behind a candle-lit cake, blowing out candles, hand gestures near the cake, holding the cake up.",
+  "poses": [
+    {
+      "id": "bday_cake_chin",
+      "name": "Cake Chin Rest",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "chin on your hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "smile at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "cake in front",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Sit behind the cake",
+        "Rest your chin on both hands",
+        "Smile at the camera"
+      ],
+      "prompt": {
+        "action": "sits behind a birthday cake with lit candles, chin resting on both hands, smiling at the camera",
+        "outfit": {
+          "women": "a black off-shoulder dress, hair down, small earrings",
+          "men": "a black shirt with the collar open"
+        },
+        "scene": "Dark room lit by candles, a cake with lit candles on the table, warm glow on the face"
+      }
+    },
+    {
+      "id": "bday_blow_candles",
+      "name": "Blow the Candles",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "lean towards the cake",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "blow the candles",
+          "anchor": "head"
+        },
+        {
+          "text": "hands on the table",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Lean in towards the cake",
+        "Blow out the candles",
+        "Keep your hands on the table"
+      ],
+      "prompt": {
+        "action": "leans in towards a birthday cake blowing out the candles, hair falling forward, hands on the table",
+        "outfit": {
+          "women": "a satin champagne-coloured slip dress",
+          "men": "a cream knit polo shirt"
+        },
+        "scene": "Candle-lit table with a white cake, balloons in the dark background"
+      }
+    },
+    {
+      "id": "bday_cake_hold",
+      "name": "Cake Hold",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "hold the cake up",
+          "anchor": "hands"
+        },
+        {
+          "text": "big smile",
+          "anchor": "head"
+        },
+        {
+          "text": "stand tall",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Hold the cake with both hands",
+        "Lift it to chest height",
+        "Give a big smile"
+      ],
+      "prompt": {
+        "action": "stands holding a birthday cake with lit candles at chest height with both hands, big smile",
+        "outfit": {
+          "women": "a pink mini dress, silver heels, a birthday tiara",
+          "men": "a light-blue shirt, beige trousers, white sneakers"
+        },
+        "scene": "Living room decorated with pink and silver balloons and a happy-birthday banner"
+      }
+    },
+    {
+      "id": "bday_balloon_sit",
+      "name": "Balloon Sit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "sitting",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "lean back on your hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "cross your legs",
+          "anchor": "legs"
+        },
+        {
+          "text": "look up at the balloons",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the floor among the balloons",
+        "Lean back on your hands",
+        "Look up at the balloons"
+      ],
+      "prompt": {
+        "action": "sits on the floor surrounded by balloons, leaning back on both hands with legs crossed, looking up and laughing",
+        "outfit": {
+          "women": "a white tulle mini dress",
+          "men": "a white shirt, black trousers"
+        },
+        "scene": "Room full of white, gold and pastel balloons, some balloons on the floor"
+      }
+    },
+    {
+      "id": "bday_cake_chin_m",
+      "name": "Cake Chin Rest",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "chin on your hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "smile at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "cake in front",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Sit behind the cake",
+        "Rest your chin on both hands",
+        "Smile at the camera"
+      ],
+      "prompt": {
+        "action": "sits behind a birthday cake with lit candles, chin resting on both hands, smiling at the camera",
+        "outfit": {
+          "women": "a black off-shoulder dress, hair down, small earrings",
+          "men": "a black shirt with the collar open"
+        },
+        "scene": "Dark room lit by candles, a cake with lit candles on the table, warm glow on the face"
+      }
+    },
+    {
+      "id": "bday_blow_candles_m",
+      "name": "Blow the Candles",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "lean towards the cake",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "blow the candles",
+          "anchor": "head"
+        },
+        {
+          "text": "hands on the table",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Lean in towards the cake",
+        "Blow out the candles",
+        "Keep your hands on the table"
+      ],
+      "prompt": {
+        "action": "leans in towards a birthday cake blowing out the candles, hair falling forward, hands on the table",
+        "outfit": {
+          "women": "a satin champagne-coloured slip dress",
+          "men": "a cream knit polo shirt"
+        },
+        "scene": "Candle-lit table with a white cake, balloons in the dark background"
+      }
+    },
+    {
+      "id": "bday_cake_hold_m",
+      "name": "Cake Hold",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "hold the cake up",
+          "anchor": "hands"
+        },
+        {
+          "text": "big smile",
+          "anchor": "head"
+        },
+        {
+          "text": "stand tall",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Hold the cake with both hands",
+        "Lift it to chest height",
+        "Give a big smile"
+      ],
+      "prompt": {
+        "action": "stands holding a birthday cake with lit candles at chest height with both hands, big smile",
+        "outfit": {
+          "women": "a pink mini dress, silver heels, a birthday tiara",
+          "men": "a light-blue shirt, beige trousers, white sneakers"
+        },
+        "scene": "Living room decorated with pink and silver balloons and a happy-birthday banner"
+      }
+    },
+    {
+      "id": "bday_balloon_sit_m",
+      "name": "Balloon Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "sitting",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "lean back on your hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "cross your legs",
+          "anchor": "legs"
+        },
+        {
+          "text": "look up at the balloons",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the floor among the balloons",
+        "Lean back on your hands",
+        "Look up at the balloons"
+      ],
+      "prompt": {
+        "action": "sits on the floor surrounded by balloons, leaning back on both hands with legs crossed, looking up and laughing",
+        "outfit": {
+          "women": "a white tulle mini dress",
+          "men": "a white shirt, black trousers"
+        },
+        "scene": "Room full of white, gold and pastel balloons, some balloons on the floor"
+      }
+    }
+  ]
+}

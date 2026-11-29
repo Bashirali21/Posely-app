@@ -1,0 +1,349 @@
+{
+  "category": {
+    "id": "night_out",
+    "name": "Night Out",
+    "color": "#7C6BFF",
+    "season": null,
+    "order": 5,
+    "shot": "Night photo taken by a friend on an iPhone with the flash on, from a few steps away"
+  },
+  "research": "Pinterest 'night out photo ideas poses': leaning on a pole with flash, walking away and looking back across the street, sitting at a bar looking away, neon sign.",
+  "poses": [
+    {
+      "id": "night_flash_lean",
+      "name": "Flash Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "flash"
+      ],
+      "hints": [
+        {
+          "text": "lean on the pole",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "head tilted back",
+          "anchor": "head"
+        },
+        {
+          "text": "one knee bent",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Lean back against a pole or wall",
+        "Tilt your head and close your eyes a little",
+        "Bend one knee"
+      ],
+      "prompt": {
+        "action": "leans back against a street pole at night, head tilted back slightly with eyes half closed, one knee bent, relaxed",
+        "outfit": {
+          "women": "an oversized black leather jacket over a white crop top, black mini skirt, black boots",
+          "men": "an oversized black leather jacket over a white tee, black jeans, black boots"
+        },
+        "scene": "City street at night, blurred car lights and neon shop signs behind"
+      }
+    },
+    {
+      "id": "night_look_back",
+      "name": "Look Back",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "walk away from the camera",
+          "anchor": "legs"
+        },
+        {
+          "text": "look back over your shoulder",
+          "anchor": "head"
+        },
+        {
+          "text": "bag in your hand",
+          "anchor": "rightHand"
+        }
+      ],
+      "steps": [
+        "Walk away from the camera",
+        "Turn your head back over your shoulder",
+        "Keep walking naturally"
+      ],
+      "prompt": {
+        "action": "walks away from the camera along a dark street and looks back over the shoulder, a small bag in one hand",
+        "outfit": {
+          "women": "a black satin mini dress, black knee-high boots, small black bag",
+          "men": "a black shirt, black trousers, black loafers, a jacket over one arm"
+        },
+        "scene": "Empty street at night, a crosswalk and traffic lights, dark sky"
+      }
+    },
+    {
+      "id": "night_bar_glance",
+      "name": "Bar Glance",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "elbow on the bar",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look away",
+          "anchor": "head"
+        },
+        {
+          "text": "drink in front of you",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Sit at the bar",
+        "Rest one elbow on the counter",
+        "Look away from the camera"
+      ],
+      "prompt": {
+        "action": "sits at a cocktail bar with one elbow on the counter and a cocktail in front, looking away down the bar",
+        "outfit": {
+          "women": "a black halter top, gold earrings, hair down",
+          "men": "a dark green satin shirt open at the collar, a gold chain"
+        },
+        "scene": "Busy cocktail bar with warm lights, glowing shelves of bottles, ornate ceiling"
+      }
+    },
+    {
+      "id": "night_neon_wall",
+      "name": "Neon Wall",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "night"
+      ],
+      "hints": [
+        {
+          "text": "back against the wall",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "one hand up near your face",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "cross one leg over",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand against a wall under a neon sign",
+        "Bring one hand up near your face",
+        "Cross one leg over the other"
+      ],
+      "prompt": {
+        "action": "stands with the back against a brick wall under a pink neon sign, one hand raised near the face, one leg crossed over the other, looking at the camera",
+        "outfit": {
+          "women": "a silver sequin top, black wide trousers, heels",
+          "men": "a black blazer over a black tee, black trousers, white sneakers"
+        },
+        "scene": "Dark alley wall lit by a glowing pink neon sign"
+      }
+    },
+    {
+      "id": "night_flash_lean_m",
+      "name": "Flash Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "flash"
+      ],
+      "hints": [
+        {
+          "text": "lean on the pole",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "head tilted back",
+          "anchor": "head"
+        },
+        {
+          "text": "one knee bent",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Lean back against a pole or wall",
+        "Tilt your head and close your eyes a little",
+        "Bend one knee"
+      ],
+      "prompt": {
+        "action": "leans back against a street pole at night, head tilted back slightly with eyes half closed, one knee bent, relaxed",
+        "outfit": {
+          "women": "an oversized black leather jacket over a white crop top, black mini skirt, black boots",
+          "men": "an oversized black leather jacket over a white tee, black jeans, black boots"
+        },
+        "scene": "City street at night, blurred car lights and neon shop signs behind"
+      }
+    },
+    {
+      "id": "night_look_back_m",
+      "name": "Look Back",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "walk away from the camera",
+          "anchor": "legs"
+        },
+        {
+          "text": "look back over your shoulder",
+          "anchor": "head"
+        },
+        {
+          "text": "bag in your hand",
+          "anchor": "rightHand"
+        }
+      ],
+      "steps": [
+        "Walk away from the camera",
+        "Turn your head back over your shoulder",
+        "Keep walking naturally"
+      ],
+      "prompt": {
+        "action": "walks away from the camera along a dark street and looks back over the shoulder, a small bag in one hand",
+        "outfit": {
+          "women": "a black satin mini dress, black knee-high boots, small black bag",
+          "men": "a black shirt, black trousers, black loafers, a jacket over one arm"
+        },
+        "scene": "Empty street at night, a crosswalk and traffic lights, dark sky"
+      }
+    },
+    {
+      "id": "night_bar_glance_m",
+      "name": "Bar Glance",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "elbow on the bar",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look away",
+          "anchor": "head"
+        },
+        {
+          "text": "drink in front of you",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Sit at the bar",
+        "Rest one elbow on the counter",
+        "Look away from the camera"
+      ],
+      "prompt": {
+        "action": "sits at a cocktail bar with one elbow on the counter and a cocktail in front, looking away down the bar",
+        "outfit": {
+          "women": "a black halter top, gold earrings, hair down",
+          "men": "a dark green satin shirt open at the collar, a gold chain"
+        },
+        "scene": "Busy cocktail bar with warm lights, glowing shelves of bottles, ornate ceiling"
+      }
+    },
+    {
+      "id": "night_neon_wall_m",
+      "name": "Neon Wall",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "night"
+      ],
+      "hints": [
+        {
+          "text": "back against the wall",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "one hand up near your face",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "cross one leg over",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand against a wall under a neon sign",
+        "Bring one hand up near your face",
+        "Cross one leg over the other"
+      ],
+      "prompt": {
+        "action": "stands with the back against a brick wall under a pink neon sign, one hand raised near the face, one leg crossed over the other, looking at the camera",
+        "outfit": {
+          "women": "a silver sequin top, black wide trousers, heels",
+          "men": "a black blazer over a black tee, black trousers, white sneakers"
+        },
+        "scene": "Dark alley wall lit by a glowing pink neon sign"
+      }
+    }
+  ]
+}

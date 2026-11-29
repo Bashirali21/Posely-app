@@ -1,0 +1,349 @@
+{
+  "category": {
+    "id": "cafe",
+    "name": "Café",
+    "color": "#FF8A5B",
+    "season": null,
+    "order": 3,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, across the table in a café"
+  },
+  "research": "Pinterest 'cafe photo poses': chin resting on hand looking away, holding a cup near the face, sitting sideways with legs crossed, elbow on the table looking out the window.",
+  "poses": [
+    {
+      "id": "cafe_chin_rest",
+      "name": "Chin Rest",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "chin on your hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look out the window",
+          "anchor": "head"
+        },
+        {
+          "text": "drink on the table",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Sit at the table with a drink in front of you",
+        "Rest your chin on one hand",
+        "Look away towards the window"
+      ],
+      "prompt": {
+        "action": "sits at a small café table resting the chin on one hand, elbow on the table, an iced coffee in front, looking away towards the window",
+        "outfit": {
+          "women": "a fitted black long-sleeve top, gold hoop earrings, hair tucked behind one ear",
+          "men": "a navy patterned knit sweater, a silver watch"
+        },
+        "scene": "Warm café with wooden tables and plants, soft daylight from the window"
+      }
+    },
+    {
+      "id": "cafe_cup_sip",
+      "name": "Cup Sip",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "cup close to your lips",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "eyes to the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "other hand on the table",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Hold your cup with both hands near your lips",
+        "Look up at the camera over the cup",
+        "Relax your shoulders"
+      ],
+      "prompt": {
+        "action": "sits at a café table holding a ceramic coffee cup close to the lips with both hands, eyes looking up at the camera over the cup, soft smile",
+        "outfit": {
+          "women": "a cream cable-knit sweater, small pearl earrings",
+          "men": "a grey hoodie under a denim jacket"
+        },
+        "scene": "Cosy café corner, latte art on the table, a croissant on a plate, warm light"
+      }
+    },
+    {
+      "id": "cafe_side_sit",
+      "name": "Side Sit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "sitting",
+        "face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "sit sideways on the chair",
+          "anchor": "hips"
+        },
+        {
+          "text": "cross your legs",
+          "anchor": "legs"
+        },
+        {
+          "text": "arm over the chair back",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Turn sideways on the chair",
+        "Cross your legs towards the camera",
+        "Hang one arm over the chair back and look over"
+      ],
+      "prompt": {
+        "action": "sits sideways on a café chair with legs crossed towards the camera, one arm draped over the chair back, looking over at the camera",
+        "outfit": {
+          "women": "a white button-up shirt, wide-leg brown trousers, loafers",
+          "men": "a white shirt, brown wide trousers, white sneakers"
+        },
+        "scene": "Modern café with grey concrete walls, round marble tables, green velvet chairs"
+      }
+    },
+    {
+      "id": "cafe_window_gaze",
+      "name": "Window Gaze",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "elbow on the table",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hand near your mouth",
+          "anchor": "head"
+        },
+        {
+          "text": "gaze out the window",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Sit next to the window",
+        "Rest your elbow on the table, hand near your face",
+        "Gaze out of the window"
+      ],
+      "prompt": {
+        "action": "sits at a table next to a big café window, elbow on the table and fingers resting lightly near the mouth, gazing out of the window, thoughtful",
+        "outfit": {
+          "women": "a black leather jacket over a white tee, small silver necklace",
+          "men": "a black bomber jacket over a white tee"
+        },
+        "scene": "Parisian street café terrace, a glass of wine and a coffee on a round table, old buildings outside"
+      }
+    },
+    {
+      "id": "cafe_chin_rest_m",
+      "name": "Chin Rest",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "chin on your hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look out the window",
+          "anchor": "head"
+        },
+        {
+          "text": "drink on the table",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Sit at the table with a drink in front of you",
+        "Rest your chin on one hand",
+        "Look away towards the window"
+      ],
+      "prompt": {
+        "action": "sits at a small café table resting the chin on one hand, elbow on the table, an iced coffee in front, looking away towards the window",
+        "outfit": {
+          "women": "a fitted black long-sleeve top, gold hoop earrings, hair tucked behind one ear",
+          "men": "a navy patterned knit sweater, a silver watch"
+        },
+        "scene": "Warm café with wooden tables and plants, soft daylight from the window"
+      }
+    },
+    {
+      "id": "cafe_cup_sip_m",
+      "name": "Cup Sip",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "cup close to your lips",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "eyes to the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "other hand on the table",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Hold your cup with both hands near your lips",
+        "Look up at the camera over the cup",
+        "Relax your shoulders"
+      ],
+      "prompt": {
+        "action": "sits at a café table holding a ceramic coffee cup close to the lips with both hands, eyes looking up at the camera over the cup, soft smile",
+        "outfit": {
+          "women": "a cream cable-knit sweater, small pearl earrings",
+          "men": "a grey hoodie under a denim jacket"
+        },
+        "scene": "Cosy café corner, latte art on the table, a croissant on a plate, warm light"
+      }
+    },
+    {
+      "id": "cafe_side_sit_m",
+      "name": "Side Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "sitting",
+        "face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "sit sideways on the chair",
+          "anchor": "hips"
+        },
+        {
+          "text": "cross your legs",
+          "anchor": "legs"
+        },
+        {
+          "text": "arm over the chair back",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Turn sideways on the chair",
+        "Cross your legs towards the camera",
+        "Hang one arm over the chair back and look over"
+      ],
+      "prompt": {
+        "action": "sits sideways on a café chair with legs crossed towards the camera, one arm draped over the chair back, looking over at the camera",
+        "outfit": {
+          "women": "a white button-up shirt, wide-leg brown trousers, loafers",
+          "men": "a white shirt, brown wide trousers, white sneakers"
+        },
+        "scene": "Modern café with grey concrete walls, round marble tables, green velvet chairs"
+      }
+    },
+    {
+      "id": "cafe_window_gaze_m",
+      "name": "Window Gaze",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "elbow on the table",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hand near your mouth",
+          "anchor": "head"
+        },
+        {
+          "text": "gaze out the window",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Sit next to the window",
+        "Rest your elbow on the table, hand near your face",
+        "Gaze out of the window"
+      ],
+      "prompt": {
+        "action": "sits at a table next to a big café window, elbow on the table and fingers resting lightly near the mouth, gazing out of the window, thoughtful",
+        "outfit": {
+          "women": "a black leather jacket over a white tee, small silver necklace",
+          "men": "a black bomber jacket over a white tee"
+        },
+        "scene": "Parisian street café terrace, a glass of wine and a coffee on a round table, old buildings outside"
+      }
+    }
+  ]
+}

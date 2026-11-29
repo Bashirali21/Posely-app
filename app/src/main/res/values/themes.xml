@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="posely_background">#E9E3FF</color>
+    <color name="ic_launcher_background">#E9E3FF</color>
+
+    <style name="Theme.Posely" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/posely_background</item>
+    </style>
+
+    <style name="Theme.Posely.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/posely_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Posely</item>
+    </style>
+</resources>

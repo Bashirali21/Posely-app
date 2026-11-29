@@ -1,0 +1,341 @@
+{
+  "category": {
+    "id": "tennis",
+    "name": "Tennis Court",
+    "color": "#A9E34B",
+    "season": null,
+    "order": 22,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a tennis court"
+  },
+  "research": "Pinterest 'tennis court photoshoot' (ideas, men, aesthetic, couple, fashion, night, editorial). Pins: racket over the shoulder, sitting on the court, leaning on the net, tennis-core outfits.",
+  "poses": [
+    {
+      "id": "tennis_racket_shoulder",
+      "name": "Racket Shoulder",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "racket over your shoulder",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hand on your hip",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Rest the racket on your shoulder",
+        "Put the other hand on your hip",
+        "Shift your weight onto one leg"
+      ],
+      "prompt": {
+        "action": "stands on a tennis court with a racket resting on one shoulder and the other hand on the hip, weight on one leg",
+        "outfit": {
+          "women": "a white pleated tennis skirt, white polo, white socks, sneakers"
+        },
+        "scene": "Green hard tennis court in sunshine, white lines and the net behind"
+      }
+    },
+    {
+      "id": "tennis_court_sit",
+      "name": "Court Sit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "sit on the court",
+          "anchor": "hips"
+        },
+        {
+          "text": "racket beside you",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "legs stretched out",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Sit down on the court",
+        "Lay the racket beside you",
+        "Stretch your legs out and lean back"
+      ],
+      "prompt": {
+        "action": "sits on the tennis court leaning back on one hand, legs stretched out, racket and balls beside",
+        "outfit": {
+          "women": "a green tennis dress, white socks, white sneakers"
+        },
+        "scene": "Clay tennis court, orange surface, white lines"
+      }
+    },
+    {
+      "id": "tennis_net_lean",
+      "name": "Net Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "lean on the net",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "cross your ankles",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Lean your hands on top of the net",
+        "Cross your ankles",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "leans both hands on top of the tennis net, ankles crossed, looking at the camera with a smile",
+        "outfit": {
+          "women": "a cream cable-knit sweater over a white tennis outfit"
+        },
+        "scene": "Tennis court at golden hour with trees behind"
+      }
+    },
+    {
+      "id": "tennis_serve",
+      "name": "Serve Toss",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "action",
+        "face",
+        "sport"
+      ],
+      "hints": [
+        {
+          "text": "toss the ball up",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "racket back",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look up at the ball",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Toss the ball up high",
+        "Pull the racket back",
+        "Watch the ball"
+      ],
+      "prompt": {
+        "action": "tosses a tennis ball up high with the racket pulled back, looking up at the ball, mid-serve",
+        "outfit": {
+          "women": "an all-white tennis outfit, white cap"
+        },
+        "scene": "Blue tennis court in bright daylight"
+      }
+    },
+    {
+      "id": "tennis_m_bench_rest",
+      "name": "Bench Rest",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "sport"
+      ],
+      "hints": [
+        {
+          "text": "elbows on your knees",
+          "anchor": "hands"
+        },
+        {
+          "text": "towel over your neck",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the courtside bench",
+        "Towel around your neck",
+        "Lean on your knees and look up"
+      ],
+      "prompt": {
+        "action": "sits on a courtside bench with a towel around the neck, elbows on knees, looking at the camera",
+        "outfit": {
+          "men": "a white polo, white shorts, white socks, sneakers"
+        },
+        "scene": "Tennis court in sunshine, net behind"
+      }
+    },
+    {
+      "id": "tennis_m_racket_swing",
+      "name": "Forehand",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "action",
+        "face",
+        "sport"
+      ],
+      "hints": [
+        {
+          "text": "swing through",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "eyes on the ball",
+          "anchor": "head"
+        },
+        {
+          "text": "step forward",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Step into the shot",
+        "Swing the racket through",
+        "Keep your eyes on the ball"
+      ],
+      "prompt": {
+        "action": "hits a forehand on a tennis court mid-swing, stepping forward, eyes on the ball",
+        "outfit": {
+          "men": "a navy polo, white shorts, white sneakers"
+        },
+        "scene": "Green hard court in bright daylight"
+      }
+    },
+    {
+      "id": "tennis_m_net_jump",
+      "name": "Over the Net",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hand on the net",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "racket over your shoulder",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "grin",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand at the net",
+        "Rest a hand on it",
+        "Racket over your shoulder, grin"
+      ],
+      "prompt": {
+        "action": "stands at the tennis net with one hand resting on it and a racket over the shoulder, grinning",
+        "outfit": {
+          "men": "a cream cable-knit sweater over a white polo, white shorts"
+        },
+        "scene": "Clay court at golden hour"
+      }
+    },
+    {
+      "id": "tennis_m_balls_hold",
+      "name": "Ball Hold",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "ball in your hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "racket on your shoulder",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold a tennis ball up",
+        "Racket on your shoulder",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "holds a tennis ball up in one hand with a racket resting on the shoulder, looking at the camera",
+        "outfit": {
+          "men": "an all-white tennis outfit, white cap"
+        },
+        "scene": "Blue tennis court with a fence behind"
+      }
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "category": {
+    "id": "bookstore",
+    "name": "Bookstore",
+    "color": "#C79A6B",
+    "season": null,
+    "order": 15,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a bookstore"
+  },
+  "research": "Pinterest 'bookstore photo ideas' (12 variants: aesthetic, friends, men, couple...). Pins: crouching at a low shelf, open book hiding the face, sitting in the aisle reading, browsing a top shelf.",
+  "poses": [
+    {
+      "id": "book_shelf_crouch",
+      "name": "Shelf Crouch",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "crouching",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "crouch low",
+          "anchor": "legs"
+        },
+        {
+          "text": "pull a book out",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the cover",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Crouch down at a low shelf",
+        "Pull a book halfway out",
+        "Look down at the cover"
+      ],
+      "prompt": {
+        "action": "crouches down at a low bookshelf pulling a book halfway out, looking down at its cover, a tote bag on the shoulder",
+        "outfit": {
+          "women": "a navy cardigan, plaid mini skirt, white socks, loafers"
+        },
+        "scene": "Narrow aisle between tall wooden bookshelves full of colourful books, warm light"
+      }
+    },
+    {
+      "id": "book_face_hide",
+      "name": "Book Peek",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "no-face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "open book over your face",
+          "anchor": "hands"
+        },
+        {
+          "text": "eyes just above the book",
+          "anchor": "head"
+        },
+        {
+          "text": "shelves behind you",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Open a book",
+        "Hold it up over your face",
+        "Peek just over the top"
+      ],
+      "prompt": {
+        "action": "holds an open book up in front of the face so only the eyes peek over the top",
+        "outfit": {
+          "women": "a white puff-sleeve blouse, hair in a claw clip"
+        },
+        "scene": "Bookstore aisle with labelled shelves and soft overhead light"
+      }
+    },
+    {
+      "id": "book_aisle_sit",
+      "name": "Aisle Reader",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "cozy"
+      ],
+      "hints": [
+        {
+          "text": "sit on the floor",
+          "anchor": "hips"
+        },
+        {
+          "text": "book on your knees",
+          "anchor": "hands"
+        },
+        {
+          "text": "read, don't pose",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the floor in the aisle",
+        "Pull your knees up with the book on them",
+        "Read as if no one is watching"
+      ],
+      "prompt": {
+        "action": "sits on the floor of a bookstore aisle with knees up, a book open on the knees, absorbed in reading",
+        "outfit": {
+          "women": "a cream oversized sweater, loose jeans, white sneakers"
+        },
+        "scene": "Long bookstore aisle with green carpet and shelves on both sides"
+      }
+    },
+    {
+      "id": "book_top_shelf",
+      "name": "Top Shelf Reach",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "reach for the top shelf",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "on your tiptoes",
+          "anchor": "feet"
+        },
+        {
+          "text": "look up",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand close to the shelf",
+        "Reach up for a book on the top shelf",
+        "Rise onto your tiptoes and look up"
+      ],
+      "prompt": {
+        "action": "stands on tiptoes reaching up for a book on the top shelf, looking up, other hand holding a stack of books",
+        "outfit": {
+          "women": "a brown suede jacket, white tee, wide jeans, ballet flats"
+        },
+        "scene": "Old bookstore with floor-to-ceiling wooden shelves and a rolling ladder"
+      }
+    },
+    {
+      "id": "book_m_lean_shelf",
+      "name": "Shelf Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "shoulder on the shelf",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "open book in one hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "cross your ankles",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Lean a shoulder on the bookshelf",
+        "Hold an open book in one hand",
+        "Cross your ankles and read"
+      ],
+      "prompt": {
+        "action": "leans one shoulder against a tall bookshelf reading an open book held in one hand, ankles crossed",
+        "outfit": {
+          "men": "a navy overshirt over a white tee, beige chinos, white sneakers"
+        },
+        "scene": "Bookstore aisle with tall wooden shelves, warm light"
+      }
+    },
+    {
+      "id": "book_m_armchair",
+      "name": "Armchair Read",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "cozy"
+      ],
+      "hints": [
+        {
+          "text": "ankle on your knee",
+          "anchor": "legs"
+        },
+        {
+          "text": "book on your lap",
+          "anchor": "hands"
+        },
+        {
+          "text": "look up at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit back in the armchair",
+        "Rest one ankle on the other knee",
+        "Look up from your book"
+      ],
+      "prompt": {
+        "action": "sits back in a leather armchair with one ankle resting on the other knee, a book open on the lap, looking up at the camera",
+        "outfit": {
+          "men": "a grey crewneck sweater, dark jeans, brown boots"
+        },
+        "scene": "Cosy corner of an old bookstore with a reading lamp"
+      }
+    },
+    {
+      "id": "book_m_stack_carry",
+      "name": "Book Stack",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "stack of books in your arms",
+          "anchor": "hands"
+        },
+        {
+          "text": "chin over the stack",
+          "anchor": "head"
+        },
+        {
+          "text": "half smile",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold a stack of books against your chest",
+        "Rest your chin lightly on top",
+        "Give a half smile"
+      ],
+      "prompt": {
+        "action": "holds a tall stack of books against the chest with both arms, chin resting near the top, half smile",
+        "outfit": {
+          "men": "a cream knit sweater, glasses"
+        },
+        "scene": "Bookstore with shelves and hanging lights behind"
+      }
+    },
+    {
+      "id": "book_m_ladder",
+      "name": "Ladder Browse",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "one foot on the ladder",
+          "anchor": "feet"
+        },
+        {
+          "text": "hand on a high shelf",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the books",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Put one foot on the rolling ladder",
+        "Reach a hand up to a high shelf",
+        "Look at the book spines"
+      ],
+      "prompt": {
+        "action": "stands with one foot on a rolling library ladder, one hand on a high shelf, looking at the book spines",
+        "outfit": {
+          "men": "a brown corduroy jacket, white tee, black trousers"
+        },
+        "scene": "Old bookstore with floor-to-ceiling shelves and a rolling ladder"
+      }
+    }
+  ]
+}

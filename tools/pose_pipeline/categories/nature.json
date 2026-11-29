@@ -1,0 +1,349 @@
+{
+  "category": {
+    "id": "nature",
+    "name": "Nature & Park",
+    "color": "#8EE3C8",
+    "season": null,
+    "order": 6,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, outdoors in a park"
+  },
+  "research": "Pinterest 'park nature photo poses': sitting on a bench legs crossed, walking down a tree path looking back, sitting in the grass leaning on one hand, lying in the grass.",
+  "poses": [
+    {
+      "id": "nature_bench_sit",
+      "name": "Bench Sit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "arm along the bench",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "cross your legs",
+          "anchor": "legs"
+        },
+        {
+          "text": "look to the side",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on a park bench",
+        "Stretch one arm along the back of the bench",
+        "Cross your legs and look to the side"
+      ],
+      "prompt": {
+        "action": "sits on a wooden park bench with one arm along the backrest, legs crossed, looking off to the side with a smile",
+        "outfit": {
+          "women": "a lilac sweatshirt, light-blue jeans, white sneakers",
+          "men": "a lilac sweatshirt, light-blue jeans, white sneakers"
+        },
+        "scene": "Park with tall trees and green grass, a red wooden bench, dappled sunlight"
+      }
+    },
+    {
+      "id": "nature_path_walk",
+      "name": "Path Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "walk away down the path",
+          "anchor": "legs"
+        },
+        {
+          "text": "look back at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "arms loose",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Walk away down the path",
+        "Turn and look back at the camera",
+        "Let your arms swing naturally"
+      ],
+      "prompt": {
+        "action": "walks away down a long tree-lined path and turns to look back at the camera, arms relaxed",
+        "outfit": {
+          "women": "a bright blue fitted tee, light jeans, white sneakers",
+          "men": "a bright blue tee, light jeans, white sneakers"
+        },
+        "scene": "Straight path through a tall bamboo forest with wooden fences on both sides"
+      }
+    },
+    {
+      "id": "nature_grass_lean",
+      "name": "Grass Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "lean back on one hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "legs out to the side",
+          "anchor": "legs"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit in the grass",
+        "Lean back on one hand",
+        "Fold your legs to the side and look at the camera"
+      ],
+      "prompt": {
+        "action": "sits in the grass leaning back on one hand, legs folded to one side, looking at the camera with a relaxed smile",
+        "outfit": {
+          "women": "a black cardigan over a white top, wide jeans, white sneakers",
+          "men": "a black overshirt over a white tee, wide jeans, white sneakers"
+        },
+        "scene": "Grassy hill in a park with scattered leaves, tall trees behind, golden afternoon light"
+      }
+    },
+    {
+      "id": "nature_flower_field",
+      "name": "Flower Field",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "hands brushing the flowers",
+          "anchor": "hands"
+        },
+        {
+          "text": "look down and smile",
+          "anchor": "head"
+        },
+        {
+          "text": "step forward",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand in the middle of a flower field",
+        "Let your hands brush the tops of the flowers",
+        "Look down and smile"
+      ],
+      "prompt": {
+        "action": "stands in a field of wildflowers up to the waist, hands brushing the flower tops, looking down with a soft smile",
+        "outfit": {
+          "women": "a white linen sundress",
+          "men": "a white linen shirt, beige linen trousers"
+        },
+        "scene": "Meadow full of yellow and white wildflowers, hills behind, soft sunset light"
+      }
+    },
+    {
+      "id": "nature_bench_sit_m",
+      "name": "Bench Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "arm along the bench",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "cross your legs",
+          "anchor": "legs"
+        },
+        {
+          "text": "look to the side",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on a park bench",
+        "Stretch one arm along the back of the bench",
+        "Cross your legs and look to the side"
+      ],
+      "prompt": {
+        "action": "sits on a wooden park bench with one arm along the backrest, legs crossed, looking off to the side with a smile",
+        "outfit": {
+          "women": "a lilac sweatshirt, light-blue jeans, white sneakers",
+          "men": "a lilac sweatshirt, light-blue jeans, white sneakers"
+        },
+        "scene": "Park with tall trees and green grass, a red wooden bench, dappled sunlight"
+      }
+    },
+    {
+      "id": "nature_path_walk_m",
+      "name": "Path Walk",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "walk away down the path",
+          "anchor": "legs"
+        },
+        {
+          "text": "look back at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "arms loose",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Walk away down the path",
+        "Turn and look back at the camera",
+        "Let your arms swing naturally"
+      ],
+      "prompt": {
+        "action": "walks away down a long tree-lined path and turns to look back at the camera, arms relaxed",
+        "outfit": {
+          "women": "a bright blue fitted tee, light jeans, white sneakers",
+          "men": "a bright blue tee, light jeans, white sneakers"
+        },
+        "scene": "Straight path through a tall bamboo forest with wooden fences on both sides"
+      }
+    },
+    {
+      "id": "nature_grass_lean_m",
+      "name": "Grass Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "lean back on one hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "legs out to the side",
+          "anchor": "legs"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit in the grass",
+        "Lean back on one hand",
+        "Fold your legs to the side and look at the camera"
+      ],
+      "prompt": {
+        "action": "sits in the grass leaning back on one hand, legs folded to one side, looking at the camera with a relaxed smile",
+        "outfit": {
+          "women": "a black cardigan over a white top, wide jeans, white sneakers",
+          "men": "a black overshirt over a white tee, wide jeans, white sneakers"
+        },
+        "scene": "Grassy hill in a park with scattered leaves, tall trees behind, golden afternoon light"
+      }
+    },
+    {
+      "id": "nature_flower_field_m",
+      "name": "Flower Field",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "hands brushing the flowers",
+          "anchor": "hands"
+        },
+        {
+          "text": "look down and smile",
+          "anchor": "head"
+        },
+        {
+          "text": "step forward",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand in the middle of a flower field",
+        "Let your hands brush the tops of the flowers",
+        "Look down and smile"
+      ],
+      "prompt": {
+        "action": "stands in a field of wildflowers up to the waist, hands brushing the flower tops, looking down with a soft smile",
+        "outfit": {
+          "women": "a white linen sundress",
+          "men": "a white linen shirt, beige linen trousers"
+        },
+        "scene": "Meadow full of yellow and white wildflowers, hills behind, soft sunset light"
+      }
+    }
+  ]
+}

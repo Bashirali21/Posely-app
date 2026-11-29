@@ -1,0 +1,341 @@
+{
+  "category": {
+    "id": "airport",
+    "name": "Airport & Plane",
+    "color": "#74C0FC",
+    "season": null,
+    "order": 17,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, at the airport"
+  },
+  "research": "Pinterest 'airplane photo ideas' (instagram, night, couple, selfie, friends, men). Pins: suitcase walk, departures board, window seat, boarding pass details.",
+  "poses": [
+    {
+      "id": "airport_suitcase_walk",
+      "name": "Suitcase Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "travel"
+      ],
+      "hints": [
+        {
+          "text": "pull your suitcase",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "coffee in your other hand",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "mid-step",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Walk with your suitcase",
+        "Hold a coffee in the other hand",
+        "Look ahead, mid-step"
+      ],
+      "prompt": {
+        "action": "walks through an airport terminal pulling a carry-on suitcase, a coffee in the other hand, mid-step looking ahead",
+        "outfit": {
+          "women": "a grey zip hoodie, matching sweatpants, white sneakers, sunglasses on the head"
+        },
+        "scene": "Bright airport terminal with big windows and planes outside"
+      }
+    },
+    {
+      "id": "airport_board_look",
+      "name": "Departures Board",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "no-face",
+        "travel"
+      ],
+      "hints": [
+        {
+          "text": "back to the camera",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "passport in hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look up at the board",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand under the departures board",
+        "Hold your passport",
+        "Look up at the flights"
+      ],
+      "prompt": {
+        "action": "stands with the back to the camera looking up at a big departures board, passport in one hand, backpack on",
+        "outfit": {
+          "women": "a black puffer jacket, cargo pants, sneakers, a backpack"
+        },
+        "scene": "Airport hall with a large glowing departures board"
+      }
+    },
+    {
+      "id": "airport_window_sit",
+      "name": "Gate Window",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "sit on the window ledge",
+          "anchor": "hips"
+        },
+        {
+          "text": "one knee up",
+          "anchor": "legs"
+        },
+        {
+          "text": "watch the planes",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit by the big gate window",
+        "Pull one knee up",
+        "Watch the planes outside"
+      ],
+      "prompt": {
+        "action": "sits on a low ledge by a big airport gate window with one knee up, watching the planes outside",
+        "outfit": {
+          "women": "an oversized beige sweater, black leggings, white sneakers"
+        },
+        "scene": "Airport gate at sunset, planes on the tarmac through floor-to-ceiling windows"
+      }
+    },
+    {
+      "id": "plane_window_seat",
+      "name": "Window Seat",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "travel"
+      ],
+      "hints": [
+        {
+          "text": "lean towards the window",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "look out at the clouds",
+          "anchor": "head"
+        },
+        {
+          "text": "headphones on",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Sit in the window seat",
+        "Lean towards the window",
+        "Look out at the clouds"
+      ],
+      "prompt": {
+        "action": "sits in an airplane window seat leaning towards the window, headphones around the neck, looking out at the clouds",
+        "outfit": {
+          "women": "a soft black hoodie"
+        },
+        "scene": "Airplane cabin, bright clouds and sun through the small window"
+      }
+    },
+    {
+      "id": "airport_m_seat_sprawl",
+      "name": "Gate Sprawl",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "arm over the seat",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "legs stretched out",
+          "anchor": "legs"
+        },
+        {
+          "text": "passport in hand",
+          "anchor": "rightHand"
+        }
+      ],
+      "steps": [
+        "Sit back in the gate seat",
+        "Stretch your arm over the next seat",
+        "Hold your passport and look over"
+      ],
+      "prompt": {
+        "action": "sits back in an airport gate seat with one arm stretched over the next seat, legs out, passport in the other hand",
+        "outfit": {
+          "men": "a black hoodie, grey joggers, white sneakers, a cap"
+        },
+        "scene": "Airport gate with rows of seats and planes outside the window"
+      }
+    },
+    {
+      "id": "airport_m_suitcase_sit",
+      "name": "Suitcase Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "travel"
+      ],
+      "hints": [
+        {
+          "text": "sit on your suitcase",
+          "anchor": "hips"
+        },
+        {
+          "text": "coffee in hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look out the window",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on your hard-shell suitcase",
+        "Hold a coffee",
+        "Look out at the planes"
+      ],
+      "prompt": {
+        "action": "sits on a standing hard-shell suitcase holding a coffee, looking out at the planes",
+        "outfit": {
+          "men": "a beige overshirt, white tee, black trousers, sneakers"
+        },
+        "scene": "Airport terminal with floor-to-ceiling windows"
+      }
+    },
+    {
+      "id": "airport_m_escalator",
+      "name": "Escalator Ride",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hand on the rail",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "bag on your shoulder",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "look back",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand on the escalator",
+        "Rest a hand on the rail",
+        "Look back at the camera"
+      ],
+      "prompt": {
+        "action": "stands on an airport escalator with a hand on the rail, duffel bag on the shoulder, looking back at the camera",
+        "outfit": {
+          "men": "a navy quilted jacket, grey hoodie, jeans, sneakers"
+        },
+        "scene": "Modern airport with long escalators and bright light"
+      }
+    },
+    {
+      "id": "plane_m_aisle_walk",
+      "name": "Boarding Walk",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "face",
+        "travel"
+      ],
+      "hints": [
+        {
+          "text": "walk down the jet bridge",
+          "anchor": "legs"
+        },
+        {
+          "text": "backpack strap",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look ahead",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk down the jet bridge",
+        "Hold one backpack strap",
+        "Look ahead to the plane door"
+      ],
+      "prompt": {
+        "action": "walks down a jet bridge toward the plane door holding one backpack strap, looking ahead",
+        "outfit": {
+          "men": "a black puffer vest over a grey hoodie, black joggers, sneakers"
+        },
+        "scene": "Airport jet bridge with the plane door at the end"
+      }
+    }
+  ]
+}

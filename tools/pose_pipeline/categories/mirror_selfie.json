@@ -1,0 +1,375 @@
+{
+  "category": {
+    "id": "mirror_selfie",
+    "name": "Mirror Selfie",
+    "color": "#FF9EC7",
+    "season": null,
+    "shot": "Mirror selfie photo. The reflection fills the entire photo edge to edge, the mirror frame is not visible. The phone in the reflection is the camera",
+    "order": 1
+  },
+  "research": "Pinterest, Nov 2026: 'mirror selfie poses women' / 'men' top pins. Most repeated: phone over face full-length, phone beside face + hand in hair (elevator/bathroom), 45-degree side angle, flash selfie. Autocomplete: no face, outfit, aesthetic, instagram story. Audience: US and Europe (Pinterest Trends US: 88% women, 87% aged 18-34).",
+  "poses": [
+    {
+      "id": "mirror_face_cover",
+      "name": "Face Cover",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "no-face",
+        "standing",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "phone covers your face",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hand in pocket",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand facing the mirror, feet hip-width apart",
+        "Hold the phone right in front of your face",
+        "Slip your other hand into a pocket and relax one knee"
+      ],
+      "prompt": {
+        "action": "stands three steps back from the mirror holding the phone at eye level directly in front of the face, the phone covering the eyes and nose, face hidden, other hand in a trouser pocket, weight on one leg",
+        "outfit": {
+          "women": "a fitted black square-neck long-sleeve top, high-waisted black wide-leg trousers, black flats",
+          "men": "an oversized heather-grey t-shirt, relaxed black trousers, white leather sneakers"
+        },
+        "scene": {
+          "women": "Bright bedroom behind her, unmade white bed, photos taped on the wall, small plant, window daylight",
+          "men": "Plain apartment bedroom behind him, bed with grey sheets, wooden chair, warm lamp light"
+        }
+      }
+    },
+    {
+      "id": "mirror_hair_touch",
+      "name": "Hair Touch",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "face",
+        "standing",
+        "close"
+      ],
+      "hints": [
+        {
+          "text": "phone beside your cheek",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "fingers through your hair",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "look at the screen, chin down",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold the phone beside your face at cheek height",
+        "Run your free hand through your hair",
+        "Tilt your head and look down at the screen"
+      ],
+      "prompt": {
+        "action": "stands an arm's length from the mirror holding the phone beside the cheek with the face visible, free hand raised pushing the hair back from the forehead, head tilted, eyes looking down at the phone screen",
+        "outfit": {
+          "women": "a sage-green fitted tank top, light-wash jeans, small gold hoops, a cream mini shoulder bag, long dark wavy hair",
+          "men": "a black button-up shirt open at the collar, sleeves rolled up, a silver watch, thick dark wavy hair"
+        },
+        "scene": {
+          "women": "Inside a brushed steel apartment elevator, floor-button panel at the side, cool overhead light",
+          "men": "Bathroom at night, one warm light above the mirror, dark grey tiles behind"
+        }
+      }
+    },
+    {
+      "id": "mirror_side_angle",
+      "name": "Side Angle",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "face",
+        "standing",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "turn your body 45 degrees",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "phone at face height",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "weight on the back leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Turn your body about 45 degrees away from the mirror",
+        "Put your weight on your back leg, front knee soft",
+        "Hold the phone at face height and look at the screen"
+      ],
+      "prompt": {
+        "action": "stands with the body turned 45 degrees to the mirror, weight on the back leg, front knee slightly bent, phone held at face height to one side, face partly visible looking at the screen, free hand holding a bag strap",
+        "outfit": {
+          "women": "a long camel wool coat over a white knit sweater, straight-leg blue jeans, white sneakers, black crossbody bag, hair in a loose low bun",
+          "men": "a fitted black suit, white shirt with open collar and no tie, black loafers"
+        },
+        "scene": {
+          "women": "Cosy bedroom behind her, cream bedspread, rattan side table with a mug, warm fairy lights",
+          "men": "Hotel corridor behind him, warm wall sconces, patterned carpet"
+        }
+      }
+    },
+    {
+      "id": "mirror_flash",
+      "name": "Flash Selfie",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "no-face",
+        "standing",
+        "night",
+        "flash"
+      ],
+      "hints": [
+        {
+          "text": "flash on, phone in front of face",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hand in your pocket",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "slouch, stay loose",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Turn the phone flash on",
+        "Hold the phone in front of your face so the flash hides it",
+        "Relax your shoulders and put your free hand in a pocket"
+      ],
+      "prompt": {
+        "action": "takes a flash selfie at night, phone held in front of the face, bright white camera flash glare covering the face, no face visible, free hand in a pocket, relaxed slouch",
+        "outfit": {
+          "women": "an oversized black and red vintage racing jacket, white top, baggy light-grey jeans, white sneakers",
+          "men": "an oversized faded black graphic hoodie, baggy olive cargo pants, chunky white sneakers, silver chain"
+        },
+        "scene": {
+          "women": "Small dark bedroom lit only by the harsh phone flash, messy bed behind her",
+          "men": "Dark narrow hallway lit only by the harsh phone flash, door and coat hook behind him"
+        }
+      }
+    },
+    {
+      "id": "mirror_face_cover_m",
+      "name": "Face Cover",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "no-face",
+        "standing",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "phone covers your face",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hand in pocket",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand facing the mirror, feet hip-width apart",
+        "Hold the phone right in front of your face",
+        "Slip your other hand into a pocket and relax one knee"
+      ],
+      "prompt": {
+        "action": "stands three steps back from the mirror holding the phone at eye level directly in front of the face, the phone covering the eyes and nose, face hidden, other hand in a trouser pocket, weight on one leg",
+        "outfit": {
+          "women": "a fitted black square-neck long-sleeve top, high-waisted black wide-leg trousers, black flats",
+          "men": "an oversized heather-grey t-shirt, relaxed black trousers, white leather sneakers"
+        },
+        "scene": {
+          "women": "Bright bedroom behind her, unmade white bed, photos taped on the wall, small plant, window daylight",
+          "men": "Plain apartment bedroom behind him, bed with grey sheets, wooden chair, warm lamp light"
+        }
+      }
+    },
+    {
+      "id": "mirror_hair_touch_m",
+      "name": "Hair Touch",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "face",
+        "standing",
+        "close"
+      ],
+      "hints": [
+        {
+          "text": "phone beside your cheek",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "fingers through your hair",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "look at the screen, chin down",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold the phone beside your face at cheek height",
+        "Run your free hand through your hair",
+        "Tilt your head and look down at the screen"
+      ],
+      "prompt": {
+        "action": "stands an arm's length from the mirror holding the phone beside the cheek with the face visible, free hand raised pushing the hair back from the forehead, head tilted, eyes looking down at the phone screen",
+        "outfit": {
+          "women": "a sage-green fitted tank top, light-wash jeans, small gold hoops, a cream mini shoulder bag, long dark wavy hair",
+          "men": "a black button-up shirt open at the collar, sleeves rolled up, a silver watch, thick dark wavy hair"
+        },
+        "scene": {
+          "women": "Inside a brushed steel apartment elevator, floor-button panel at the side, cool overhead light",
+          "men": "Bathroom at night, one warm light above the mirror, dark grey tiles behind"
+        }
+      }
+    },
+    {
+      "id": "mirror_side_angle_m",
+      "name": "Side Angle",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "face",
+        "standing",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "turn your body 45 degrees",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "phone at face height",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "weight on the back leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Turn your body about 45 degrees away from the mirror",
+        "Put your weight on your back leg, front knee soft",
+        "Hold the phone at face height and look at the screen"
+      ],
+      "prompt": {
+        "action": "stands with the body turned 45 degrees to the mirror, weight on the back leg, front knee slightly bent, phone held at face height to one side, face partly visible looking at the screen, free hand holding a bag strap",
+        "outfit": {
+          "women": "a long camel wool coat over a white knit sweater, straight-leg blue jeans, white sneakers, black crossbody bag, hair in a loose low bun",
+          "men": "a fitted black suit, white shirt with open collar and no tie, black loafers"
+        },
+        "scene": {
+          "women": "Cosy bedroom behind her, cream bedspread, rattan side table with a mug, warm fairy lights",
+          "men": "Hotel corridor behind him, warm wall sconces, patterned carpet"
+        }
+      }
+    },
+    {
+      "id": "mirror_flash_m",
+      "name": "Flash Selfie",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "no-face",
+        "standing",
+        "night",
+        "flash"
+      ],
+      "hints": [
+        {
+          "text": "flash on, phone in front of face",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hand in your pocket",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "slouch, stay loose",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Turn the phone flash on",
+        "Hold the phone in front of your face so the flash hides it",
+        "Relax your shoulders and put your free hand in a pocket"
+      ],
+      "prompt": {
+        "action": "takes a flash selfie at night, phone held in front of the face, bright white camera flash glare covering the face, no face visible, free hand in a pocket, relaxed slouch",
+        "outfit": {
+          "women": "an oversized black and red vintage racing jacket, white top, baggy light-grey jeans, white sneakers",
+          "men": "an oversized faded black graphic hoodie, baggy olive cargo pants, chunky white sneakers, silver chain"
+        },
+        "scene": {
+          "women": "Small dark bedroom lit only by the harsh phone flash, messy bed behind her",
+          "men": "Dark narrow hallway lit only by the harsh phone flash, door and coat hook behind him"
+        }
+      }
+    }
+  ]
+}
