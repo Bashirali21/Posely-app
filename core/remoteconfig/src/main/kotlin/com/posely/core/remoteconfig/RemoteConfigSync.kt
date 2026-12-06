@@ -13,6 +13,7 @@ import com.google.firebase.remoteconfig.remoteConfigSettings
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -29,8 +30,9 @@ import org.koin.core.annotation.Single
  * same fresh values and nothing fetches on its own.
  *
  * - It starts at app launch; the splash screen waits for the first attempt to finish ([awaitFirstAttempt]).
- * - If that attempt fails (no internet, timeout), it waits for a working connection and fetches again, and keeps
- *   doing so each time the network comes back until one fetch succeeds.
+ * - If that attempt fails (no internet, timeout, server error), it tries again: at once whenever a working connection
+ *   appears, after 5, 10, 20 and up to 60 seconds, and whenever the app comes to the front ([retryIfNeverFetched]),
+ *   until one fetch succeeds.
  * - Firebase itself only goes to the network once an hour ([MIN_INTERVAL_SECONDS]); in between a fetch is instant.
  */
 @Single
@@ -56,8 +58,25 @@ class RemoteConfigSync(private val context: Context) {
     init {
         if (hasFirebase) {
             scope.launch {
-                if (!fetchOnce()) waitForInternet()
+                if (!fetchOnce()) {
+                    waitForInternet()
+                    retryWithBackoff()
+                }
             }
+        }
+    }
+
+    /** Called when the app comes to the front: if nothing was ever fetched this run, try again now. */
+    fun retryIfNeverFetched() {
+        if (hasFirebase && _status.value == Status.Failed) scope.launch { fetchOnce() }
+    }
+
+    private suspend fun retryWithBackoff() {
+        var wait = FIRST_RETRY_MS
+        while (_status.value != Status.Fetched) {
+            delay(wait)
+            if (fetchOnce()) break
+            wait = (wait * 2).coerceAtMost(MAX_RETRY_MS)
         }
     }
 
@@ -99,7 +118,7 @@ class RemoteConfigSync(private val context: Context) {
         val cb = object : ConnectivityManager.NetworkCallback() {
             override fun onAvailable(network: Network) {
                 scope.launch {
-                    if (fetchOnce()) {
+                    if (fetchOnce() || _status.value == Status.Fetched) {
                         callback?.let { connectivity.unregisterNetworkCallback(it) }
                         callback = null
                     }
@@ -113,5 +132,7 @@ class RemoteConfigSync(private val context: Context) {
     private companion object {
         const val MIN_INTERVAL_SECONDS = 3600L
         const val FETCH_TIMEOUT_MS = 10_000L
+        const val FIRST_RETRY_MS = 5_000L
+        const val MAX_RETRY_MS = 60_000L
     }
 }

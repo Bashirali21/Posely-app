@@ -40,6 +40,12 @@ class MainActivity : AppCompatActivity() {
     private var startResolved = false
     private var remoteSettled = false
 
+    override fun onStart() {
+        super.onStart()
+        // Back in front: if Remote Config never arrived, try again now.
+        remoteConfig.retryIfNeverFetched()
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         val splash = installSplashScreen()
         super.onCreate(savedInstanceState)
@@ -48,7 +54,7 @@ class MainActivity : AppCompatActivity() {
             statusBarStyle = SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT),
             navigationBarStyle = SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT),
         )
-        // The splash also waits for the first Remote Config fetch (at most 4 seconds, so a slow network never traps the
+        // The splash also waits for the first Remote Config fetch (at most 8 seconds, so a slow network never traps the
         // user). If it fails, the app opens with what it has and fetches again by itself when the network comes back.
         lifecycleScope.launch {
             remoteConfig.awaitFirstAttempt(REMOTE_WAIT_MS)
@@ -78,6 +84,6 @@ class MainActivity : AppCompatActivity() {
     }
 
     private companion object {
-        const val REMOTE_WAIT_MS = 4_000L
+        const val REMOTE_WAIT_MS = 8_000L
     }
 }
