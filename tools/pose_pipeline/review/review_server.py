@@ -29,17 +29,19 @@ button.f.on{background:#eee;color:#000}
 .bar{display:flex}.bar button{flex:1;border:0;padding:11px;font-size:20px;cursor:pointer;color:#fff}
 .y{background:#1e8e4e}.n{background:#b7791f}.r{background:#b33a2e}
 .badge{position:absolute;top:6px;left:6px;background:#2ecc71;color:#000;font-weight:700;border-radius:14px;padding:2px 9px;font-size:15px}
-.cap{position:absolute;bottom:46px;left:0;right:0;background:#000a;padding:3px 6px;font-size:11px}
+.nt{width:100%;box-sizing:border-box;border:0;border-top:1px solid #444;background:#1a1a1a;color:#fff;padding:7px 8px;font:13px system-ui;resize:none;display:block}
+.cap{position:absolute;bottom:84px;left:0;right:0;background:#000a;padding:3px 6px;font-size:11px}
 </style>
 <header><b>For you review</b><span id=stat></span>
 <button class=f data-f=all>All</button><button class=f data-f=todo>Not decided</button><button class=f data-f=ok>Ticked</button><button class=f data-f=no>Change</button><button class=f data-f=rm>Removed</button>
 <button class=f id=ordered>Sort by tick order</button></header>
 <div id=grid></div>
 <script>
-let items=[],dec={ok:[],no:[],rm:[]},filter='all',byTick=false;
+let items=[],dec={ok:[],no:[],rm:[],notes:{}},filter='all',byTick=false;
 const $=s=>document.querySelector(s);
-async function load(){items=await (await fetch('/api/items')).json();dec=Object.assign({ok:[],no:[],rm:[]},await (await fetch('/api/decisions')).json());draw()}
+async function load(){items=await (await fetch('/api/items')).json();dec=Object.assign({ok:[],no:[],rm:[],notes:{}},await (await fetch('/api/decisions')).json());draw()}
 async function save(){await fetch('/api/decisions',{method:'POST',body:JSON.stringify(dec)});draw()}
+function note(id,v){v=v.trim();if(v)dec.notes[id]=v;else delete dec.notes[id];fetch('/api/decisions',{method:'POST',body:JSON.stringify(dec)})}
 function clr(id){dec.ok=dec.ok.filter(x=>x!=id);dec.no=dec.no.filter(x=>x!=id);dec.rm=dec.rm.filter(x=>x!=id)}
 function tick(id){dec.no=dec.no.filter(x=>x!=id);dec.rm=dec.rm.filter(x=>x!=id);dec.ok=dec.ok.includes(id)?dec.ok.filter(x=>x!=id):[...dec.ok,id];save()}
 function cross(id){const was=dec.no.includes(id);clr(id);if(!was)dec.no.push(id);save()}
@@ -53,6 +55,7 @@ function draw(){
  $('#ordered').classList.toggle('on',byTick);
  $('#grid').innerHTML=list.map(i=>{const s=st(i.id);return `<div class="c ${s=='todo'?'':s}"><img loading=lazy src="/img/${i.id}.jpg">
  ${s=='ok'?`<span class=badge>${dec.ok.indexOf(i.id)+1}</span>`:''}<div class=cap>${i.style} · ${i.gender=='w'?'woman':'man'}</div>
+ <textarea class=nt rows=2 placeholder="what to change (comment)…" onchange="note('${i.id}',this.value)">${(dec.notes[i.id]||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')}</textarea>
  <div class=bar><button class=y onclick="tick('${i.id}')">✓</button><button class=n onclick="cross('${i.id}')" title="change: regenerate with another model and scene">↻</button><button class=r onclick="remove('${i.id}')" title="remove completely">🗑</button></div></div>`}).join('')}
 document.querySelectorAll('button.f[data-f]').forEach(b=>b.onclick=()=>{filter=b.dataset.f;byTick=false;draw()});
 $('#ordered').onclick=()=>{byTick=!byTick;draw()};
@@ -79,7 +82,7 @@ class H(BaseHTTPRequestHandler):
             items = json.loads((ROOT / "remote_config" / "for_you.json").read_text())["items"]
             return self.send(200, json.dumps([{"id": i["id"], "style": i["style"], "gender": i["gender"]} for i in items]))
         if self.path == "/api/decisions":
-            return self.send(200, DECISIONS.read_text() if DECISIONS.exists() else '{"ok":[],"no":[],"rm":[]}')
+            return self.send(200, DECISIONS.read_text() if DECISIONS.exists() else '{"ok":[],"no":[],"rm":[],"notes":{}}')
         if self.path.startswith("/img/"):
             f = THUMBS / Path(self.path[5:]).name
             if f.exists():
@@ -89,7 +92,7 @@ class H(BaseHTTPRequestHandler):
     def do_POST(self):
         if self.path == "/api/decisions":
             body = self.rfile.read(int(self.headers.get("Content-Length", 0)))
-            DECISIONS.write_text(json.dumps(json.loads(body), indent=1))
+            DECISIONS.write_text(json.dumps(json.loads(body), indent=1, ensure_ascii=False))
             return self.send(200, "{}")
         self.send(404, "not found", "text/plain")
 

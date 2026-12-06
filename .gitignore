@@ -18,3 +18,4 @@ tools/pages/node_modules/
 node_modules/
 .wrangler/
 tools/template_thumbs/
+tools/pose_pipeline/review/decisions.json
