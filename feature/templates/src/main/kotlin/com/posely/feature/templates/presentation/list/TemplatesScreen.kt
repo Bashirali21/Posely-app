@@ -24,7 +24,9 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -59,7 +61,7 @@ fun TemplatesScreen(state: TemplatesUiState, onAction: (TemplatesUiAction) -> Un
     // The header (title and chips) slides up and out of the way while the user scrolls down and comes back as soon as
     // they scroll up. [headerOffsetPx] runs from 0 (shown) to -headerHeightPx (hidden).
     var headerHeightPx by remember { mutableIntStateOf(0) }
-    var headerOffsetPx by remember { mutableFloatStateOf(0f) }
+    var headerOffsetPx by rememberSaveable { mutableFloatStateOf(0f) }
     val connection = remember {
         object : NestedScrollConnection {
             override fun onPreScroll(available: Offset, source: NestedScrollSource): Offset {
@@ -68,11 +70,16 @@ fun TemplatesScreen(state: TemplatesUiState, onAction: (TemplatesUiAction) -> Un
             }
         }
     }
-    // A new list (the full catalog arriving after the bundled one, or another category) starts at the top,
-    // instead of keeping the old first item's place and landing mid-list.
-    LaunchedEffect(state.selectedCategoryId, state.visibleTemplates.firstOrNull()?.id) {
-        gridState.scrollToItem(0)
-        headerOffsetPx = 0f
+    // A new list (the full catalog arriving after the bundled one, or another category) starts at the top. Coming back
+    // to the same list (back from a template) must NOT: the scroll position the user left is kept.
+    val listKey = "${state.selectedCategoryId}/${state.visibleTemplates.firstOrNull()?.id}"
+    var shownKey by rememberSaveable { mutableStateOf<String?>(null) }
+    LaunchedEffect(listKey) {
+        if (shownKey != null && shownKey != listKey) {
+            gridState.scrollToItem(0)
+            headerOffsetPx = 0f
+        }
+        shownKey = listKey
     }
     // clipToBounds: the header slides up out of this box, and must not draw over the status bar above it.
     Box(modifier = Modifier.fillMaxSize().background(colors.background).safeDrawingPadding().clipToBounds().nestedScroll(connection)) {
