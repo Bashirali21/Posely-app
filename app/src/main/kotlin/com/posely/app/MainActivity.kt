@@ -18,7 +18,10 @@ import androidx.compose.ui.Modifier
 import com.posely.app.splash.AnimatedSplash
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.launch
 import com.posely.app.navigation.PoselyNavHost
+import com.posely.core.remoteconfig.RemoteConfigSync
 import com.posely.data.monetization.data.AdsConsentGate
 import com.posely.data.settings.domain.model.AppSettings
 import com.posely.data.settings.domain.repository.SettingsRepository
@@ -33,7 +36,9 @@ class MainActivity : AppCompatActivity() {
 
     private val settings: SettingsRepository by inject()
     private val consent: AdsConsentGate by inject()
+    private val remoteConfig: RemoteConfigSync by inject()
     private var startResolved = false
+    private var remoteSettled = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         val splash = installSplashScreen()
@@ -43,7 +48,13 @@ class MainActivity : AppCompatActivity() {
             statusBarStyle = SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT),
             navigationBarStyle = SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT),
         )
-        splash.setKeepOnScreenCondition { !startResolved }
+        // The splash also waits for the first Remote Config fetch (at most 4 seconds, so a slow network never traps the
+        // user). If it fails, the app opens with what it has and fetches again by itself when the network comes back.
+        lifecycleScope.launch {
+            remoteConfig.awaitFirstAttempt(REMOTE_WAIT_MS)
+            remoteSettled = true
+        }
+        splash.setKeepOnScreenCondition { !(startResolved && remoteSettled) }
         consent.gather(this)
         // Only a fresh launch plays the intro; rotation and language changes recreate silently.
         val coldStart = savedInstanceState == null
@@ -64,5 +75,9 @@ class MainActivity : AppCompatActivity() {
                 }
             }
         }
+    }
+
+    private companion object {
+        const val REMOTE_WAIT_MS = 4_000L
     }
 }

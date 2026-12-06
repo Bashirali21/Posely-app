@@ -1,15 +1,10 @@
 package com.posely.data.poses.data.remote
 
 import android.content.Context
-import android.net.ConnectivityManager
-import android.net.Network
-import android.net.NetworkCapabilities
-import android.net.NetworkRequest
 import com.google.firebase.Firebase
+import com.posely.core.remoteconfig.RemoteConfigSync
 import com.google.firebase.FirebaseApp
-import com.google.firebase.remoteconfig.FirebaseRemoteConfigException
 import com.google.firebase.remoteconfig.remoteConfig
-import com.google.firebase.remoteconfig.remoteConfigSettings
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -17,10 +12,6 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.sync.Mutex
-import kotlinx.coroutines.sync.withLock
-import kotlinx.coroutines.tasks.await
-import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.jsonArray
@@ -34,21 +25,18 @@ import java.io.IOException
  *
  * - The last good catalog is also saved in a file of our own and read at once on the next launch
  *   (even offline), because Firebase returns its stored copy slowly after a cold start.
- * - A fresh fetch runs at launch. If it fails (no internet), the source waits
- *   for a working connection and fetches again, once.
+ * - The fetch itself is done by the shared [RemoteConfigSync] (at launch, and again each time the network
+ *   comes back after a failed fetch); every successful fetch is published here.
  * - [state] is [RemoteCatalogState.Loading] only on a first launch while that fetch
  *   runs; a failed or timed-out fetch gives [RemoteCatalogState.Unavailable], and the
  *   app shows its offline bundle until a later fetch succeeds.
  */
 @Single
-internal class RemoteCatalogSource(private val context: Context) {
+internal class RemoteCatalogSource(private val context: Context, private val sync: RemoteConfigSync) {
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
-    private val refreshLock = Mutex()
     private val _state = MutableStateFlow<RemoteCatalogState>(RemoteCatalogState.Unavailable)
     val state: StateFlow<RemoteCatalogState> = _state.asStateFlow()
-
-    private var networkCallback: ConnectivityManager.NetworkCallback? = null
 
     /** The last good catalog, saved by us: Firebase hands its own stored copy back slowly after a cold start. */
     private val cacheFile = File(context.filesDir, CACHE_FILE)
@@ -56,39 +44,22 @@ internal class RemoteCatalogSource(private val context: Context) {
     init {
         if (FirebaseApp.getApps(context).isNotEmpty()) {
             // A catalog saved by an earlier launch shows at once, so the loading screen only ever appears on the very
-            // first launch. The fetch (at most once an hour, set below) then updates it quietly in the background.
+            // first launch. The shared sync then fetches (at launch, and again when the network comes back after a
+            // failed fetch) and every successful fetch lands here.
             _state.value = readCache()?.let(RemoteCatalogState::Loaded) ?: RemoteCatalogState.Loading
             scope.launch {
                 current()?.let { publish(it) }
-                if (!refresh()) {
-                    if (_state.value == RemoteCatalogState.Loading) _state.value = RemoteCatalogState.Unavailable
-                    waitForInternetThenRefresh()
+                launch {
+                    sync.fetches.collect { count -> if (count > 0) current()?.let { publish(it) } ?: markUnavailable() }
                 }
+                // Nothing cached and the first fetch failed: show the offline bundle now; a later fetch replaces it.
+                sync.status.collect { if (it == RemoteConfigSync.Status.Failed) markUnavailable() }
             }
         }
     }
 
-    /** True when a fetch reached Firebase (the value may still be unchanged). */
-    private suspend fun refresh(): Boolean = refreshLock.withLock {
-        try {
-            val fetched = withTimeoutOrNull(FETCH_TIMEOUT_MS) {
-                // Same interval as the monetization keys: new templates reach users within an hour.
-                Firebase.remoteConfig.setConfigSettingsAsync(
-                    remoteConfigSettings {
-                        minimumFetchIntervalInSeconds = 3600
-                        fetchTimeoutInSeconds = FETCH_TIMEOUT_MS / 1000
-                    },
-                ).await()
-                Firebase.remoteConfig.fetchAndActivate().await()
-            } != null
-            if (fetched) {
-                val json = current()
-                if (json != null) publish(json) else if (_state.value !is RemoteCatalogState.Loaded) _state.value = RemoteCatalogState.Unavailable
-            }
-            fetched
-        } catch (_: FirebaseRemoteConfigException) {
-            false
-        }
+    private fun markUnavailable() {
+        if (_state.value == RemoteCatalogState.Loading) _state.value = RemoteCatalogState.Unavailable
     }
 
     /** Shows [json] and keeps a copy on disk for the next launch. Nothing changes when it is the same as before. */
@@ -124,33 +95,11 @@ internal class RemoteCatalogSource(private val context: Context) {
 
     private fun current(): String? = Firebase.remoteConfig.getString(KEY).takeIf { it.isNotBlank() }
 
-    private fun waitForInternetThenRefresh() {
-        val connectivity = context.getSystemService(ConnectivityManager::class.java) ?: return
-        val request = NetworkRequest.Builder()
-            .addCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
-            .addCapability(NetworkCapabilities.NET_CAPABILITY_VALIDATED)
-            .build()
-        val callback = object : ConnectivityManager.NetworkCallback() {
-            override fun onAvailable(network: Network) {
-                scope.launch {
-                    if (refresh()) {
-                        networkCallback?.let { connectivity.unregisterNetworkCallback(it) }
-                        networkCallback = null
-                    }
-                }
-            }
-        }
-        networkCallback = callback
-        connectivity.registerNetworkCallback(request, callback)
-    }
-
     private companion object {
         /** Remote Config parameter holding the catalog JSON. */
         const val KEY = "poses"
         const val CACHE_FILE = "poses_catalog_cache.json"
 
-        /** A slow first fetch gives up after this and the offline poses show instead. */
-        const val FETCH_TIMEOUT_MS = 10_000L
     }
 }
 

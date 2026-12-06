@@ -1,5 +1,6 @@
 package com.posely.app.di
 
+import com.posely.core.remoteconfig.di.RemoteConfigModule
 import com.posely.data.monetization.di.MonetizationDataModule
 import com.posely.data.photos.di.PhotosDataModule
 import com.posely.data.poses.di.PosesDataModule
@@ -26,6 +27,7 @@ class AppModule
 @KoinApplication(
     modules = [
         AppModule::class,
+        RemoteConfigModule::class,
         SettingsDataModule::class,
         PosesDataModule::class,
         MonetizationDataModule::class,

@@ -2,10 +2,9 @@ package com.posely.data.templates.data
 
 import android.content.Context
 import com.google.firebase.Firebase
+import com.posely.core.remoteconfig.RemoteConfigSync
 import com.google.firebase.FirebaseApp
-import com.google.firebase.remoteconfig.FirebaseRemoteConfigException
 import com.google.firebase.remoteconfig.remoteConfig
-import com.google.firebase.remoteconfig.remoteConfigSettings
 import com.posely.data.templates.domain.model.AiConfig
 import com.posely.data.templates.domain.model.TemplateCatalog
 import com.posely.data.templates.domain.repository.TemplateRepository
@@ -16,7 +15,6 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.tasks.await
 import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.Json
 import org.koin.core.annotation.Single
@@ -28,7 +26,7 @@ import org.koin.core.annotation.Single
  * whatever was working. Without google-services.json the bundled values stay.
  */
 @Single(binds = [TemplateRepository::class])
-internal class DefaultTemplateRepository(private val context: Context) : TemplateRepository {
+internal class DefaultTemplateRepository(private val context: Context, private val sync: RemoteConfigSync) : TemplateRepository {
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val json = Json { ignoreUnknownKeys = true }
@@ -47,7 +45,8 @@ internal class DefaultTemplateRepository(private val context: Context) : Templat
         if (FirebaseApp.getApps(context).isNotEmpty()) {
             // What the last launch received shows at once; Firebase's own stored copy arrives slowly after a cold start.
             readCache()?.let { publish(it.catalog, it.plan, it.forYou) }
-            scope.launch { fetch() }
+            // Again after every fetch the shared sync finishes: at launch, and when the network comes back after a failure.
+            scope.launch { sync.fetches.collect { onSynced(it) } }
         }
     }
 
@@ -71,20 +70,14 @@ internal class DefaultTemplateRepository(private val context: Context) : Templat
         }
     }
 
-    private suspend fun fetch() {
+    /** [fetchCount] 0 = nothing fetched yet (show what Firebase stored); above 0 = a fresh fetch worked (also keep a copy). */
+    private fun onSynced(fetchCount: Int) {
         val remote = Firebase.remoteConfig
-        publish(remote.getString(CATALOG_KEY), remote.getString(PLAN_KEY), remote.getString(FOR_YOU_KEY))
-        try {
-            remote.setConfigSettingsAsync(remoteConfigSettings { minimumFetchIntervalInSeconds = 3600 }).await()
-            remote.fetchAndActivate().await()
-            val catalogJson = remote.getString(CATALOG_KEY)
-            val planJson = remote.getString(PLAN_KEY)
-            val forYouJson = remote.getString(FOR_YOU_KEY)
-            publish(catalogJson, planJson, forYouJson)
-            saveCache(catalogJson, planJson, forYouJson)
-        } catch (_: FirebaseRemoteConfigException) {
-            // Offline or throttled: the last activated values stay.
-        }
+        val catalogJson = remote.getString(CATALOG_KEY)
+        val planJson = remote.getString(PLAN_KEY)
+        val forYouJson = remote.getString(FOR_YOU_KEY)
+        publish(catalogJson, planJson, forYouJson)
+        if (fetchCount > 0) saveCache(catalogJson, planJson, forYouJson)
     }
 
     private fun publish(catalogJson: String, planJson: String, forYouJson: String) {

@@ -2,10 +2,9 @@ package com.posely.data.monetization.data
 
 import android.content.Context
 import com.google.firebase.Firebase
+import com.posely.core.remoteconfig.RemoteConfigSync
 import com.google.firebase.FirebaseApp
-import com.google.firebase.remoteconfig.FirebaseRemoteConfigException
 import com.google.firebase.remoteconfig.remoteConfig
-import com.google.firebase.remoteconfig.remoteConfigSettings
 import com.posely.data.monetization.domain.model.MonetizationConfig
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -14,7 +13,6 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.tasks.await
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.SerializationException
@@ -28,7 +26,7 @@ import org.koin.core.annotation.Single
  * defaults, so the app always runs.
  */
 @Single
-internal class RemoteConfigSource(context: Context) {
+internal class RemoteConfigSource(context: Context, sync: RemoteConfigSync) {
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val json = Json { ignoreUnknownKeys = true }
@@ -37,20 +35,9 @@ internal class RemoteConfigSource(context: Context) {
 
     init {
         if (FirebaseApp.getApps(context).isNotEmpty()) {
-            scope.launch { fetch() }
-        }
-    }
-
-    private suspend fun fetch() {
-        val remote = Firebase.remoteConfig
-        // The last activated plan first (works offline), then a fresh one.
-        publish(remote.getString(KEY))
-        try {
-            remote.setConfigSettingsAsync(remoteConfigSettings { minimumFetchIntervalInSeconds = 3600 }).await()
-            remote.fetchAndActivate().await()
-            publish(remote.getString(KEY))
-        } catch (_: FirebaseRemoteConfigException) {
-            // Offline or throttled: a named background refresh, so the last activated values stay.
+            // The last activated plan first (works offline), then again after every fetch the shared sync finishes
+            // (at launch, and again when the network comes back after a failed fetch).
+            scope.launch { sync.fetches.collect { publish(Firebase.remoteConfig.getString(KEY)) } }
         }
     }
 

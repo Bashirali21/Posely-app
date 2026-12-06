@@ -48,6 +48,7 @@ dependencies {
     implementation(projects.core.mvi)
     implementation(projects.core.designsystem)
     implementation(projects.core.analytics)
+    implementation(projects.core.remoteconfig)
     implementation(projects.data.settings)
     implementation(projects.data.poses)
     implementation(projects.data.monetization)
