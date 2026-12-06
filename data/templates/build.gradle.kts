@@ -20,3 +20,4 @@ dependencies {
     implementation(libs.koin.core)
     implementation(libs.koin.annotations)
 }
+dependencies { testImplementation("junit:junit:4.13.2") }

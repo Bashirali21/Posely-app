@@ -64,18 +64,23 @@ def generate(prompt: str, out: Path) -> None:
     url = f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/{CF_MODEL}"
     # Workers AI sometimes answers a valid request with a one-off 400/5xx, so retry
     # a few times before giving up on this image.
-    for attempt in range(1, 4):
+    for attempt in range(1, 6):
         # FLUX.2 models take multipart form fields, not a JSON body.
-        resp = requests.post(
-            url,
-            headers={"Authorization": f"Bearer {token}"},
-            files={
-                "prompt": (None, prompt),
-                "width": (None, str(GEN_WIDTH)),
-                "height": (None, str(GEN_HEIGHT)),
-            },
-            timeout=180,
-        )
+        try:
+            resp = requests.post(
+                url,
+                headers={"Authorization": f"Bearer {token}"},
+                files={
+                    "prompt": (None, prompt),
+                    "width": (None, str(GEN_WIDTH)),
+                    "height": (None, str(GEN_HEIGHT)),
+                },
+                timeout=300,
+            )
+        except requests.RequestException as e:
+            print(f"  ! attempt {attempt} network error: {str(e)[:100]}", flush=True)
+            time.sleep(5 * attempt)
+            continue
         if resp.status_code == 429 or "neurons" in resp.text.lower() and resp.status_code >= 400:
             raise DailyLimitReached(resp.text[:200])
         if resp.ok:

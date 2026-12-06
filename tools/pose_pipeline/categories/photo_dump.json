@@ -1,0 +1,505 @@
+{
+  "category": {
+    "id": "photo_dump",
+    "name": "Photo Dump",
+    "color": "#FF8787",
+    "order": 30,
+    "shot": "Candid photo taken by a friend on an iPhone, slightly off-center and a little imperfect like a real photo dump post",
+    "season": null
+  },
+  "research": "Trend notes: photo-dump openers and filler: blurry laugh, mirror/camera-screen reflection, coffee walk, shadow shot, hand-on-hair, car window.",
+  "poses": [
+    {
+      "id": "photo_dump_blurry_laugh",
+      "name": "Blurry Laugh",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "laugh at something off camera",
+          "anchor": "head"
+        },
+        {
+          "text": "hand over your mouth",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "shoulders loose",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Look at a friend off camera",
+        "Laugh and cover your mouth",
+        "Let your shoulders go loose"
+      ],
+      "prompt": {
+        "action": "laughs hard looking at something off camera, one hand half covering the mouth, slightly motion-blurred",
+        "outfit": {
+          "women": "a white tee under an open denim jacket"
+        },
+        "scene": "A city sidewalk with blurred shops behind, afternoon daylight"
+      }
+    },
+    {
+      "id": "photo_dump_coffee_walk",
+      "name": "Coffee Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "coffee in one hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "mid step",
+          "anchor": "legs"
+        },
+        {
+          "text": "look away",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk with a takeaway coffee in one hand",
+        "Keep a relaxed step",
+        "Look away from the camera"
+      ],
+      "prompt": {
+        "action": "walks along a sidewalk holding a takeaway coffee cup in one hand, mid-step, looking away, tote bag on the shoulder",
+        "outfit": {
+          "women": "an oversized blazer, a graphic tee and straight jeans"
+        },
+        "scene": "A busy city sidewalk with trees and storefronts, bright afternoon"
+      }
+    },
+    {
+      "id": "photo_dump_hand_in_hair",
+      "name": "Hand In Hair",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "run a hand through your hair",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look down",
+          "anchor": "head"
+        },
+        {
+          "text": "slight smile",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Run one hand through your hair",
+        "Look down and away",
+        "Let a small smile happen"
+      ],
+      "prompt": {
+        "action": "runs one hand through the hair, looking down and away with a slight smile",
+        "outfit": {
+          "women": "a fitted knit top and small hoop earrings"
+        },
+        "scene": "Beside a sunny window in an apartment, soft light"
+      }
+    },
+    {
+      "id": "photo_dump_shadow_shot",
+      "name": "Shadow Shot",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "no-face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "arms in a frame",
+          "anchor": "hands"
+        },
+        {
+          "text": "stand sideways to the sun",
+          "anchor": "hips"
+        },
+        {
+          "text": "long shadow on the ground",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand with the sun at your side",
+        "Shape your arms into a simple frame",
+        "Let your long shadow fall on the wall"
+      ],
+      "prompt": {
+        "action": "stands sideways to the low sun with arms shaped in a simple frame, a long shadow stretching across the ground and wall, face turned away",
+        "outfit": {
+          "women": "a linen shirt and wide trousers"
+        },
+        "scene": "A sunlit plaster wall and pavement at golden hour, a strong long shadow"
+      }
+    },
+    {
+      "id": "photo_dump_car_window",
+      "name": "Car Window",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "rest your arm on the window",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look out the window",
+          "anchor": "head"
+        },
+        {
+          "text": "sunglasses on",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit in the passenger seat",
+        "Rest your arm on the open window",
+        "Look out at the road"
+      ],
+      "prompt": {
+        "action": "sits in a car passenger seat with an arm resting on the open window, sunglasses on, looking out at the road, wind in the hair",
+        "outfit": {
+          "women": "a ribbed tank top and sunglasses"
+        },
+        "scene": "Inside a car in the afternoon, the road and trees blurred outside the window"
+      }
+    },
+    {
+      "id": "photo_dump_floor_sit",
+      "name": "Floor Sit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "relaxed",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "lean back on your hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "legs stretched out",
+          "anchor": "legs"
+        },
+        {
+          "text": "head tilted back",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the floor and lean back on your hands",
+        "Stretch your legs out",
+        "Tilt your head back, eyes closed"
+      ],
+      "prompt": {
+        "action": "sits on a wooden floor leaning back on both hands, legs stretched out, head tilted back with eyes closed in the sun",
+        "outfit": {
+          "women": "a baggy tee and light denim shorts"
+        },
+        "scene": "A bright apartment floor by a large window with warm sun patches"
+      }
+    },
+    {
+      "id": "photo_dump_bike_lean",
+      "name": "Bike Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "lean on the bike",
+          "anchor": "hips"
+        },
+        {
+          "text": "hand on the handlebar",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look away",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand next to a bike",
+        "Lean on it with one hand on the bar",
+        "Look away from the camera"
+      ],
+      "prompt": {
+        "action": "stands leaning on a parked bicycle with one hand on the handlebar, looking away from the camera",
+        "outfit": {
+          "men": "a linen shirt, rolled jeans and sneakers"
+        },
+        "scene": "A sunny side street with plants and brick walls, afternoon"
+      }
+    },
+    {
+      "id": "photo_dump_sunglasses_adjust",
+      "name": "Shades Adjust",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "touch the sunglasses",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "slight smirk",
+          "anchor": "head"
+        },
+        {
+          "text": "chin down",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Touch the arm of your sunglasses",
+        "Tuck your chin slightly",
+        "Let a small smirk happen"
+      ],
+      "prompt": {
+        "action": "adjusts sunglasses with one hand, chin tucked, a small smirk, looking at the camera",
+        "outfit": {
+          "men": "a white tee and an open shirt"
+        },
+        "scene": "A bright sunny street with blurred shops behind"
+      }
+    },
+    {
+      "id": "photo_dump_curb_sit",
+      "name": "Curb Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "sit on the curb",
+          "anchor": "legs"
+        },
+        {
+          "text": "elbows on knees",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the curb",
+        "Rest your elbows on your knees",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "sits on a curb with elbows on knees looking at the camera, a skateboard beside him",
+        "outfit": {
+          "men": "a vintage tee, baggy jeans and sneakers"
+        },
+        "scene": "A quiet street at golden hour with a parked car and a skateboard"
+      }
+    },
+    {
+      "id": "photo_dump_headphones_walk",
+      "name": "Headphones Walk",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "walk away from the camera",
+          "anchor": "legs"
+        },
+        {
+          "text": "headphones on",
+          "anchor": "head"
+        },
+        {
+          "text": "hands in pockets",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Walk down the sidewalk",
+        "Headphones on, hands in pockets",
+        "Glance back at the camera"
+      ],
+      "prompt": {
+        "action": "walks along a sidewalk with big headphones on and hands in pockets, glancing back at the camera",
+        "outfit": {
+          "men": "a hooded sweatshirt and wide jeans"
+        },
+        "scene": "A city sidewalk with trees and blurred cars, overcast afternoon"
+      }
+    },
+    {
+      "id": "photo_dump_stair_phone",
+      "name": "Stair Scroll",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "phone in one hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "sit on the steps",
+          "anchor": "legs"
+        },
+        {
+          "text": "look at the screen",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on outdoor stairs",
+        "Hold your phone casually",
+        "Look down at the screen"
+      ],
+      "prompt": {
+        "action": "sits on outdoor concrete stairs looking down at a phone held in one hand, legs spread, relaxed",
+        "outfit": {
+          "men": "a washed denim jacket and a plain tee"
+        },
+        "scene": "Outdoor concrete stairs in a city plaza, soft afternoon light"
+      }
+    },
+    {
+      "id": "photo_dump_laugh_walk_back",
+      "name": "Laughing Back",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "walking",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "walk backwards",
+          "anchor": "legs"
+        },
+        {
+          "text": "laugh",
+          "anchor": "head"
+        },
+        {
+          "text": "arms loose",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Walk backwards away from the camera",
+        "Laugh at the person filming",
+        "Let your arms swing loose"
+      ],
+      "prompt": {
+        "action": "walks backwards away from the camera laughing, arms swinging loose, slightly motion blurred",
+        "outfit": {
+          "men": "a bomber jacket and jeans"
+        },
+        "scene": "A sunny city street with blurred shops, afternoon light"
+      }
+    }
+  ]
+}

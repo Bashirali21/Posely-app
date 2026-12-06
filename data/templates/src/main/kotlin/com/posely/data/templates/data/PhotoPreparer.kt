@@ -7,6 +7,7 @@ import android.graphics.Matrix
 import android.media.ExifInterface
 import android.net.Uri
 import org.koin.core.annotation.Single
+import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
 
 /**
@@ -17,24 +18,38 @@ import java.io.ByteArrayOutputStream
 internal class PhotoPreparer(private val context: Context) {
 
     fun prepare(uri: String): ByteArray? = try {
-        val resolver = context.contentResolver
         val address = Uri.parse(uri)
+        val rawBytes = openStream(address)?.use { it.readBytes() } ?: return null
+        if (rawBytes.isEmpty()) return null
+
         val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-        resolver.openInputStream(address)?.use { BitmapFactory.decodeStream(it, null, bounds) }
+        BitmapFactory.decodeByteArray(rawBytes, 0, rawBytes.size, bounds)
         if (bounds.outWidth <= 0 || bounds.outHeight <= 0) {
             null
         } else {
             val options = BitmapFactory.Options().apply {
                 inSampleSize = sampleSize(maxOf(bounds.outWidth, bounds.outHeight))
             }
-            val decoded = resolver.openInputStream(address)?.use { BitmapFactory.decodeStream(it, null, options) }
-            val orientation = resolver.openInputStream(address)?.use {
-                ExifInterface(it).getAttributeInt(ExifInterface.TAG_ORIENTATION, ExifInterface.ORIENTATION_NORMAL)
-            } ?: ExifInterface.ORIENTATION_NORMAL
+            val decoded = BitmapFactory.decodeByteArray(rawBytes, 0, rawBytes.size, options)
+            val orientation = try {
+                ExifInterface(ByteArrayInputStream(rawBytes)).getAttributeInt(
+                    ExifInterface.TAG_ORIENTATION,
+                    ExifInterface.ORIENTATION_NORMAL
+                )
+            } catch (_: Exception) {
+                ExifInterface.ORIENTATION_NORMAL
+            }
             decoded?.let { encode(upright(it, orientation)) }
         }
     } catch (_: Exception) {
         null
+    }
+
+    private fun openStream(address: Uri) = when {
+        address.scheme == "asset" -> context.assets.open(address.path!!.trimStart('/'))
+        address.scheme == "file" && address.path?.startsWith("/android_asset/") == true ->
+            context.assets.open(address.path!!.removePrefix("/android_asset/"))
+        else -> context.contentResolver.openInputStream(address)
     }
 
     private fun sampleSize(longSide: Int): Int {

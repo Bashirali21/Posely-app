@@ -12,6 +12,24 @@ data class Template(
     val gender: String,
     val imageUrl: String,
     val sceneUrl: String = imageUrl,
+    /** Prompt guidance for the image-to-image model, written for this exact look. `{text}` is replaced by what the user typed. */
+    val guidance: String? = null,
+    /** Set only for templates that print the user's own text (a birth year, a name). No box is shown otherwise. */
+    val textInput: TextInput? = null,
+    /** The look this template belongs to; the For you feed shows one template per style. */
+    val styleId: String? = null,
+    /** "swap" = a new scene built around the user's face; "effect" = the user's own photo with an effect on top. */
+    val mode: String? = null,
+    /** The look family (black-and-white, red, drawn, cinematic...). The feed avoids two of one family back to back. */
+    val groupId: String? = null,
+)
+
+/** The one text field of a template that needs text. [kind] is "year" (digits only) or "name" (letters only). */
+data class TextInput(
+    val kind: String,
+    val label: String,
+    val hint: String,
+    val maxLength: Int,
 )
 
 data class TemplateCategory(
@@ -20,9 +38,16 @@ data class TemplateCategory(
     val templates: List<Template>,
 )
 
-data class TemplateCatalog(val categories: List<TemplateCategory> = emptyList()) {
+data class TemplateCatalog(
+    val categories: List<TemplateCategory> = emptyList(),
+    /** The For you tab, best first. Self-contained: it comes from the "for_you" Remote Config JSON alone. */
+    val forYou: List<Template> = emptyList(),
+) {
+    fun forYouTemplates(): List<Template> = forYou
+
     fun find(templateId: String): Template? =
         categories.asSequence().flatMap { it.templates }.firstOrNull { it.id == templateId }
+            ?: forYou.firstOrNull { it.id == templateId }
 }
 
 /** How one Runware model is called. Either [width] and [height], or a [resolution] such as "1K". */

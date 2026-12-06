@@ -53,8 +53,13 @@ fun PhotoImage(
     }
 }
 
-private fun openPhoto(context: Context, source: String): InputStream? =
-    if (source.startsWith("content://")) context.contentResolver.openInputStream(Uri.parse(source)) else File(source).inputStream()
+private fun openPhoto(context: Context, source: String): InputStream? = when {
+    source.startsWith("asset:///") -> try { context.assets.open(source.removePrefix("asset:///")) } catch (_: Exception) { null }
+    source.startsWith("asset://") -> try { context.assets.open(source.removePrefix("asset://")) } catch (_: Exception) { null }
+    source.startsWith("file:///android_asset/") -> try { context.assets.open(source.removePrefix("file:///android_asset/")) } catch (_: Exception) { null }
+    source.startsWith("content://") -> try { context.contentResolver.openInputStream(Uri.parse(source)) } catch (_: Exception) { null }
+    else -> try { File(source).inputStream() } catch (_: Exception) { null }
+}
 
 private fun decodePhoto(context: Context, source: String, maxSidePx: Int): ImageBitmap? = try {
     val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }

@@ -1,0 +1,233 @@
+{
+ "rules": {
+  "swap": "Use the reference photo ONLY for the person's identity. Keep the exact face: face shape, eyes, nose, mouth, skin tone, age, hair color and length, facial hair and glasses only if they wear them; do not add glasses, sunglasses, hats or jewelry they are not wearing; do not beautify, slim, or change age or ethnicity. Create a completely new photograph of this person in the scene described below; do not reuse the reference photo's background, clothes or pose. One person only, one single full-frame image, no collage, no split panels, no borders (unless the scene description itself asks for frames or a grid), no watermark.",
+  "effect": "Edit the reference photo: keep the same person, face, expression, pose, clothes, framing and background exactly as they are, and only apply the effect described below. Do not add glasses, sunglasses, hats or jewelry they are not wearing. Do not beautify, slim or change age. One single full-frame image, no collage, no split panels (unless the effect description itself asks for frames or a grid), no watermark."
+ },
+ "styles": {
+  "dark_crow": {
+   "mode": "swap",
+   "guidance": "Recreate the black-and-white crow portrait: convert to high-contrast black and white with fine film grain, dress the person in a long black wool coat, stand them in an empty grass field under a heavy overcast sky with a flock of black crows flying around them, low camera angle, hair moving in the wind.",
+   "group": "bw"
+  },
+  "pixel_painting": {
+   "mode": "effect",
+   "guidance": "Turn this photo into a detailed pixel-art style digital painting (game art): keep the exact pose, face proportions, hairstyle, hair color, skin tone, clothes and background layout, redrawn in textured painterly pixels with warm rich colors.",
+   "group": "drawn"
+  },
+  "crowd_blur": {
+   "mode": "swap",
+   "guidance": "Photoreal cinematic street photo: the person in a black puffer jacket stands perfectly still and razor sharp in the middle of a busy crowd; everyone else is motion-blurred by a long exposure; cool grey-teal grade, shallow depth of field, eye-level shot.",
+   "group": "cinema"
+  },
+  "beach_bw": {
+   "mode": "swap",
+   "guidance": "Black-and-white editorial beach photo: the person at the shoreline in a loose white shirt, wind in the hair, waves around the legs, dramatic dusk clouds, high contrast, fine grain.",
+   "group": "bw"
+  },
+  "angel_wings": {
+   "mode": "swap",
+   "guidance": "Black-and-white fine-art portrait: the person with head bowed and eyes lowered, a huge glowing white feathered wing behind them, soft rim light on a deep black background.",
+   "group": "bw"
+  },
+  "bw_poster": {
+   "mode": "effect",
+   "guidance": "Convert this photo to a black-and-white poster look: high-contrast monochrome with the background fading to pure black and the face half lit from the side; keep the same person, pose and clothes. In the lower left corner write the name \"{text}\" in small thin white capital letters with wide letter spacing, spelled exactly like that and nothing else written.",
+   "group": "bw"
+  },
+  "studio_noir": {
+   "mode": "effect",
+   "guidance": "Convert this photo to a black-and-white studio-noir look: high-contrast monochrome, soft dramatic light, grey gradient mood, fine grain, magazine-cover feel; keep the same person, pose, clothes and framing; no text.",
+   "group": "bw"
+  },
+  "golden_travel": {
+   "mode": "swap",
+   "guidance": "Warm golden-hour travel photo: the person alone in a light linen outfit, soft glowing sunset light, relaxed candid mood, natural skin tones. Only one person in the frame.",
+   "group": "warm"
+  },
+  "neon_smear": {
+   "mode": "effect",
+   "guidance": "Apply a cinematic neon effect to this photo: a horizontal motion-smear and ghosting streak across the face, intense orange and teal gel lighting, a darker moody background; the person, pose and clothes stay the same and the face stays clearly recognizable.",
+   "group": "red"
+  },
+  "macro_realism": {
+   "mode": "effect",
+   "guidance": "Make an extreme close-up beauty crop of this photo: tight on the person's own face, hyper-detailed real skin with their real freckles and pores, soft natural light, ultra realistic, no retouching; same person and same expression.",
+   "group": "portrait"
+  },
+  "decades_grid": {
+   "mode": "swap",
+   "guidance": "One image containing a 3-by-4 grid of twelve portraits of the person styled in the decades from the 1880s to the 2020s: period-correct clothing, hair and photo style in each cell, a small decade label under each, the same recognizable face in every cell. This is the one look that uses a grid.",
+   "group": "portrait"
+  },
+  "engraved_poster": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a vintage engraved ink illustration poster: fine crosshatching and woodcut linework in black and rust red on cream paper with a decorative frame, same pose, clothes and face likeness; no text.",
+   "group": "drawn"
+  },
+  "ethereal_smoke": {
+   "mode": "swap",
+   "guidance": "Ethereal fine-art portrait: the person in a black hoodie and loose trousers on a pale grey background, the body dissolving into flowing translucent smoke trails and long-exposure ghosting, minimal and soft; one figure only.",
+   "group": "cinema"
+  },
+  "chibi_doodle": {
+   "mode": "effect",
+   "guidance": "Turn this photo into a hand-drawn colored-pencil doodle caricature on cream paper: big round eyes, rosy cheeks, thick sketchy outlines, keep the same hairstyle, hair color, clothes and pose; a cartoon, not a photo.",
+   "group": "drawn"
+  },
+  "floating_spotlight": {
+   "mode": "swap",
+   "guidance": "Cinematic photo: the person floating weightlessly in mid-air in a dark smoky space, looking up into a single beam of light from above, barefoot, loose white shirt and dark trousers, haze in the light.",
+   "group": "cinema"
+  },
+  "red_laser": {
+   "mode": "effect",
+   "guidance": "Apply a dramatic effect to this photo: add a thin horizontal red laser line passing across the eyes with a soft red glow, and a slightly moody color grade. Keep the face well lit and clearly visible and keep the original brightness, background and clothes; do not make the picture dark.",
+   "group": "red"
+  },
+  "light_leak_city": {
+   "mode": "effect",
+   "guidance": "Apply a cinematic film look to this photo: strong orange and red light leaks streaking across the frame, a warm golden grade and film grain; keep the same person, pose, clothes and background.",
+   "group": "warm"
+  },
+  "red_thread": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a portrait made entirely of red embroidery thread stitched on beige linen: loose tangled red thread strands for hair and clothes, visible stitching, same pose and face likeness; no photo elements.",
+   "group": "red"
+  },
+  "red_studio": {
+   "mode": "swap",
+   "guidance": "Bold editorial studio portrait: the person against a solid saturated red backdrop in a washed black denim jacket with the collar up, hard flash light, close crop.",
+   "group": "red"
+  },
+  "genz_3d_poster": {
+   "mode": "swap",
+   "guidance": "3D birth-year poster: the person in oversized streetwear (hoodie, baggy cargo pants, white sneakers) sitting on top of giant glossy 3D numbers that read exactly {text}, each digit clear, upright and evenly sized, dark studio with a soft spotlight, premium look; no other words or numbers anywhere.",
+   "group": "portrait"
+  },
+  "clay_model": {
+   "mode": "effect",
+   "group": "drawn",
+   "guidance": "Turn this photo into a handmade claymation figure of the same person: keep the exact pose, hairstyle, hair color, skin tone and clothes, rebuilt in soft clay with visible fingerprints and texture, sleepy half-closed eyes and a slightly sarcastic smile, on a plain pastel beige backdrop with soft studio light; a clay figurine, not a photo."
+  },
+  "light_beam": {
+   "mode": "effect",
+   "group": "bw",
+   "guidance": "Convert this photo to a black-and-white low-key portrait: deep black shadows, a single narrow shaft of light cutting across the eyes, the rest of the face in shadow, fine grain; keep the same person, pose and clothes (darkened to black), intense gaze."
+  },
+  "rush_hour": {
+   "mode": "swap",
+   "group": "cinema",
+   "guidance": "Cinematic film photograph: the person sits or stands perfectly still and sharp in a transit scene (a tiled subway platform, a snowy crossing or a white-tiled metro wall) while the moving people and trains behind are heavily motion-blurred by a long exposure; muted warm film colors, shallow depth of field."
+  },
+  "fly_high": {
+   "mode": "swap",
+   "group": "warm",
+   "guidance": "Warm golden-hour photograph: the person in a loose linen or cotton shirt outdoors at sunset, a flock of birds flying all around them, some soft and blurred close to the camera, warm dust in the air, film grain."
+  },
+  "night_streetwear": {
+   "mode": "swap",
+   "group": "cinema",
+   "guidance": "Dark moody streetwear portrait: the person at night in baggy dark cargo pants and a retro track jacket or oversized tee, low-key cinematic light, shallow depth of field, grain; no logos or brand names anywhere."
+  },
+  "flash_street": {
+   "mode": "swap",
+   "group": "flash",
+   "guidance": "Raw film-flash street snapshot: the person in baggy light-wash jeans, a grey zip hoodie, chunky white sneakers, harsh direct flash against a bare concrete background, 35mm film grain; no logos."
+  },
+  "afterparty_flash": {
+   "mode": "swap",
+   "group": "flash",
+   "guidance": "Disposable-camera flash photo: the person dressed up in a black leather jacket after a party, messy hair, tired cool expression, in a rich old-fashioned interior with warm tungsten light, grainy film look."
+  },
+  "jali_shadow": {
+   "mode": "swap",
+   "group": "cinema",
+   "guidance": "Dark cinematic portrait: the person in dark clothes beside a window with a carved lattice screen, sunlight throwing a pattern of lattice shadows across the face and clothes, the rest of the frame deep black, calm gaze to the side."
+  },
+  "low_key_shadow": {
+   "mode": "swap",
+   "guidance": "Dark moody low-key portrait of the person: one hard beam of light cutting across the face, deep black shadows, tousled hair over the forehead, black knit sweater, intense calm gaze, rich real skin texture, cinematic.",
+   "group": "portrait"
+  },
+  "color_pop_crowd": {
+   "mode": "swap",
+   "guidance": "Photoreal street photo: the person stands in a dense crowd that is all black-and-white and slightly motion-blurred, while the person alone is sharp and in full color in one vivid bright coat (acid green or tangerine orange) — the only color in the frame; shallow depth of field.",
+   "group": "bw"
+  },
+  "watercolor_half": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a single soft hand-painted watercolor and fine-pen ink illustration on cream paper: loose translucent washes, delicate ink lines, keep the same person, face, hair, clothes and pose. Output only the illustration, not the photo, no split image.",
+   "group": "drawn"
+  },
+  "amber_field": {
+   "mode": "swap",
+   "guidance": "Cinematic fashion photo: the person in a long camel overcoat in a field of tall golden grass at sunset, amber grass glowing as soft foreground blur, warm backlit rim light, grainy 35mm film, quiet powerful mood.",
+   "group": "warm"
+  },
+  "flat_illustration": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a single bold flat editorial vector illustration: confident clean outlines, limited flat colors, a soft cloud shape behind, off-white background, keep the same person, face, hair, clothes and pose. Output only the illustration, not the photo, no split image.",
+   "group": "drawn"
+  },
+  "gel_portrait": {
+   "mode": "swap",
+   "guidance": "Glossy studio beauty portrait: the person in front of a dark backdrop lit by two colored gels, hot magenta on one side and electric blue on the other, black t-shirt, glowing skin, looking straight into the camera.",
+   "group": "cinema"
+  },
+  "ghost_motion": {
+   "mode": "swap",
+   "guidance": "High-fashion studio photo on a pale grey background: the person caught mid-stride, body dissolving into long white-and-black motion-blur streaks with sheer oversized translucent layers flowing around, only the face sharp, minimal and editorial.",
+   "group": "bw"
+  },
+  "golden_window": {
+   "mode": "swap",
+   "guidance": "Intimate editorial portrait: the person with warm golden window light across half the face, a soft cream drape in the foreground, a gold chain or earrings, glowing skin, dark warm shadows, soft film grain.",
+   "group": "warm"
+  },
+  "giant_head": {
+   "mode": "swap",
+   "guidance": "Playful surreal studio photo: the person in a plain tee, light jeans and white sneakers sitting casually on top of an enormous oversized version of their own head lying on its side on a seamless beige floor; same face on the giant head, soft studio light.",
+   "group": "portrait"
+  },
+  "triptych": {
+   "mode": "swap",
+   "guidance": "A cinematic triptych in one tall image with three stacked frames of the person: a medium shot, an extreme close-up of the eye, and a wide shot in a dark room, ember-orange low-key light, moody film grade, thin black borders.",
+   "group": "cinema"
+  },
+  "crayon_sketch": {
+   "mode": "effect",
+   "guidance": "Turn this photo into a hand-drawn crayon and colored-pencil sketch on cream paper: scribbly loose lines, saturated yellow, blue and brown strokes, naive charming art style, keep the same face, hair, clothes and pose; a drawing, not a photo.",
+   "group": "drawn"
+  },
+  "gta_art": {
+   "mode": "swap",
+   "guidance": "Painted video-game loading-screen style illustration of the person in oversized streetwear at golden hour, a big Ferris wheel and a sunset sky behind, warm saturated colors, thick clean outlines, soft painterly shading, stylized but recognizable face.",
+   "group": "drawn"
+  },
+  "photobooth_grid": {
+   "mode": "swap",
+   "guidance": "A vintage black-and-white photo-booth contact sheet of the person: a grid of twelve small frames of the same face, each with a different expression (kiss, wink, tongue out, hand on cheek, finger on lips, laugh), cream border, film grain, high-contrast monochrome.",
+   "group": "bw"
+  },
+  "pool_hall": {
+   "mode": "swap",
+   "guidance": "Ultra-realistic cinematic portrait: the person leaning over a green felt pool table in a dark wood-paneled billiards hall, a warm pendant lamp glowing overhead, balls blurred in the foreground, intense look at the camera, shallow depth of field.",
+   "group": "cinema"
+  },
+  "beauty_campaign": {
+   "mode": "swap",
+   "guidance": "Bright high-end beauty campaign close-up of the person against a clean white backdrop: glowing dewy skin, rosy blush, glossy lips, hands framing the face, a fun expression, soft frontal light, real skin texture.",
+   "group": "portrait"
+  },
+  "cobalt_blur": {
+   "mode": "swap",
+   "guidance": "Striking editorial photo: the person in profile in a long black coat against a saturated cobalt-blue backdrop, the body smearing into a soft horizontal motion blur while the face stays fairly sharp, faint blue haze, minimal and graphic.",
+   "group": "cinema"
+  },
+  "my_weather": {
+   "mode": "swap",
+   "guidance": "Surreal cinematic photo: the person in a yellow raincoat stands in a bright sunny golden field under a clear blue sky, and directly above only their head floats one small dense grey storm cloud, their own personal cloud, raining soft silver rain only on them with a tiny flash of lightning inside it; the rest of the world stays dry and sunlit; a funny resigned half-smile; whimsical but photorealistic, warm light, film look.",
+   "group": "cinema"
+  }
+ }
+}

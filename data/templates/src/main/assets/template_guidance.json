@@ -1,0 +1,853 @@
+{
+ "note": "Bundled looks for templates without Remote Config guidance. Built by tools/pose_pipeline/build_legacy_guidance.py.",
+ "rules": {
+  "swap": "Use the reference photo ONLY for the person's identity. Keep the exact face: face shape, eyes, nose, mouth, skin tone, age, hair color and length, facial hair and glasses only if they wear them; do not add glasses, sunglasses, hats or jewelry they are not wearing; do not beautify, slim, or change age or ethnicity. Create a completely new picture of this person in the look described below; do not reuse the reference photo's background, clothes or pose. One person only, one single full-frame image, no collage, no split panels, no borders, no watermark.",
+  "effect": "Edit the reference photo: keep the same person, face, expression, pose, clothes, framing and background exactly as they are, and only apply the effect described below. Do not add glasses, sunglasses, hats or jewelry they are not wearing. Do not beautify, slim or change age. One single full-frame image, no collage, no split panels, no watermark."
+ },
+ "templates": {
+  "ae_balletcore_w": {
+   "mode": "swap",
+   "guidance": "The person in a pale pink wrap cardigan and ballet flats in a sunlit dance studio with a barre and mirrors, soft film look."
+  },
+  "ae_coastal_calm_w": {
+   "mode": "swap",
+   "guidance": "The person in a cream knit sweater and linen trousers on a quiet beach house porch with soft blue sea behind, bright airy light."
+  },
+  "ae_cottagecore_w": {
+   "mode": "swap",
+   "guidance": "The person in a flowy linen dress with a wicker basket in a sunny wildflower meadow near a stone cottage, soft golden light, dreamy portrait."
+  },
+  "ae_dark_academia_w": {
+   "mode": "swap",
+   "guidance": "The person in a tweed blazer and plaid skirt reading in a candlelit old library with dark wood shelves, moody warm light, portrait."
+  },
+  "ae_fairy_forest_w": {
+   "mode": "swap",
+   "guidance": "The person in a light tulle dress in a misty forest with glowing fireflies and soft green light, whimsical fantasy portrait."
+  },
+  "ae_greenhouse_m": {
+   "mode": "swap",
+   "guidance": "The person in a linen shirt tending plants in a sunny glass greenhouse full of ferns, warm light rays, relaxed portrait."
+  },
+  "ae_old_library_m": {
+   "mode": "swap",
+   "guidance": "The person in a corduroy jacket between tall wooden bookshelves in an old library, warm light through a window, portrait."
+  },
+  "ae_rainy_cafe_m": {
+   "mode": "swap",
+   "guidance": "The person in a wool sweater at a café window with rain on the glass and warm yellow lights, a notebook and coffee, moody film still."
+  },
+  "ae_skate_park_m": {
+   "mode": "swap",
+   "guidance": "The person in baggy jeans and a vintage tee holding a skateboard at a concrete skate park at golden hour, film grain, candid."
+  },
+  "ae_surf_dawn_m": {
+   "mode": "swap",
+   "guidance": "The person in a wetsuit holding a surfboard on a misty beach at dawn, soft pink light, calm sea, candid portrait."
+  },
+  "ae_vintage_picnic_w": {
+   "mode": "swap",
+   "guidance": "The person in a gingham dress on a checkered blanket with a wicker basket under a blossoming tree, soft pastel color, film photo."
+  },
+  "ae_vinyl_room_m": {
+   "mode": "swap",
+   "guidance": "The person in a cardigan sitting by a record player in a warm room full of plants and vinyl records, soft lamp light, film look."
+  },
+  "ca_action_toy_m": {
+   "mode": "swap",
+   "guidance": "A boxed collector action figure of the person with accessories, clear plastic window, blue cardboard backing, studio product photo."
+  },
+  "ca_anime_90s_w": {
+   "mode": "effect",
+   "guidance": "A 90s anime style illustration of the person, soft cel shading, big expressive eyes, pastel pink sunset city skyline behind, hand-drawn look."
+  },
+  "ca_anime_hero_m": {
+   "mode": "effect",
+   "guidance": "A modern anime key-art illustration of the person with windswept hair, dynamic angle, dramatic sky with clouds, clean cel shading."
+  },
+  "ca_brick_figure_w": {
+   "mode": "swap",
+   "guidance": "A small plastic building-brick minifigure version of the person with simple printed face and hair piece, standing on a baseplate, toy photography."
+  },
+  "ca_clay_dad_m": {
+   "mode": "swap",
+   "guidance": "A claymation stop-motion style figure of the person in a tiny adventure outfit, visible fingerprints in the clay, handmade set, warm light."
+  },
+  "ca_clay_figure_w": {
+   "mode": "swap",
+   "guidance": "A claymation stop-motion style figure of the person, visible fingerprints in the clay, felt clothes, a tiny handmade set, warm studio light."
+  },
+  "ca_comic_pop_m": {
+   "mode": "effect",
+   "guidance": "A bold comic book panel illustration of the person with halftone dots, thick ink lines, dramatic action pose against a city skyline, primary colors."
+  },
+  "ca_pixel_hero_m": {
+   "mode": "effect",
+   "guidance": "A 16-bit pixel art video game hero version of the person standing in a colorful pixel landscape, crisp pixels, retro game screenshot look."
+  },
+  "ca_plush_doll_w": {
+   "mode": "swap",
+   "guidance": "A soft plush toy version of the person, stitched seams and felt details, sitting on a bed with pastel pillows, macro photo, shallow depth of field."
+  },
+  "ca_rubber_hose_m": {
+   "mode": "effect",
+   "guidance": "A 1930s black-and-white rubber hose cartoon style version of the person, thick outlines, big white gloves, film grain and scratches."
+  },
+  "ca_sticker_chibi_w": {
+   "mode": "effect",
+   "guidance": "A sheet of cute chibi sticker versions of the person in different expressions, white sticker borders, pastel background, flat vector style."
+  },
+  "ca_watercolor_w": {
+   "mode": "effect",
+   "guidance": "A loose watercolor portrait of the person with soft color bleeds, white paper texture, delicate ink lines, gentle florals."
+  },
+  "ci_neon_rain_m": {
+   "mode": "swap",
+   "guidance": "A neon-noir city night: the person in a bomber jacket on a rain-wet street, teal and magenta neon reflections, cinematic cyberpunk mood."
+  },
+  "ci_noir_m": {
+   "mode": "swap",
+   "guidance": "A black-and-white film noir still: the person in a trench coat and fedora under a streetlamp, cigarette-free, rain and fog, hard shadows, high contrast."
+  },
+  "ci_period_w": {
+   "mode": "swap",
+   "guidance": "A period drama movie still: the person in a green velvet gown in a candlelit room with a tall window, warm flickering light, painterly."
+  },
+  "ci_road_desert_w": {
+   "mode": "swap",
+   "guidance": "A road-movie still: the person leaning on a vintage car on an empty desert road at golden hour, warm cinematic light."
+  },
+  "ci_romance_rain_w": {
+   "mode": "swap",
+   "guidance": "A romantic rainy-evening movie still: the person in a trench coat holding an umbrella on a Paris street at dusk, glowing street lamps, wet cobblestones."
+  },
+  "ci_scifi_hero_w": {
+   "mode": "swap",
+   "guidance": "A sci-fi heroine movie still: the person in a sleek black bodysuit on a futuristic rooftop with a neon skyline at night, cool cinematic light."
+  },
+  "ci_space_m": {
+   "mode": "swap",
+   "guidance": "A space movie still: the person in a white spacesuit holding a helmet beside a spaceship window showing Earth, cool cinematic light."
+  },
+  "ci_spy_tuxedo_m": {
+   "mode": "swap",
+   "guidance": "A spy movie still: the person in a black tuxedo and bow tie in a grand casino hall with chandeliers, polished cinematic light."
+  },
+  "ci_thriller_car_w": {
+   "mode": "swap",
+   "guidance": "A thriller movie still: the person sitting tense in a car at night, teal city lights and rain on the windows, cinematic shallow focus."
+  },
+  "ci_western_m": {
+   "mode": "swap",
+   "guidance": "A western movie still: the person in a cowboy hat and dusty jacket on an old frontier street at sunset, warm dust in the air, cinematic."
+  },
+  "co_3d_animated_m": {
+   "mode": "effect",
+   "guidance": "Turn this photo into a 3D animated movie character: smooth stylized cartoon skin, big expressive eyes, a warm cinematic glow; keep the same hairstyle, hair color, clothes and pose."
+  },
+  "co_anime_w": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as an anime portrait: soft cel shading, large expressive eyes, cherry blossom petals floating around; keep the same hairstyle, hair color, clothes and pose."
+  },
+  "co_caricature_m": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a friendly digital caricature: a slightly enlarged head, exaggerated smile and features, clean colorful shading; keep the same hairstyle, hair color and clothes."
+  },
+  "co_comic_cover_m": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a retro comic book cover illustration: bold ink outlines, halftone shading and flat saturated colors; keep the same person, pose and clothes. No title, no lettering, no speech bubbles."
+  },
+  "co_fashion_doll_w": {
+   "mode": "swap",
+   "guidance": "A fashion doll of the person: a glossy plastic doll in a pink gown with styled hair, displayed in a clear pink toy box, studio product photo."
+  },
+  "co_pop_art_w": {
+   "mode": "effect",
+   "guidance": "Turn this photo into a pop-art four-panel portrait: the same face repeated in four high-contrast color treatments with bold outlines and halftone dots."
+  },
+  "co_sticker_sheet_w": {
+   "mode": "effect",
+   "guidance": "Turn this photo into a sheet of cute cartoon sticker faces: a three-by-three grid of the same person with different expressions, white sticker borders, soft pastel colors."
+  },
+  "co_toy_box_m": {
+   "mode": "swap",
+   "guidance": "A boxed collector action figure of the person: the figure in a leather jacket with a few small accessories, sealed in clear plastic over a blue cardboard backing, clean studio product photo."
+  },
+  "co_trading_card_m": {
+   "mode": "swap",
+   "guidance": "A holographic fantasy trading card of the person: a heroic armored warrior in an ornate jeweled frame with a shimmering border, dramatic light."
+  },
+  "co_vinyl_figure_w": {
+   "mode": "swap",
+   "guidance": "A designer vinyl collectible figure of the person: a small glossy figure with an oversized head standing on a wooden bookshelf, shallow depth of field."
+  },
+  "fe_beach_linen_m": {
+   "mode": "swap",
+   "guidance": "A resort fashion photo of the person in a cream linen shirt on a whitewashed Mediterranean terrace, golden hour, relaxed."
+  },
+  "fe_denim_campaign_w": {
+   "mode": "swap",
+   "guidance": "A summer denim campaign photo of the person in a denim jacket and jeans leaning on an old truck in a golden wheat field, warm film grain."
+  },
+  "fe_film_set_m": {
+   "mode": "swap",
+   "guidance": "The person in a tailored white suit standing in a minimalist all-white film set with a single chair, soft daylight, editorial."
+  },
+  "fe_leather_studio_m": {
+   "mode": "swap",
+   "guidance": "A studio editorial portrait of the person in a black leather jacket against a deep red backdrop, hard side light, strong shadows."
+  },
+  "fe_noir_editorial_w": {
+   "mode": "swap",
+   "guidance": "A black-and-white high-contrast editorial portrait of the person with sharp shadows from window blinds, silk blouse, 1940s film still mood."
+  },
+  "fe_paris_street_w": {
+   "mode": "swap",
+   "guidance": "Street style photo of the person in a tailored trench coat and loafers crossing a Paris street in autumn, shot from a low angle, candid fashion editorial."
+  },
+  "fe_perfume_ad_w": {
+   "mode": "swap",
+   "guidance": "A luxury perfume advertisement style photo of the person in a satin gown on a marble staircase, soft golden light, haze, elegant."
+  },
+  "fe_runway_walk_w": {
+   "mode": "swap",
+   "guidance": "The person walking a fashion runway in an architectural black dress, strong spotlight, a blurred audience of photographers behind."
+  },
+  "fe_sport_campaign_m": {
+   "mode": "swap",
+   "guidance": "A sportswear campaign photo of the person in a technical jacket on a foggy city rooftop at dawn, dramatic backlight, cinematic."
+  },
+  "fe_street_milan_m": {
+   "mode": "swap",
+   "guidance": "Street style photo of the person in a long camel coat walking past a Milan arcade, candid fashion photo."
+  },
+  "fe_tailor_shop_m": {
+   "mode": "swap",
+   "guidance": "The person in a sharp three-piece suit in an old tailor shop with fabric rolls and mannequins, warm light, editorial portrait."
+  },
+  "fe_y2k_cover_w": {
+   "mode": "swap",
+   "guidance": "A glossy early-2000s style magazine cover look of the person with butterfly clips, frosted lip gloss, silver and pink tones, direct flash, no text."
+  },
+  "fs_cyber_street_w": {
+   "mode": "swap",
+   "guidance": "The person with glowing neon hair streaks and a reflective jacket in a rainy cyberpunk alley with holographic signs, cinematic."
+  },
+  "fs_elf_queen_w": {
+   "mode": "swap",
+   "guidance": "The person as an elf queen with a delicate silver crown and pointed ears in a glowing moonlit forest, flowing silver-green gown, cinematic fantasy portrait."
+  },
+  "fs_knight_hero_m": {
+   "mode": "swap",
+   "guidance": "The person as a medieval knight in polished armor and a cloak on a misty castle bridge at dawn, cinematic fantasy portrait."
+  },
+  "fs_mech_pilot_m": {
+   "mode": "swap",
+   "guidance": "The person as a mech pilot in a futuristic flight suit and helmet under arm in front of a giant robot in a hangar, cinematic sci-fi."
+  },
+  "fs_mermaid_cove_w": {
+   "mode": "swap",
+   "guidance": "The person as a mermaid with a shimmering teal tail on rocks at a hidden sea cove with glowing water, soft fantasy light, portrait."
+  },
+  "fs_pirate_captain_w": {
+   "mode": "swap",
+   "guidance": "The person as a pirate captain in a long red coat and tricorn hat on a ship deck at sunset with sails behind, cinematic adventure portrait."
+  },
+  "fs_space_captain_w": {
+   "mode": "swap",
+   "guidance": "The person as a starship captain in a sleek navy uniform on a bridge with large windows showing a nebula, cinematic sci-fi portrait."
+  },
+  "fs_space_marine_m": {
+   "mode": "swap",
+   "guidance": "The person in a white and orange space exploration suit on a red desert planet with two moons in the sky, helmet off, cinematic."
+  },
+  "fs_steampunk_m": {
+   "mode": "swap",
+   "guidance": "The person as a steampunk inventor in goggles and a leather vest in a workshop full of brass gears and glowing tubes, warm light."
+  },
+  "fs_vampire_noble_m": {
+   "mode": "swap",
+   "guidance": "The person as an elegant vampire noble in a black velvet coat in a candlelit gothic hall, pale skin, moody cinematic portrait."
+  },
+  "fs_witch_academy_w": {
+   "mode": "swap",
+   "guidance": "The person in dark school robes and a striped scarf holding a glowing wand in a candlelit castle corridor, magical atmosphere, portrait."
+  },
+  "fs_wizard_tower_m": {
+   "mode": "swap",
+   "guidance": "The person as a wise wizard in deep blue robes holding a glowing staff in a stone tower library full of floating books, magical light."
+  },
+  "hl_cabin_cocoa_w": {
+   "mode": "swap",
+   "guidance": "The person in a thick cream sweater holding a mug of cocoa by a cabin window with snowy pines outside, warm lamp light, cozy candid portrait."
+  },
+  "hl_cabin_fire_m": {
+   "mode": "swap",
+   "guidance": "The person in a chunky grey knit sweater sitting by a stone fireplace in a log cabin, warm firelight, a mug in hand, cozy portrait."
+  },
+  "hl_christmas_card_w": {
+   "mode": "swap",
+   "guidance": "A classic Christmas card portrait: the person in a red velvet dress standing beside a decorated tree with warm bokeh lights, soft studio light, smiling at the camera."
+  },
+  "hl_ice_rink_w": {
+   "mode": "swap",
+   "guidance": "The person in a white knit hat and a long coat on an outdoor ice skating rink at dusk, string lights above, holding the rink rail, smiling, soft film look."
+  },
+  "hl_nye_gold_w": {
+   "mode": "swap",
+   "guidance": "The person in a sparkling gold sequin dress at a New Year's Eve party, gold balloons and confetti falling, champagne glass, glamorous flash photo."
+  },
+  "hl_santa_flash_m": {
+   "mode": "swap",
+   "guidance": "The person wearing a Santa hat and a green knit sweater laughing at the camera, direct flash at a house party, Christmas lights behind, candid."
+  },
+  "hl_snow_globe_w": {
+   "mode": "swap",
+   "guidance": "The person in a cozy winter coat and scarf standing inside a giant glass snow globe with falling snow and a tiny village behind, magical glow, portrait."
+  },
+  "hl_snow_hike_m": {
+   "mode": "swap",
+   "guidance": "The person in a bright orange winter jacket and goggles on a snowy mountain ridge at sunrise, breath visible, epic landscape, portrait."
+  },
+  "hl_sweater_pair_m": {
+   "mode": "swap",
+   "guidance": "The person in red tartan Christmas pajamas holding a gift box beside a tree on Christmas morning, soft daylight, happy expression."
+  },
+  "hl_tree_farm_m": {
+   "mode": "swap",
+   "guidance": "The person in a red plaid jacket and beanie carrying a freshly cut Christmas tree over the shoulder at a snowy tree farm, golden afternoon light, smiling."
+  },
+  "hl_tux_nye_m": {
+   "mode": "swap",
+   "guidance": "The person in a black tuxedo with a loose bow tie at a New Year's Eve party at midnight, confetti in the air, a champagne glass, warm party lights."
+  },
+  "hl_ugly_sweater_w": {
+   "mode": "swap",
+   "guidance": "A fun ugly Christmas sweater party photo: the person wearing a chunky knit sweater with a reindeer and pom-poms, holding a mug, a messy festive living room behind, flash photo, big laugh."
+  },
+  "lf_35mm_park_m": {
+   "mode": "swap",
+   "guidance": "A 35mm film candid of the person laughing in a sunny park, a denim jacket, warm golden light through trees, soft film grain."
+  },
+  "lf_blurry_m": {
+   "mode": "swap",
+   "guidance": "A soft, blurry candid film photo of the person standing on a beach at sunset, gentle motion blur and glow, warm tones, dreamy."
+  },
+  "lf_disposable_beach_w": {
+   "mode": "swap",
+   "guidance": "A disposable-camera beach photo of the person sun-kissed skin, bright flash in daylight, ocean behind, warm film grain."
+  },
+  "lf_mirror_flash_m": {
+   "mode": "swap",
+   "guidance": "A mirror selfie with direct flash: the person in a grey hoodie holding a phone in front of a mirror, a plain room behind, raw flash look."
+  },
+  "lf_notes_candid_w": {
+   "mode": "swap",
+   "guidance": "A candid street photo of the person laughing and holding an iced coffee, green trees and soft bokeh behind, natural daylight."
+  },
+  "lf_party_flash_w": {
+   "mode": "swap",
+   "guidance": "A party flash photo of the person laughing in a sparkly top, direct flash, a dark crowded party blurred behind, grainy."
+  },
+  "lf_polaroid_m": {
+   "mode": "swap",
+   "guidance": "An instant Polaroid photo of the person on a rooftop at sunset, the white-framed print taped to a scratched metal wall, faded warm color."
+  },
+  "lf_scrapbook_w": {
+   "mode": "swap",
+   "guidance": "A scrapbook collage: a small photo of the person at the center of colorful paper scraps, hand-drawn doodles, stickers and tape on a textured pastel background."
+  },
+  "lf_ultrawide_m": {
+   "mode": "swap",
+   "guidance": "An ultrawide-lens selfie: the person's face close to the camera with slightly stretched perspective, a big smile, a busy city street behind in bright daylight."
+  },
+  "lf_window_light_w": {
+   "mode": "swap",
+   "guidance": "A soft window-light portrait of the person with natural side light from a window, a calm thoughtful look, muted tones and shallow depth of field."
+  },
+  "lx_magazine_w": {
+   "mode": "swap",
+   "guidance": "A magazine editorial portrait: the person in a grey tailored blazer against a clean white studio, soft professional light, confident smile, no text."
+  },
+  "lx_neo_deco_w": {
+   "mode": "swap",
+   "guidance": "A neo art-deco portrait: the person in a black-and-gold gown in a gilded hall with geometric deco patterns, glamorous warm light."
+  },
+  "lx_old_money_villa_m": {
+   "mode": "swap",
+   "guidance": "An old-money portrait: the person in a cream cable-knit sweater between stone columns of an Italian villa, warm afternoon light, quiet luxury."
+  },
+  "lx_opera_m": {
+   "mode": "swap",
+   "guidance": "An opera-house portrait: the person in a black tuxedo in front of red velvet seats and gilded balconies, warm theater light."
+  },
+  "lx_paris_balcony_w": {
+   "mode": "swap",
+   "guidance": "A Paris balcony portrait: the person in a beige trench coat on a wrought-iron balcony with cream Haussmann buildings behind, soft morning light."
+  },
+  "lx_penthouse_w": {
+   "mode": "swap",
+   "guidance": "A penthouse portrait: the person in an elegant satin dress beside floor-to-ceiling windows with a city skyline at dusk, soft warm light."
+  },
+  "lx_private_jet_m": {
+   "mode": "swap",
+   "guidance": "A private-jet photo: the person in a tailored navy suit standing beside a white jet on the runway, golden hour light."
+  },
+  "lx_ski_chalet_m": {
+   "mode": "swap",
+   "guidance": "A luxury ski chalet photo: the person in a grey turtleneck by a stone fireplace, snowy mountains through a big window, warm firelight."
+  },
+  "lx_vamp_w": {
+   "mode": "swap",
+   "guidance": "A dark glamorous portrait: the person in burgundy velvet with deep red lips, candlelit shadows and a moody dark background."
+  },
+  "lx_yacht_m": {
+   "mode": "swap",
+   "guidance": "A luxury yacht photo: the person in a navy blazer on the deck of a yacht at sunset, calm sea behind, golden light."
+  },
+  "ph_author_photo_w": {
+   "mode": "swap",
+   "guidance": "An author photo of the person in a cozy knit blazer in front of a bookshelf with warm window light, thoughtful smile, shallow depth of field."
+  },
+  "ph_chef_kitchen_m": {
+   "mode": "swap",
+   "guidance": "A chef portrait of the person in a white chef jacket arms crossed in a busy professional kitchen softly blurred, warm light, proud smile."
+  },
+  "ph_corp_blue_m": {
+   "mode": "swap",
+   "guidance": "A clean professional headshot of the person in a navy suit and white shirt against a soft blue studio backdrop, soft key light, confident smile, chest-up."
+  },
+  "ph_corp_grey_w": {
+   "mode": "swap",
+   "guidance": "A clean professional headshot of the person in a tailored charcoal blazer against a soft grey studio backdrop, soft key light, confident friendly smile, chest-up."
+  },
+  "ph_creative_loft_w": {
+   "mode": "swap",
+   "guidance": "A creative director portrait of the person in a black turtleneck in a bright loft studio with large windows and a moodboard behind, natural light."
+  },
+  "ph_creator_desk_m": {
+   "mode": "swap",
+   "guidance": "A content creator portrait of the person in a hoodie at a desk with a mic, camera and warm LED backdrop softly blurred, friendly smile."
+  },
+  "ph_doctor_coat_w": {
+   "mode": "swap",
+   "guidance": "A friendly professional portrait of the person in a white medical coat with a stethoscope in a bright clinic hallway softly blurred, warm smile."
+  },
+  "ph_founder_office_w": {
+   "mode": "swap",
+   "guidance": "A startup founder portrait of the person in a white shirt and blazer in a bright modern office with glass walls and plants softly blurred, natural light."
+  },
+  "ph_lawyer_office_m": {
+   "mode": "swap",
+   "guidance": "A professional portrait of the person in a dark suit and tie in a wood-paneled office with law books blurred behind, warm light, serious friendly look."
+  },
+  "ph_outdoor_clean_w": {
+   "mode": "swap",
+   "guidance": "A natural outdoor headshot of the person in a light blazer with soft green park bokeh behind, warm backlight, friendly smile, chest-up."
+  },
+  "ph_studio_white_m": {
+   "mode": "swap",
+   "guidance": "A bright commercial headshot of the person in a light blue shirt against a pure white backdrop, even soft light, natural smile, chest-up."
+  },
+  "ph_tech_casual_m": {
+   "mode": "swap",
+   "guidance": "A tech lead portrait of the person in a casual overshirt and a plain tee in a modern office with monitors softly blurred, natural light, relaxed smile."
+  },
+  "po_bday_blow_candles_m_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person leans in towards a birthday cake blowing out the candles, hair falling forward, hands on the table. They wear a cream knit polo shirt. Candle-lit table with a white cake, balloons in the dark background. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_bday_cake_chin_m_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits behind a birthday cake with lit candles, chin resting on both hands, smiling at the camera. They wear a black shirt with the collar open. Dark room lit by candles, a cake with lit candles on the table, warm glow on the face. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_bday_cake_chin_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits behind a birthday cake with lit candles, chin resting on both hands, smiling at the camera. They wear a black off-shoulder dress, hair down, small earrings. Dark room lit by candles, a cake with lit candles on the table, warm glow on the face. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_book_m_stack_carry_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person holds a tall stack of books against the chest with both arms, chin resting near the top, half smile. They wear a cream knit sweater. Bookstore with shelves and hanging lights behind. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_cafe_chin_rest_m_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits at a small café table resting the chin on one hand, elbow on the table, an iced coffee in front, looking away towards the window. They wear a navy patterned knit sweater, a silver watch. Warm café with wooden tables and plants, soft daylight from the window. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_cafe_chin_rest_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits at a small café table resting the chin on one hand, elbow on the table, an iced coffee in front, looking away towards the window. They wear a fitted black long-sleeve top, gold hoop earrings, hair tucked behind one ear. Warm café with wooden tables and plants, soft daylight from the window. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_cafe_cup_sip_m_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits at a café table holding a ceramic coffee cup close to the lips with both hands, eyes looking up at the camera over the cup, soft smile. They wear a grey hoodie under a denim jacket. Cosy café corner, latte art on the table, a croissant on a plate, warm light. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_cafe_cup_sip_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits at a café table holding a ceramic coffee cup close to the lips with both hands, eyes looking up at the camera over the cup, soft smile. They wear a cream cable-knit sweater, small pearl earrings. Cosy café corner, latte art on the table, a croissant on a plate, warm light. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_cafe_window_gaze_m_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits at a table next to a big café window, elbow on the table and fingers resting lightly near the mouth, gazing out of the window, thoughtful. They wear a black bomber jacket over a white tee. Parisian street café terrace, a glass of wine and a coffee on a round table, old buildings outside. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_cafe_window_gaze_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits at a table next to a big café window, elbow on the table and fingers resting lightly near the mouth, gazing out of the window, thoughtful. They wear a black leather jacket over a white tee, small silver necklace. Parisian street café terrace, a glass of wine and a coffee on a round table, old buildings outside. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_car_driver_seat_m_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits in the driver's seat of a car, one hand resting on top of the steering wheel, leaning back and looking out of the side window. They wear a black puffer jacket, white tee, silver watch. Inside a car at night, city lights through the windows, black and white photo. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_car_driver_seat_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits in the driver's seat of a car, one hand resting on top of the steering wheel, leaning back and looking out of the side window. They wear a black puffer jacket, white tee, silver hoops. Inside a car at night, city lights through the windows, black and white photo. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_car_window_out_m_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits in the passenger seat with the window down, one arm resting on the door frame and the chin on the arm, smiling at the camera from outside. They wear a red overshirt. Vintage car on a sunny coastal road, blue sky. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_car_window_out_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits in the passenger seat with the window down, one arm resting on the door frame and the chin on the arm, smiling at the camera from outside. They wear a red cardigan. Vintage car on a sunny coastal road, blue sky. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_christmas_market_cheers_mug_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person raises a steaming mug towards the camera in a cheers, leaning in slightly with a warm smile. They wear a dark green parka and a beanie. A busy Christmas market in the evening with warm string lights blurred behind. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_christmas_market_chestnut_share_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person holds out a paper cone of roasted chestnuts towards the camera with one hand, grinning, the other hand in the coat pocket. They wear a navy peacoat and a grey scarf. A Christmas market stall selling roasted chestnuts with steam and string lights in the evening. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_christmas_market_mug_warmth_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person stands at a Christmas market holding a steaming mug with both hands close to the chest, looking at the camera with a soft smile. They wear a cream wool coat, a red scarf, a knit beanie. Wooden market stalls with warm string lights and blurred crowds in the evening. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_christmas_market_stall_browse_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person stands at a market stall holding a glass ornament up in one hand and looking down at it, other hand in the coat pocket. They wear a camel coat, a plaid scarf, black boots. A market stall full of ornaments and lights, evening, soft glow. Whole body in the frame, head to shoes. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_concert_m_crowd_jump_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person jumps in a concert crowd with one fist in the air, singing along, stage lights behind. They wear a black band tee. Concert crowd with bright stage lights and smoke. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_cozy_holiday_gift_wrap_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits on the floor wrapping a gift box, one hand tying a ribbon, looking down at the box with a smile. They wear a cream oversized sweater and jeans. A living room floor with wrapping paper, ribbons and a Christmas tree behind. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_cozy_holiday_sofa_sprawl_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits back on a sofa with one arm along the backrest and legs crossed, looking at a lit Christmas tree with a relaxed smile. They wear a grey knit sweater and dark jeans. A living room with a decorated tree, warm lamp light, dark evening outside. Whole body in the frame, head to shoes. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_cozy_holiday_stocking_hang_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person reaches up to hang a red stocking on a fireplace mantel hook, looking at it with a smile. They wear a red flannel shirt and jeans. A fireplace mantel with garland and candles in a warm living room. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_cozy_holiday_tree_glow_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits on the floor next to a lit Christmas tree hugging the knees and looking up at the lights. They wear red plaid pajamas and thick socks. A living room with a decorated tree, warm fairy lights, dark evening outside the window. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_festival_m_wristband_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person raises a festival wristband toward the camera, holding a drink in the other hand, smiling big. They wear a white tee. Festival crowd and stages at sunset. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_flower_market_bike_basket_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person stands next to a bicycle with a basket full of fresh flowers, one hand on the handlebar, looking at the camera. They wear a linen shirt and light trousers. A sunny cobblestone street next to a flower market. Whole body in the frame, head to shoes. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_flower_market_bouquet_hide_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person holds a big bouquet of tulips up to cover the lower face, looking at the camera over the flowers. They wear a white shirt and a light cardigan. A flower market with buckets of colorful flowers behind, soft daylight. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_flower_market_buy_roses_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person holds up a bunch of red roses in one hand while looking at a florist off camera, smiling. They wear a light blue shirt and a beige jacket. A flower market stall with buckets of roses, sunny morning. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_flower_market_smell_bloom_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person leans in to smell a flower held in one hand with eyes closed, bending slightly forward. They wear a knit top and a long skirt. A flower stall with buckets of peonies and tulips, soft daylight. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_grad_stole_fix_m_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person holds both sides of the graduation stole, adjusting it, looking down with a proud smile. They wear a dark green graduation gown, red stole, white shirt. Green bushes and a garden behind, soft daylight. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_grad_stole_fix_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person holds both sides of the graduation stole, adjusting it, looking down with a proud smile. They wear a dark green graduation gown, red stole, hair down. Green bushes and a garden behind, soft daylight. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_late_night_diner_booth_lean_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits in a diner booth with an elbow on the table and chin on one hand, looking at the camera, flash on. They wear a black leather jacket and a white tank top. A late-night diner with a red vinyl booth, chrome and neon signs, harsh flash. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_late_night_diner_burger_hold_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person holds a big burger with both hands about to take a bite, looking at the camera, elbows on the table. They wear a plain tee and a varsity jacket. A diner booth with plates and a milkshake, harsh flash. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_late_night_diner_menu_read_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits in a booth holding an open menu up with both hands, squinting at it, leaning back. They wear a flannel shirt and a tee. A late-night diner booth with chrome and neon, harsh flash. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_late_night_diner_shake_sip_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person holds a tall milkshake glass with both hands sipping through a straw, eyes looking up at the camera. They wear a cropped knit top and hoop earrings. A diner table with fries and a burger, red booth, flash photography. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_laundry_door_peek_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person crouches next to a front-loading washer with its round door open, one hand on the door, smiling at the camera. They wear a pastel blue sweatshirt, hair clipped back. Clean pastel laundromat with mint machines. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_laundry_m_folding_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person stands at a laundromat folding table folding a shirt, looking up at the camera with a half smile. They wear a grey hoodie, black joggers. Laundromat with machines and a neon open sign. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_new_years_eve_bowtie_fix_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person adjusts a bow tie with both hands looking at the camera, chin slightly up, confident. They wear a black tuxedo and a bow tie. A party hallway with warm lights and balloons at night, flash photo. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_new_years_eve_champagne_toast_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person raises a champagne flute towards the camera with a big laugh, other hand on the hip. They wear a sparkly silver sequin dress. A party with warm lights, balloons and blurred friends at night, flash photo. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_new_years_eve_confetti_throw_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person tosses a handful of gold confetti into the air with both hands, head tilted back, laughing. They wear a gold sequin top and black trousers. A dark party room with string lights and gold balloons, flash photo. Whole body in the frame, head to shoes. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_new_years_eve_pop_bottle_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person holds up a champagne bottle as the cork pops, face turned away laughing, foam spraying. They wear a black shirt with the sleeves rolled and a watch. A party with balloons and warm lights at night, flash photo. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_photo_dump_bike_lean_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person stands leaning on a parked bicycle with one hand on the handlebar, looking away from the camera. They wear a linen shirt, rolled jeans and sneakers. A sunny side street with plants and brick walls, afternoon. Whole body in the frame, head to shoes. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_photo_dump_blurry_laugh_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person laughs hard looking at something off camera, one hand half covering the mouth, slightly motion-blurred. They wear a white tee under an open denim jacket. A city sidewalk with blurred shops behind, afternoon daylight. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_photo_dump_coffee_walk_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person walks along a sidewalk holding a takeaway coffee cup in one hand, mid-step, looking away, tote bag on the shoulder. They wear an oversized blazer, a graphic tee and straight jeans. A busy city sidewalk with trees and storefronts, bright afternoon. Whole body in the frame, head to shoes. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_photo_dump_sunglasses_adjust_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person adjusts sunglasses with one hand, chin tucked, a small smirk, looking at the camera. They wear a white tee and an open shirt. A bright sunny street with blurred shops behind. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_picnic_m_slice_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits cross-legged on a picnic blanket taking a big bite of a watermelon slice, laughing. They wear a yellow tee. Picnic spread with fruit and lemonade in the sun. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_picnic_pour_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits on a picnic blanket pouring lemonade from a glass bottle into a glass, smiling. They wear a cream knit vest over a white tee. Picnic spread with lemonade, fruit and flowers on a gingham blanket. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_plane_window_seat_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits in an airplane window seat leaning towards the window, headphones around the neck, looking out at the clouds. They wear a soft black hoodie. Airplane cabin, bright clouds and sun through the small window. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_rain_m_cafe_window_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits by a café window streaked with rain, holding a coffee, watching the rain outside. They wear a dark green knit sweater. Café interior, rain on the glass, blurred street lights. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_rain_umbrella_look_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person holds a clear umbrella over the shoulder, looking up at the rain through it, other hand held out to the drops. They wear a beige trench coat, black turtleneck. Rainy city street with blurred lights and wet reflections. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_rain_window_sit_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits on a window seat with knees up and a mug in both hands, watching raindrops on the glass. They wear an oversized grey sweater, fuzzy socks. Cosy room, rain-streaked window, grey daylight. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_record_shop_crate_dig_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person stands at a record bin flipping through vinyl records, looking down at the covers, leaning on the bin. They wear a vintage denim jacket and a band tee. A record store with crates of vinyl and posters on the walls, warm tungsten light. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_record_shop_flip_record_read_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person holds a vinyl record in both hands reading the back cover with raised eyebrows, leaning on a shelf. They wear a corduroy jacket and a band tee. A record store with shelves of vinyl and posters, warm tungsten light. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_record_shop_headphone_listen_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person holds one side of big headphones to the ear with eyes closed, swaying slightly, a record sleeve in the other hand. They wear a cropped cardigan and baggy jeans. A listening station in a record store with shelves of vinyl behind. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_record_shop_stack_carry_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person walks down a record store aisle carrying a tall stack of records against the chest, looking ahead with a smile. They wear a denim jacket and a plain tee. A record store aisle with colorful shelves, warm light. Whole body in the frame, head to shoes. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_rooftop_dinner_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits at a candle-lit rooftop dinner table holding a glass of wine, laughing at something off camera. They wear a black satin top, gold earrings. Rooftop restaurant with string lights and the skyline at night. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_snow_cabin_mug_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person leans in a wooden cabin doorway holding a steaming mug with both hands, blowing on it. They wear a chunky cream knit sweater, wool socks. Snowy mountain cabin porch, snow-covered pine trees. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_snow_catch_flakes_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person looks up at falling snow with one gloved palm held out, catching snowflakes, laughing. They wear a red knit beanie, cream scarf, black puffer jacket. Snow falling in a city park, snowy trees behind. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_subway_seat_window_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person sits by the window of a train with the head resting against the glass, earbuds in, looking out, hands in the lap. They wear a grey hoodie under a denim jacket. Commuter train at golden hour, warm sunlight streaming through the windows. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_tennis_m_balls_hold_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person holds a tennis ball up in one hand with a racket resting on the shoulder, looking at the camera. They wear an all-white tennis outfit, white cap. Blue tennis court with a fence behind. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_wedding_toast_m_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person raises a glass of champagne towards the camera, laughing naturally. They wear a black tuxedo, bow tie. Wedding reception with string lights and candle-lit tables. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_wedding_toast_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person raises a glass of champagne towards the camera, laughing naturally. They wear a dusty-pink one-shoulder dress, gold earrings. Wedding reception with string lights and candle-lit tables. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_winter_walk_hood_up_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person walks along a snowy street with the hood up and hands deep in the jacket pockets, head slightly down. They wear a black puffer jacket, a beanie and boots. A snowy city street with parked cars and bare trees, grey winter daylight. Whole body in the frame, head to shoes. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_winter_walk_look_back_snow_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person walks away from the camera down a snowy street turning the head back over the shoulder with a soft smile, one hand in a pocket. They wear a black wool coat, a red scarf, a beanie. A snowy city street with lamp posts and falling snow, soft daylight. Whole body in the frame, head to shoes. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_winter_walk_snow_stroll_w": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person walks slowly towards the camera down a snowy street with both hands in coat pockets, looking slightly past the camera. They wear a long camel coat, a cream scarf and boots. A quiet city street covered with fresh snow, parked cars and bare trees, soft overcast daylight. Whole body in the frame, head to shoes. Natural light, natural skin texture, no text or watermark."
+  },
+  "po_winter_walk_snowball_ready_m": {
+   "mode": "swap",
+   "guidance": "A real, unedited phone photo: the person draws an arm back about to throw a snowball at the camera, a mischievous grin, one foot forward. They wear a navy winter jacket and a wool hat. A snowy park with trees and fresh snow, bright overcast daylight. Whole body in the frame, head to shoes. Natural light, natural skin texture, no text or watermark."
+  },
+  "sp_basketball_court_m": {
+   "mode": "swap",
+   "guidance": "The person in a basketball jersey holding a ball on an outdoor court at golden hour with a city skyline behind, cinematic sports portrait."
+  },
+  "sp_boxer_gym_m": {
+   "mode": "swap",
+   "guidance": "The person in boxing gloves with tape on the hands in a dim boxing gym, sweat, hard side light, intense portrait."
+  },
+  "sp_boxing_ring_w": {
+   "mode": "swap",
+   "guidance": "The person in boxing gloves and a tank top in a gritty boxing gym with a heavy bag, dramatic side light, confident look."
+  },
+  "sp_climb_wall_w": {
+   "mode": "swap",
+   "guidance": "The person climbing an indoor bouldering wall with colorful holds, chalk on the hands, focused look, bright gym light."
+  },
+  "sp_cycle_city_m": {
+   "mode": "swap",
+   "guidance": "The person in a cycling jacket and helmet on a road bike on a sunny city street, motion blur background, dynamic portrait."
+  },
+  "sp_gym_mirror_m": {
+   "mode": "swap",
+   "guidance": "The person in a fitted tank top in a clean modern gym with rows of dumbbells softly blurred behind, strong light, confident look."
+  },
+  "sp_soccer_stadium_m": {
+   "mode": "swap",
+   "guidance": "The person in a plain team jersey on a stadium pitch at night under floodlights holding a soccer ball, dramatic light, blurred crowd."
+  },
+  "sp_sunrise_run_w": {
+   "mode": "swap",
+   "guidance": "The person in running gear mid stride on a quiet city bridge at sunrise, golden light, breath visible, dynamic motion portrait."
+  },
+  "sp_swim_pool_w": {
+   "mode": "swap",
+   "guidance": "The person in a swim cap and goggles pushed up at the edge of a blue pool lane, water drops, bright morning light, portrait."
+  },
+  "sp_tennis_court_w": {
+   "mode": "swap",
+   "guidance": "The person in a white tennis dress holding a racket on a sunlit clay court, motion in the pose, bright summer light."
+  },
+  "sp_trail_runner_m": {
+   "mode": "swap",
+   "guidance": "The person running a mountain trail at sunrise in a technical vest with pine forest and misty peaks behind, dynamic portrait."
+  },
+  "sp_yoga_beach_w": {
+   "mode": "swap",
+   "guidance": "The person in a calm yoga pose on a mat on a beach at sunrise, soft pink sky and gentle waves, serene portrait."
+  },
+  "tr_amalfi_vespa_w": {
+   "mode": "swap",
+   "guidance": "The person in a yellow sundress sitting on a vintage scooter on the Amalfi coast road with lemon trees and sea behind, golden light."
+  },
+  "tr_bali_rice_m": {
+   "mode": "swap",
+   "guidance": "The person in a linen shirt standing on green rice terraces in Bali at sunrise with palm trees and mist, travel photo."
+  },
+  "tr_iceland_falls_m": {
+   "mode": "swap",
+   "guidance": "The person in a bright rain jacket standing before a huge Icelandic waterfall with mist and black cliffs, dramatic overcast light."
+  },
+  "tr_lisbon_tram_m": {
+   "mode": "swap",
+   "guidance": "The person in a relaxed jacket leaning on a yellow tram stop in Lisbon with tiled buildings and a steep street behind, warm sun."
+  },
+  "tr_marrakech_w": {
+   "mode": "swap",
+   "guidance": "The person in a light linen outfit in a colorful Marrakech spice market with lanterns and textiles, warm afternoon light, candid."
+  },
+  "tr_nyc_taxi_m": {
+   "mode": "swap",
+   "guidance": "The person in a dark overcoat hailing a yellow taxi on a New York avenue in winter with steam rising from the street, cinematic."
+  },
+  "tr_paris_cafe_w": {
+   "mode": "swap",
+   "guidance": "The person in a striped top and beret at a small Paris café table with a croissant and coffee, Eiffel Tower blurred far behind, soft morning light."
+  },
+  "tr_safari_dawn_m": {
+   "mode": "swap",
+   "guidance": "The person in khaki safari clothes standing next to an open jeep at sunrise on an African savanna with acacia trees, warm haze."
+  },
+  "tr_santorini_w": {
+   "mode": "swap",
+   "guidance": "The person in a flowing white dress on a whitewashed Greek island terrace with blue domes and the sea behind, bright sun, travel photo."
+  },
+  "tr_swiss_train_w": {
+   "mode": "swap",
+   "guidance": "The person in a cozy red coat at the window of a scenic Swiss mountain train with snowy peaks outside, warm light, travel portrait."
+  },
+  "tr_tokyo_neon_w": {
+   "mode": "swap",
+   "guidance": "The person in a trench coat on a rainy Tokyo alley at night with glowing neon signs reflected on the wet street, cinematic."
+  },
+  "tr_venice_canal_m": {
+   "mode": "swap",
+   "guidance": "The person in a navy jacket on a small stone bridge over a quiet Venice canal with colorful old buildings and gondolas, soft morning light."
+  },
+  "tt_1912_liner_m": {
+   "mode": "swap",
+   "guidance": "A black-and-white photograph from 1912 on the deck of an ocean liner: the person in a flat cap and heavy wool overcoat, sea and railings behind, faded sepia grain."
+  },
+  "tt_20s_flapper_w": {
+   "mode": "swap",
+   "guidance": "A 1920s flapper portrait: the person with finger-waved hair, a beaded headband and long pearls, sepia studio photograph with soft vignette and grain."
+  },
+  "tt_50s_diner_m": {
+   "mode": "swap",
+   "guidance": "A 1950s American diner photo: the person in a leather jacket beside a glowing arcade machine and a chrome counter, neon signs, warm retro color."
+  },
+  "tt_60s_mod_w": {
+   "mode": "swap",
+   "guidance": "A 1960s mod portrait: the person with a sleek bob and winged eyeliner in a bold geometric mini dress, a colorful pop-art backdrop, saturated vintage color."
+  },
+  "tt_70s_disco_m": {
+   "mode": "swap",
+   "guidance": "A 1970s disco photo: the person with full curly hair in an open-collar satin burgundy shirt and a gold chain, a mirror ball and warm club lights behind, grainy flash photo."
+  },
+  "tt_80s_mall_w": {
+   "mode": "swap",
+   "guidance": "A 1980s mall glam portrait: the person with big permed voluminous hair, bright blush and eyeshadow, a turquoise windbreaker, shopping-mall lights, glossy period photo."
+  },
+  "tt_80s_studio_m": {
+   "mode": "swap",
+   "guidance": "A 1980s studio portrait: the person with feathered mullet-style hair in a pastel blazer over a bright tee, soft glam lighting, a laser-grid studio backdrop, glossy period photo look."
+  },
+  "tt_90s_flash_w": {
+   "mode": "swap",
+   "guidance": "A 1990s nightlife flash photo: the person in a silver satin slip dress, direct on-camera flash, a dark club with blurred lights behind, slightly grainy."
+  },
+  "tt_90s_yearbook_m": {
+   "mode": "swap",
+   "guidance": "A 1990s school yearbook portrait: the person smiling stiffly in a button-up shirt against a blue laser-pattern backdrop, flat studio flash, slightly soft old print look."
+  },
+  "tt_y2k_digicam_w": {
+   "mode": "swap",
+   "guidance": "A Y2K digital-camera snapshot: the person in a white baby tee, harsh direct flash, dark background, low-resolution compact camera look with a faint orange date stamp."
+  }
+ }
+}

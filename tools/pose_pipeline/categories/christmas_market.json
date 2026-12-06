@@ -1,0 +1,505 @@
+{
+  "category": {
+    "id": "christmas_market",
+    "name": "Christmas Market",
+    "color": "#FF6B6B",
+    "order": 26,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, at an evening Christmas market",
+    "season": null
+  },
+  "research": "Trend notes: Christmas-market portraits with string lights, mug in both hands, scarf-and-coat looks, walking past stalls.",
+  "poses": [
+    {
+      "id": "christmas_market_mug_warmth",
+      "name": "Mug Warmth",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "cozy"
+      ],
+      "hints": [
+        {
+          "text": "both hands on the mug",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "shoulders relaxed",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold a hot drink with both hands",
+        "Look at the camera over the mug",
+        "Let the lights glow behind you"
+      ],
+      "prompt": {
+        "action": "stands at a Christmas market holding a steaming mug with both hands close to the chest, looking at the camera with a soft smile",
+        "outfit": {
+          "women": "a cream wool coat, a red scarf, a knit beanie"
+        },
+        "scene": "Wooden market stalls with warm string lights and blurred crowds in the evening"
+      }
+    },
+    {
+      "id": "christmas_market_stall_browse",
+      "name": "Stall Browse",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "pick up an ornament",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look down at it",
+          "anchor": "head"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand at a stall and pick up a small ornament",
+        "Look at it, not the camera",
+        "Shift your weight to one leg"
+      ],
+      "prompt": {
+        "action": "stands at a market stall holding a glass ornament up in one hand and looking down at it, other hand in the coat pocket",
+        "outfit": {
+          "women": "a camel coat, a plaid scarf, black boots"
+        },
+        "scene": "A market stall full of ornaments and lights, evening, soft glow"
+      }
+    },
+    {
+      "id": "christmas_market_lights_walk",
+      "name": "Lights Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "walk slowly",
+          "anchor": "legs"
+        },
+        {
+          "text": "hands in pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "glance to the side",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk slowly down the aisle of stalls",
+        "Hands in your coat pockets",
+        "Glance sideways as you pass the lights"
+      ],
+      "prompt": {
+        "action": "walks slowly down a lit Christmas market aisle with both hands in coat pockets, glancing to one side",
+        "outfit": {
+          "women": "a long black coat, a cream scarf, white sneakers"
+        },
+        "scene": "A Christmas market aisle with string lights overhead and stalls on both sides at dusk"
+      }
+    },
+    {
+      "id": "christmas_market_sweet_treat",
+      "name": "Sweet Treat",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold the treat up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "big bite",
+          "anchor": "head"
+        },
+        {
+          "text": "other hand on your chest",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Hold a sweet treat near your mouth",
+        "Take a big happy bite",
+        "Rest your other hand on your chest"
+      ],
+      "prompt": {
+        "action": "takes a bite of a warm cinnamon pastry held in one hand, eyes closed with a happy expression",
+        "outfit": {
+          "women": "a red knit sweater, a white beanie"
+        },
+        "scene": "Beside a food stall at a Christmas market, steam and string lights in the background"
+      }
+    },
+    {
+      "id": "christmas_market_tree_lean",
+      "name": "Tree Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "lean on the railing",
+          "anchor": "hips"
+        },
+        {
+          "text": "cross your ankles",
+          "anchor": "feet"
+        },
+        {
+          "text": "look off to the side",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean back on a railing near the big tree",
+        "Cross your ankles",
+        "Look off to the side"
+      ],
+      "prompt": {
+        "action": "leans back against a wooden railing in front of a large lit Christmas tree, ankles crossed, looking off to the side",
+        "outfit": {
+          "women": "a black puffer coat, a red beanie, jeans and boots"
+        },
+        "scene": "A big decorated Christmas tree glowing in a town square in the evening"
+      }
+    },
+    {
+      "id": "christmas_market_scarf_wrap",
+      "name": "Scarf Wrap",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "pull the scarf up",
+          "anchor": "hands"
+        },
+        {
+          "text": "eyes to the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "shoulders in",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Pull your scarf up to your chin",
+        "Look at the camera with your eyes",
+        "Pull your shoulders in a little"
+      ],
+      "prompt": {
+        "action": "pulls a thick scarf up towards the chin with both hands, looking at the camera, cold cheeks",
+        "outfit": {
+          "women": "a beige coat and a big chunky knit scarf"
+        },
+        "scene": "A Christmas market in the evening with warm lights blurred behind"
+      }
+    },
+    {
+      "id": "christmas_market_chestnut_share",
+      "name": "Chestnut Share",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold the cone out",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "grin at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "other hand in pocket",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Hold a paper cone of roasted chestnuts",
+        "Offer it towards the camera",
+        "Grin"
+      ],
+      "prompt": {
+        "action": "holds out a paper cone of roasted chestnuts towards the camera with one hand, grinning, the other hand in the coat pocket",
+        "outfit": {
+          "men": "a navy peacoat and a grey scarf"
+        },
+        "scene": "A Christmas market stall selling roasted chestnuts with steam and string lights in the evening"
+      }
+    },
+    {
+      "id": "christmas_market_cheers_mug",
+      "name": "Cheers Mug",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "raise the mug",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "slight lean in",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Raise your mug towards the camera",
+        "Lean in a little",
+        "Look at the camera and smile"
+      ],
+      "prompt": {
+        "action": "raises a steaming mug towards the camera in a cheers, leaning in slightly with a warm smile",
+        "outfit": {
+          "men": "a dark green parka and a beanie"
+        },
+        "scene": "A busy Christmas market in the evening with warm string lights blurred behind"
+      }
+    },
+    {
+      "id": "christmas_market_hat_try",
+      "name": "Hat Try-On",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "adjust the hat",
+          "anchor": "hands"
+        },
+        {
+          "text": "look in the little mirror",
+          "anchor": "head"
+        },
+        {
+          "text": "elbows out",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Try on a knit hat at a stall",
+        "Adjust it with both hands",
+        "Check the little mirror"
+      ],
+      "prompt": {
+        "action": "tries on a knit hat at a market stall adjusting it with both hands while looking into a small mirror on the stall",
+        "outfit": {
+          "men": "a grey wool coat over a hoodie"
+        },
+        "scene": "A Christmas market stall selling knitted hats under string lights, evening"
+      }
+    },
+    {
+      "id": "christmas_market_bridge_view",
+      "name": "Bridge View",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "lean on the rail",
+          "anchor": "hips"
+        },
+        {
+          "text": "mug in one hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the lights",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean on a stone bridge rail",
+        "Hold a warm mug loosely",
+        "Look at the market lights"
+      ],
+      "prompt": {
+        "action": "leans on a stone bridge railing holding a mug in one hand and looking at a glowing Christmas market below, half turned to the camera",
+        "outfit": {
+          "men": "a black wool coat and a beanie"
+        },
+        "scene": "A stone bridge in the evening with a glowing Christmas market and church behind"
+      }
+    },
+    {
+      "id": "christmas_market_sausage_bite",
+      "name": "Sausage Bite",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold the tray",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "take a bite",
+          "anchor": "head"
+        },
+        {
+          "text": "eyes on the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold a paper tray with a sausage in a bun",
+        "Take a big bite",
+        "Look at the camera mid-chew"
+      ],
+      "prompt": {
+        "action": "takes a big bite of a sausage in a bun held in one hand, a paper tray in the other, eyes on the camera",
+        "outfit": {
+          "men": "a quilted jacket and a wool hat"
+        },
+        "scene": "A Christmas market food stand with steam and lights, evening"
+      }
+    },
+    {
+      "id": "christmas_market_look_up_tree",
+      "name": "Look Up",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "no-face"
+      ],
+      "hints": [
+        {
+          "text": "hands in pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "look up at the tree",
+          "anchor": "head"
+        },
+        {
+          "text": "feet apart",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Stand in front of the big tree",
+        "Hands in your pockets",
+        "Look up at the top of the tree"
+      ],
+      "prompt": {
+        "action": "stands with hands in the coat pockets and feet apart looking up at a huge glowing Christmas tree, seen from behind and the side",
+        "outfit": {
+          "men": "a long grey coat and a scarf"
+        },
+        "scene": "A large decorated Christmas tree in a town square at dusk with people blurred around"
+      }
+    }
+  ]
+}

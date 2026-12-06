@@ -1,0 +1,505 @@
+{
+  "category": {
+    "id": "late_night_diner",
+    "name": "Late Night Diner",
+    "color": "#FFA94D",
+    "order": 33,
+    "shot": "Photo taken by a friend on an iPhone with a harsh flash at eye level across the table, in a late-night diner",
+    "season": null
+  },
+  "research": "Trend notes: flash photography, red booths, fries and milkshakes, late-night candids, analog grain.",
+  "poses": [
+    {
+      "id": "late_night_diner_booth_lean",
+      "name": "Booth Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "flash"
+      ],
+      "hints": [
+        {
+          "text": "elbow on the table",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "chin on your hand",
+          "anchor": "head"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Slide into the booth",
+        "Rest your elbow and chin on your hand",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "sits in a diner booth with an elbow on the table and chin on one hand, looking at the camera, flash on",
+        "outfit": {
+          "women": "a black leather jacket and a white tank top"
+        },
+        "scene": "A late-night diner with a red vinyl booth, chrome and neon signs, harsh flash"
+      }
+    },
+    {
+      "id": "late_night_diner_shake_sip",
+      "name": "Shake Sip",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "sip through the straw",
+          "anchor": "head"
+        },
+        {
+          "text": "both hands on the glass",
+          "anchor": "hands"
+        },
+        {
+          "text": "eyes up",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold a milkshake with both hands",
+        "Sip through the straw",
+        "Look up at the camera"
+      ],
+      "prompt": {
+        "action": "holds a tall milkshake glass with both hands sipping through a straw, eyes looking up at the camera",
+        "outfit": {
+          "women": "a cropped knit top and hoop earrings"
+        },
+        "scene": "A diner table with fries and a burger, red booth, flash photography"
+      }
+    },
+    {
+      "id": "late_night_diner_fry_toss",
+      "name": "Fry Dip",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold a fry up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "laugh",
+          "anchor": "head"
+        },
+        {
+          "text": "lean back",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold up a fry",
+        "Laugh and lean back",
+        "Look at someone across the table"
+      ],
+      "prompt": {
+        "action": "holds up a french fry between two fingers laughing, leaning back in the booth, looking at someone across the table",
+        "outfit": {
+          "women": "a striped tee and a cardigan"
+        },
+        "scene": "A diner booth with plates of fries and drinks, flash photography"
+      }
+    },
+    {
+      "id": "late_night_diner_counter_stool",
+      "name": "Counter Stool",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "sitting",
+        "classic",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "sit sideways on the stool",
+          "anchor": "hips"
+        },
+        {
+          "text": "elbow on the counter",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look over your shoulder",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit sideways on the counter stool",
+        "Rest one elbow on the counter",
+        "Look over your shoulder at the camera"
+      ],
+      "prompt": {
+        "action": "sits sideways on a diner counter stool with an elbow on the counter, looking over the shoulder at the camera",
+        "outfit": {
+          "women": "a leather jacket, a mini skirt and boots"
+        },
+        "scene": "A diner counter with chrome stools and a neon sign behind, flash photo"
+      }
+    },
+    {
+      "id": "late_night_diner_door_exit",
+      "name": "Door Exit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "walking",
+        "candid",
+        "night"
+      ],
+      "hints": [
+        {
+          "text": "push the door open",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look back",
+          "anchor": "head"
+        },
+        {
+          "text": "one foot out",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Push open the diner door",
+        "Step out into the night",
+        "Look back at the camera"
+      ],
+      "prompt": {
+        "action": "pushes open a glass diner door with one hand stepping out into the night, looking back at the camera, flash photo",
+        "outfit": {
+          "women": "a puffer jacket and wide jeans"
+        },
+        "scene": "A diner entrance at night with a neon sign and a dark street behind"
+      }
+    },
+    {
+      "id": "late_night_diner_neon_stand",
+      "name": "Neon Stand",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "hands in pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "lean on the wall",
+          "anchor": "hips"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean against the wall under the neon sign",
+        "Hands in your pockets",
+        "Look straight at the camera"
+      ],
+      "prompt": {
+        "action": "leans on a wall under a glowing neon diner sign with hands in the pockets, looking straight at the camera, flash photo",
+        "outfit": {
+          "women": "an oversized jacket and a mini skirt with tights"
+        },
+        "scene": "A night street outside a diner under a red neon sign"
+      }
+    },
+    {
+      "id": "late_night_diner_burger_hold",
+      "name": "Burger Hold",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold the burger with both hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "big bite",
+          "anchor": "head"
+        },
+        {
+          "text": "elbows on the table",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Pick up a burger with both hands",
+        "Take a big bite",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "holds a big burger with both hands about to take a bite, looking at the camera, elbows on the table",
+        "outfit": {
+          "men": "a plain tee and a varsity jacket"
+        },
+        "scene": "A diner booth with plates and a milkshake, harsh flash"
+      }
+    },
+    {
+      "id": "late_night_diner_menu_read",
+      "name": "Menu Read",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "hold the menu",
+          "anchor": "hands"
+        },
+        {
+          "text": "squint at it",
+          "anchor": "head"
+        },
+        {
+          "text": "lean back",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold the menu open",
+        "Squint at the choices",
+        "Lean back in the booth"
+      ],
+      "prompt": {
+        "action": "sits in a booth holding an open menu up with both hands, squinting at it, leaning back",
+        "outfit": {
+          "men": "a flannel shirt and a tee"
+        },
+        "scene": "A late-night diner booth with chrome and neon, harsh flash"
+      }
+    },
+    {
+      "id": "late_night_diner_coffee_refill",
+      "name": "Coffee Refill",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "hold the mug out",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the waitress",
+          "anchor": "head"
+        },
+        {
+          "text": "tired grin",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold your mug out",
+        "Look at the waitress off camera",
+        "Give a tired grin"
+      ],
+      "prompt": {
+        "action": "holds a coffee mug out for a refill, looking at a waitress off camera with a tired grin",
+        "outfit": {
+          "men": "a denim jacket and a tee"
+        },
+        "scene": "A diner table with a coffee pot and plates, harsh flash"
+      }
+    },
+    {
+      "id": "late_night_diner_jukebox_lean_m",
+      "name": "Jukebox Choose",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "flip the selector",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "lean in",
+          "anchor": "head"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand at the jukebox",
+        "Flip through the song selector",
+        "Lean in and read"
+      ],
+      "prompt": {
+        "action": "stands at a diner jukebox flipping through the song selector with one hand, leaning in to read, weight on one leg",
+        "outfit": {
+          "men": "a leather jacket and jeans"
+        },
+        "scene": "A diner corner with a glowing jukebox, neon light, harsh flash"
+      }
+    },
+    {
+      "id": "late_night_diner_window_stare",
+      "name": "Window Stare",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "classic",
+        "no-face"
+      ],
+      "hints": [
+        {
+          "text": "rest your chin",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look out the window",
+          "anchor": "head"
+        },
+        {
+          "text": "reflection in the glass",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit by the window",
+        "Rest your chin on your hand",
+        "Stare out at the night"
+      ],
+      "prompt": {
+        "action": "sits by a diner window with chin on one hand staring out at the night street, his reflection in the glass, shot from the side",
+        "outfit": {
+          "men": "a dark jacket and a beanie"
+        },
+        "scene": "A diner window booth at night with rain and neon reflections"
+      }
+    },
+    {
+      "id": "late_night_diner_fry_stack_head",
+      "name": "Fry Pile",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "fun",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hold up a fistful of fries",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "laugh",
+          "anchor": "head"
+        },
+        {
+          "text": "lean forward",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Grab a fistful of fries",
+        "Hold them up",
+        "Laugh at the camera"
+      ],
+      "prompt": {
+        "action": "holds up a fistful of french fries towards the camera laughing, leaning forward over a table full of plates",
+        "outfit": {
+          "men": "a hoodie and a chain"
+        },
+        "scene": "A diner booth with fries and shakes, harsh flash"
+      }
+    }
+  ]
+}

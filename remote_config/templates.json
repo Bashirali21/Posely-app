@@ -1,540 +1,1344 @@
 {
- "version": 1,
- "scene_base_url": "https://posely-poses.pages.dev/templates/",
- "categories": [
-  {
-   "id": "time_travel",
-   "title": "Time Travel",
-   "templates": [
+  "version": 1,
+  "scene_base_url": "https://posely-poses.pages.dev/templates/",
+  "categories": [
     {
-     "id": "tt_80s_studio_m",
-     "name": "80s studio",
-     "gender": "m",
-     "scene": "time_travel/tt_80s_studio_m.jpg"
+      "id": "time_travel",
+      "title": "Time Travel",
+      "templates": [
+        {
+          "id": "tt_80s_studio_m",
+          "name": "80s studio",
+          "gender": "m",
+          "scene": "time_travel/tt_80s_studio_m.jpg"
+        },
+        {
+          "id": "tt_70s_disco_m",
+          "name": "70s disco",
+          "gender": "m",
+          "scene": "time_travel/tt_70s_disco_m.jpg"
+        },
+        {
+          "id": "tt_90s_yearbook_m",
+          "name": "90s yearbook",
+          "gender": "m",
+          "scene": "time_travel/tt_90s_yearbook_m.jpg"
+        },
+        {
+          "id": "tt_1912_liner_m",
+          "name": "1912 liner",
+          "gender": "m",
+          "scene": "time_travel/tt_1912_liner_m.jpg"
+        },
+        {
+          "id": "tt_50s_diner_m",
+          "name": "50s diner",
+          "gender": "m",
+          "scene": "time_travel/tt_50s_diner_m.jpg"
+        },
+        {
+          "id": "tt_80s_mall_w",
+          "name": "80s mall",
+          "gender": "w",
+          "scene": "time_travel/tt_80s_mall_w.jpg"
+        },
+        {
+          "id": "tt_60s_mod_w",
+          "name": "60s mod",
+          "gender": "w",
+          "scene": "time_travel/tt_60s_mod_w.jpg"
+        },
+        {
+          "id": "tt_90s_flash_w",
+          "name": "90s flash",
+          "gender": "w",
+          "scene": "time_travel/tt_90s_flash_w.jpg"
+        },
+        {
+          "id": "tt_20s_flapper_w",
+          "name": "20s flapper",
+          "gender": "w",
+          "scene": "time_travel/tt_20s_flapper_w.jpg"
+        },
+        {
+          "id": "tt_y2k_digicam_w",
+          "name": "Y2k digicam",
+          "gender": "w",
+          "scene": "time_travel/tt_y2k_digicam_w.jpg"
+        }
+      ]
     },
     {
-     "id": "tt_70s_disco_m",
-     "name": "70s disco",
-     "gender": "m",
-     "scene": "time_travel/tt_70s_disco_m.jpg"
+      "id": "collectibles",
+      "title": "Collectibles",
+      "templates": [
+        {
+          "id": "co_toy_box_m",
+          "name": "Toy box",
+          "gender": "m",
+          "scene": "collectibles/co_toy_box_m.jpg"
+        },
+        {
+          "id": "co_3d_animated_m",
+          "name": "3d animated",
+          "gender": "m",
+          "scene": "collectibles/co_3d_animated_m.jpg"
+        },
+        {
+          "id": "co_trading_card_m",
+          "name": "Trading card",
+          "gender": "m",
+          "scene": "collectibles/co_trading_card_m.jpg"
+        },
+        {
+          "id": "co_comic_cover_m",
+          "name": "Comic cover",
+          "gender": "m",
+          "scene": "collectibles/co_comic_cover_m.jpg"
+        },
+        {
+          "id": "co_caricature_m",
+          "name": "Caricature",
+          "gender": "m",
+          "scene": "collectibles/co_caricature_m.jpg"
+        },
+        {
+          "id": "co_fashion_doll_w",
+          "name": "Fashion doll",
+          "gender": "w",
+          "scene": "collectibles/co_fashion_doll_w.jpg"
+        },
+        {
+          "id": "co_anime_w",
+          "name": "Anime",
+          "gender": "w",
+          "scene": "collectibles/co_anime_w.jpg"
+        },
+        {
+          "id": "co_sticker_sheet_w",
+          "name": "Sticker sheet",
+          "gender": "w",
+          "scene": "collectibles/co_sticker_sheet_w.jpg"
+        },
+        {
+          "id": "co_pop_art_w",
+          "name": "Pop art",
+          "gender": "w",
+          "scene": "collectibles/co_pop_art_w.jpg"
+        },
+        {
+          "id": "co_vinyl_figure_w",
+          "name": "Vinyl figure",
+          "gender": "w",
+          "scene": "collectibles/co_vinyl_figure_w.jpg"
+        }
+      ]
     },
     {
-     "id": "tt_90s_yearbook_m",
-     "name": "90s yearbook",
-     "gender": "m",
-     "scene": "time_travel/tt_90s_yearbook_m.jpg"
+      "id": "lofi_film",
+      "title": "Lo-fi and Film",
+      "templates": [
+        {
+          "id": "lf_35mm_park_m",
+          "name": "35mm park",
+          "gender": "m",
+          "scene": "lofi_film/lf_35mm_park_m.jpg"
+        },
+        {
+          "id": "lf_mirror_flash_m",
+          "name": "Mirror flash",
+          "gender": "m",
+          "scene": "lofi_film/lf_mirror_flash_m.jpg"
+        },
+        {
+          "id": "lf_ultrawide_m",
+          "name": "Ultrawide",
+          "gender": "m",
+          "scene": "lofi_film/lf_ultrawide_m.jpg"
+        },
+        {
+          "id": "lf_blurry_m",
+          "name": "Blurry",
+          "gender": "m",
+          "scene": "lofi_film/lf_blurry_m.jpg"
+        },
+        {
+          "id": "lf_polaroid_m",
+          "name": "Polaroid",
+          "gender": "m",
+          "scene": "lofi_film/lf_polaroid_m.jpg"
+        },
+        {
+          "id": "lf_window_light_w",
+          "name": "Window light",
+          "gender": "w",
+          "scene": "lofi_film/lf_window_light_w.jpg"
+        },
+        {
+          "id": "lf_party_flash_w",
+          "name": "Party flash",
+          "gender": "w",
+          "scene": "lofi_film/lf_party_flash_w.jpg"
+        },
+        {
+          "id": "lf_scrapbook_w",
+          "name": "Scrapbook",
+          "gender": "w",
+          "scene": "lofi_film/lf_scrapbook_w.jpg"
+        },
+        {
+          "id": "lf_disposable_beach_w",
+          "name": "Disposable beach",
+          "gender": "w",
+          "scene": "lofi_film/lf_disposable_beach_w.jpg"
+        },
+        {
+          "id": "lf_notes_candid_w",
+          "name": "Notes candid",
+          "gender": "w",
+          "scene": "lofi_film/lf_notes_candid_w.jpg"
+        }
+      ]
     },
     {
-     "id": "tt_1912_liner_m",
-     "name": "1912 liner",
-     "gender": "m",
-     "scene": "time_travel/tt_1912_liner_m.jpg"
+      "id": "cinematic",
+      "title": "Cinematic",
+      "templates": [
+        {
+          "id": "ci_noir_m",
+          "name": "Noir",
+          "gender": "m",
+          "scene": "cinematic/ci_noir_m.jpg"
+        },
+        {
+          "id": "ci_western_m",
+          "name": "Western",
+          "gender": "m",
+          "scene": "cinematic/ci_western_m.jpg"
+        },
+        {
+          "id": "ci_spy_tuxedo_m",
+          "name": "Spy tuxedo",
+          "gender": "m",
+          "scene": "cinematic/ci_spy_tuxedo_m.jpg"
+        },
+        {
+          "id": "ci_space_m",
+          "name": "Space",
+          "gender": "m",
+          "scene": "cinematic/ci_space_m.jpg"
+        },
+        {
+          "id": "ci_neon_rain_m",
+          "name": "Neon rain",
+          "gender": "m",
+          "scene": "cinematic/ci_neon_rain_m.jpg"
+        },
+        {
+          "id": "ci_romance_rain_w",
+          "name": "Romance rain",
+          "gender": "w",
+          "scene": "cinematic/ci_romance_rain_w.jpg"
+        },
+        {
+          "id": "ci_scifi_hero_w",
+          "name": "Scifi hero",
+          "gender": "w",
+          "scene": "cinematic/ci_scifi_hero_w.jpg"
+        },
+        {
+          "id": "ci_period_w",
+          "name": "Period",
+          "gender": "w",
+          "scene": "cinematic/ci_period_w.jpg"
+        },
+        {
+          "id": "ci_thriller_car_w",
+          "name": "Thriller car",
+          "gender": "w",
+          "scene": "cinematic/ci_thriller_car_w.jpg"
+        },
+        {
+          "id": "ci_road_desert_w",
+          "name": "Road desert",
+          "gender": "w",
+          "scene": "cinematic/ci_road_desert_w.jpg"
+        }
+      ]
     },
     {
-     "id": "tt_50s_diner_m",
-     "name": "50s diner",
-     "gender": "m",
-     "scene": "time_travel/tt_50s_diner_m.jpg"
+      "id": "luxury",
+      "title": "Luxury",
+      "templates": [
+        {
+          "id": "lx_old_money_villa_m",
+          "name": "Old money villa",
+          "gender": "m",
+          "scene": "luxury/lx_old_money_villa_m.jpg"
+        },
+        {
+          "id": "lx_yacht_m",
+          "name": "Yacht",
+          "gender": "m",
+          "scene": "luxury/lx_yacht_m.jpg"
+        },
+        {
+          "id": "lx_private_jet_m",
+          "name": "Private jet",
+          "gender": "m",
+          "scene": "luxury/lx_private_jet_m.jpg"
+        },
+        {
+          "id": "lx_opera_m",
+          "name": "Opera",
+          "gender": "m",
+          "scene": "luxury/lx_opera_m.jpg"
+        },
+        {
+          "id": "lx_ski_chalet_m",
+          "name": "Ski chalet",
+          "gender": "m",
+          "scene": "luxury/lx_ski_chalet_m.jpg"
+        },
+        {
+          "id": "lx_magazine_w",
+          "name": "Magazine",
+          "gender": "w",
+          "scene": "luxury/lx_magazine_w.jpg"
+        },
+        {
+          "id": "lx_neo_deco_w",
+          "name": "Neo deco",
+          "gender": "w",
+          "scene": "luxury/lx_neo_deco_w.jpg"
+        },
+        {
+          "id": "lx_vamp_w",
+          "name": "Vamp",
+          "gender": "w",
+          "scene": "luxury/lx_vamp_w.jpg"
+        },
+        {
+          "id": "lx_penthouse_w",
+          "name": "Penthouse",
+          "gender": "w",
+          "scene": "luxury/lx_penthouse_w.jpg"
+        },
+        {
+          "id": "lx_paris_balcony_w",
+          "name": "Paris balcony",
+          "gender": "w",
+          "scene": "luxury/lx_paris_balcony_w.jpg"
+        }
+      ]
     },
     {
-     "id": "tt_80s_mall_w",
-     "name": "80s mall",
-     "gender": "w",
-     "scene": "time_travel/tt_80s_mall_w.jpg"
+      "id": "holiday",
+      "title": "Holiday",
+      "templates": [
+        {
+          "id": "hl_christmas_card_w",
+          "name": "Christmas card",
+          "gender": "w",
+          "scene": "holiday/hl_christmas_card_w.jpg"
+        },
+        {
+          "id": "hl_ugly_sweater_w",
+          "name": "Ugly sweater party",
+          "gender": "w",
+          "scene": "holiday/hl_ugly_sweater_w.jpg"
+        },
+        {
+          "id": "hl_snow_globe_w",
+          "name": "Snow globe",
+          "gender": "w",
+          "scene": "holiday/hl_snow_globe_w.jpg"
+        },
+        {
+          "id": "hl_ice_rink_w",
+          "name": "Ice rink",
+          "gender": "w",
+          "scene": "holiday/hl_ice_rink_w.jpg"
+        },
+        {
+          "id": "hl_nye_gold_w",
+          "name": "New Year gold",
+          "gender": "w",
+          "scene": "holiday/hl_nye_gold_w.jpg"
+        },
+        {
+          "id": "hl_cabin_cocoa_w",
+          "name": "Cabin cocoa",
+          "gender": "w",
+          "scene": "holiday/hl_cabin_cocoa_w.jpg"
+        },
+        {
+          "id": "hl_santa_flash_m",
+          "name": "Santa hat flash",
+          "gender": "m",
+          "scene": "holiday/hl_santa_flash_m.jpg"
+        },
+        {
+          "id": "hl_tux_nye_m",
+          "name": "New Year tux",
+          "gender": "m",
+          "scene": "holiday/hl_tux_nye_m.jpg"
+        },
+        {
+          "id": "hl_cabin_fire_m",
+          "name": "Cabin fireplace",
+          "gender": "m",
+          "scene": "holiday/hl_cabin_fire_m.jpg"
+        },
+        {
+          "id": "hl_tree_farm_m",
+          "name": "Tree farm",
+          "gender": "m",
+          "scene": "holiday/hl_tree_farm_m.jpg"
+        },
+        {
+          "id": "hl_sweater_pair_m",
+          "name": "Matching pajamas",
+          "gender": "m",
+          "scene": "holiday/hl_sweater_pair_m.jpg"
+        },
+        {
+          "id": "hl_snow_hike_m",
+          "name": "Winter summit",
+          "gender": "m",
+          "scene": "holiday/hl_snow_hike_m.jpg"
+        }
+      ]
     },
     {
-     "id": "tt_60s_mod_w",
-     "name": "60s mod",
-     "gender": "w",
-     "scene": "time_travel/tt_60s_mod_w.jpg"
+      "id": "cartoon",
+      "title": "Anime & Toys",
+      "templates": [
+        {
+          "id": "ca_anime_90s_w",
+          "name": "90s anime",
+          "gender": "w",
+          "scene": "cartoon/ca_anime_90s_w.jpg"
+        },
+        {
+          "id": "ca_clay_figure_w",
+          "name": "Claymation",
+          "gender": "w",
+          "scene": "cartoon/ca_clay_figure_w.jpg"
+        },
+        {
+          "id": "ca_plush_doll_w",
+          "name": "Plush toy",
+          "gender": "w",
+          "scene": "cartoon/ca_plush_doll_w.jpg"
+        },
+        {
+          "id": "ca_brick_figure_w",
+          "name": "Brick figure",
+          "gender": "w",
+          "scene": "cartoon/ca_brick_figure_w.jpg"
+        },
+        {
+          "id": "ca_watercolor_w",
+          "name": "Watercolor",
+          "gender": "w",
+          "scene": "cartoon/ca_watercolor_w.jpg"
+        },
+        {
+          "id": "ca_sticker_chibi_w",
+          "name": "Chibi stickers",
+          "gender": "w",
+          "scene": "cartoon/ca_sticker_chibi_w.jpg"
+        },
+        {
+          "id": "ca_pixel_hero_m",
+          "name": "Pixel hero",
+          "gender": "m",
+          "scene": "cartoon/ca_pixel_hero_m.jpg"
+        },
+        {
+          "id": "ca_rubber_hose_m",
+          "name": "Retro cartoon",
+          "gender": "m",
+          "scene": "cartoon/ca_rubber_hose_m.jpg"
+        },
+        {
+          "id": "ca_clay_dad_m",
+          "name": "Claymation hero",
+          "gender": "m",
+          "scene": "cartoon/ca_clay_dad_m.jpg"
+        },
+        {
+          "id": "ca_action_toy_m",
+          "name": "Collector figure",
+          "gender": "m",
+          "scene": "cartoon/ca_action_toy_m.jpg"
+        },
+        {
+          "id": "ca_comic_pop_m",
+          "name": "Comic panel",
+          "gender": "m",
+          "scene": "cartoon/ca_comic_pop_m.jpg"
+        },
+        {
+          "id": "ca_anime_hero_m",
+          "name": "Anime hero",
+          "gender": "m",
+          "scene": "cartoon/ca_anime_hero_m.jpg"
+        }
+      ]
     },
     {
-     "id": "tt_90s_flash_w",
-     "name": "90s flash",
-     "gender": "w",
-     "scene": "time_travel/tt_90s_flash_w.jpg"
+      "id": "editorial",
+      "title": "Fashion Editorial",
+      "templates": [
+        {
+          "id": "fe_paris_street_w",
+          "name": "Paris street style",
+          "gender": "w",
+          "scene": "editorial/fe_paris_street_w.jpg"
+        },
+        {
+          "id": "fe_y2k_cover_w",
+          "name": "Y2K cover",
+          "gender": "w",
+          "scene": "editorial/fe_y2k_cover_w.jpg"
+        },
+        {
+          "id": "fe_runway_walk_w",
+          "name": "Runway",
+          "gender": "w",
+          "scene": "editorial/fe_runway_walk_w.jpg"
+        },
+        {
+          "id": "fe_noir_editorial_w",
+          "name": "Noir editorial",
+          "gender": "w",
+          "scene": "editorial/fe_noir_editorial_w.jpg"
+        },
+        {
+          "id": "fe_denim_campaign_w",
+          "name": "Denim campaign",
+          "gender": "w",
+          "scene": "editorial/fe_denim_campaign_w.jpg"
+        },
+        {
+          "id": "fe_perfume_ad_w",
+          "name": "Perfume ad",
+          "gender": "w",
+          "scene": "editorial/fe_perfume_ad_w.jpg"
+        },
+        {
+          "id": "fe_tailor_shop_m",
+          "name": "Tailor shop",
+          "gender": "m",
+          "scene": "editorial/fe_tailor_shop_m.jpg"
+        },
+        {
+          "id": "fe_street_milan_m",
+          "name": "Milan street style",
+          "gender": "m",
+          "scene": "editorial/fe_street_milan_m.jpg"
+        },
+        {
+          "id": "fe_sport_campaign_m",
+          "name": "Sportswear campaign",
+          "gender": "m",
+          "scene": "editorial/fe_sport_campaign_m.jpg"
+        },
+        {
+          "id": "fe_leather_studio_m",
+          "name": "Leather studio",
+          "gender": "m",
+          "scene": "editorial/fe_leather_studio_m.jpg"
+        },
+        {
+          "id": "fe_film_set_m",
+          "name": "Fashion film set",
+          "gender": "m",
+          "scene": "editorial/fe_film_set_m.jpg"
+        },
+        {
+          "id": "fe_beach_linen_m",
+          "name": "Linen resort",
+          "gender": "m",
+          "scene": "editorial/fe_beach_linen_m.jpg"
+        }
+      ]
     },
     {
-     "id": "tt_20s_flapper_w",
-     "name": "20s flapper",
-     "gender": "w",
-     "scene": "time_travel/tt_20s_flapper_w.jpg"
+      "id": "aesthetic",
+      "title": "Aesthetic Cores",
+      "templates": [
+        {
+          "id": "ae_cottagecore_w",
+          "name": "Cottagecore",
+          "gender": "w",
+          "scene": "aesthetic/ae_cottagecore_w.jpg"
+        },
+        {
+          "id": "ae_dark_academia_w",
+          "name": "Dark academia",
+          "gender": "w",
+          "scene": "aesthetic/ae_dark_academia_w.jpg"
+        },
+        {
+          "id": "ae_coastal_calm_w",
+          "name": "Coastal calm",
+          "gender": "w",
+          "scene": "aesthetic/ae_coastal_calm_w.jpg"
+        },
+        {
+          "id": "ae_fairy_forest_w",
+          "name": "Fairy forest",
+          "gender": "w",
+          "scene": "aesthetic/ae_fairy_forest_w.jpg"
+        },
+        {
+          "id": "ae_balletcore_w",
+          "name": "Balletcore",
+          "gender": "w",
+          "scene": "aesthetic/ae_balletcore_w.jpg"
+        },
+        {
+          "id": "ae_vintage_picnic_w",
+          "name": "Vintage picnic",
+          "gender": "w",
+          "scene": "aesthetic/ae_vintage_picnic_w.jpg"
+        },
+        {
+          "id": "ae_old_library_m",
+          "name": "Old library",
+          "gender": "m",
+          "scene": "aesthetic/ae_old_library_m.jpg"
+        },
+        {
+          "id": "ae_rainy_cafe_m",
+          "name": "Rainy window",
+          "gender": "m",
+          "scene": "aesthetic/ae_rainy_cafe_m.jpg"
+        },
+        {
+          "id": "ae_surf_dawn_m",
+          "name": "Surf dawn",
+          "gender": "m",
+          "scene": "aesthetic/ae_surf_dawn_m.jpg"
+        },
+        {
+          "id": "ae_greenhouse_m",
+          "name": "Greenhouse",
+          "gender": "m",
+          "scene": "aesthetic/ae_greenhouse_m.jpg"
+        },
+        {
+          "id": "ae_vinyl_room_m",
+          "name": "Vinyl room",
+          "gender": "m",
+          "scene": "aesthetic/ae_vinyl_room_m.jpg"
+        }
+      ]
     },
     {
-     "id": "tt_y2k_digicam_w",
-     "name": "Y2k digicam",
-     "gender": "w",
-     "scene": "time_travel/tt_y2k_digicam_w.jpg"
+      "id": "travel",
+      "title": "Travel Dreams",
+      "templates": [
+        {
+          "id": "tr_paris_cafe_w",
+          "name": "Paris café",
+          "gender": "w",
+          "scene": "travel/tr_paris_cafe_w.jpg"
+        },
+        {
+          "id": "tr_santorini_w",
+          "name": "Santorini",
+          "gender": "w",
+          "scene": "travel/tr_santorini_w.jpg"
+        },
+        {
+          "id": "tr_tokyo_neon_w",
+          "name": "Tokyo neon night",
+          "gender": "w",
+          "scene": "travel/tr_tokyo_neon_w.jpg"
+        },
+        {
+          "id": "tr_amalfi_vespa_w",
+          "name": "Amalfi coast",
+          "gender": "w",
+          "scene": "travel/tr_amalfi_vespa_w.jpg"
+        },
+        {
+          "id": "tr_swiss_train_w",
+          "name": "Alpine train",
+          "gender": "w",
+          "scene": "travel/tr_swiss_train_w.jpg"
+        },
+        {
+          "id": "tr_marrakech_w",
+          "name": "Marrakech market",
+          "gender": "w",
+          "scene": "travel/tr_marrakech_w.jpg"
+        },
+        {
+          "id": "tr_nyc_taxi_m",
+          "name": "New York taxi",
+          "gender": "m",
+          "scene": "travel/tr_nyc_taxi_m.jpg"
+        },
+        {
+          "id": "tr_iceland_falls_m",
+          "name": "Iceland waterfall",
+          "gender": "m",
+          "scene": "travel/tr_iceland_falls_m.jpg"
+        },
+        {
+          "id": "tr_venice_canal_m",
+          "name": "Venice canal",
+          "gender": "m",
+          "scene": "travel/tr_venice_canal_m.jpg"
+        },
+        {
+          "id": "tr_safari_dawn_m",
+          "name": "Safari dawn",
+          "gender": "m",
+          "scene": "travel/tr_safari_dawn_m.jpg"
+        },
+        {
+          "id": "tr_bali_rice_m",
+          "name": "Rice terraces",
+          "gender": "m",
+          "scene": "travel/tr_bali_rice_m.jpg"
+        },
+        {
+          "id": "tr_lisbon_tram_m",
+          "name": "Lisbon tram",
+          "gender": "m",
+          "scene": "travel/tr_lisbon_tram_m.jpg"
+        }
+      ]
+    },
+    {
+      "id": "headshots",
+      "title": "Pro Headshots",
+      "templates": [
+        {
+          "id": "ph_corp_grey_w",
+          "name": "Studio headshot",
+          "gender": "w",
+          "scene": "headshots/ph_corp_grey_w.jpg"
+        },
+        {
+          "id": "ph_founder_office_w",
+          "name": "Founder portrait",
+          "gender": "w",
+          "scene": "headshots/ph_founder_office_w.jpg"
+        },
+        {
+          "id": "ph_creative_loft_w",
+          "name": "Creative director",
+          "gender": "w",
+          "scene": "headshots/ph_creative_loft_w.jpg"
+        },
+        {
+          "id": "ph_outdoor_clean_w",
+          "name": "Outdoor headshot",
+          "gender": "w",
+          "scene": "headshots/ph_outdoor_clean_w.jpg"
+        },
+        {
+          "id": "ph_doctor_coat_w",
+          "name": "Doctor portrait",
+          "gender": "w",
+          "scene": "headshots/ph_doctor_coat_w.jpg"
+        },
+        {
+          "id": "ph_author_photo_w",
+          "name": "Author photo",
+          "gender": "w",
+          "scene": "headshots/ph_author_photo_w.jpg"
+        },
+        {
+          "id": "ph_corp_blue_m",
+          "name": "Blue backdrop",
+          "gender": "m",
+          "scene": "headshots/ph_corp_blue_m.jpg"
+        },
+        {
+          "id": "ph_tech_casual_m",
+          "name": "Tech lead",
+          "gender": "m",
+          "scene": "headshots/ph_tech_casual_m.jpg"
+        },
+        {
+          "id": "ph_lawyer_office_m",
+          "name": "Lawyer portrait",
+          "gender": "m",
+          "scene": "headshots/ph_lawyer_office_m.jpg"
+        },
+        {
+          "id": "ph_chef_kitchen_m",
+          "name": "Chef portrait",
+          "gender": "m",
+          "scene": "headshots/ph_chef_kitchen_m.jpg"
+        },
+        {
+          "id": "ph_creator_desk_m",
+          "name": "Creator desk",
+          "gender": "m",
+          "scene": "headshots/ph_creator_desk_m.jpg"
+        },
+        {
+          "id": "ph_studio_white_m",
+          "name": "White backdrop",
+          "gender": "m",
+          "scene": "headshots/ph_studio_white_m.jpg"
+        }
+      ]
+    },
+    {
+      "id": "fantasy",
+      "title": "Fantasy & Sci-fi",
+      "templates": [
+        {
+          "id": "fs_elf_queen_w",
+          "name": "Elf queen",
+          "gender": "w",
+          "scene": "fantasy/fs_elf_queen_w.jpg"
+        },
+        {
+          "id": "fs_space_captain_w",
+          "name": "Space captain",
+          "gender": "w",
+          "scene": "fantasy/fs_space_captain_w.jpg"
+        },
+        {
+          "id": "fs_cyber_street_w",
+          "name": "Cyberpunk street",
+          "gender": "w",
+          "scene": "fantasy/fs_cyber_street_w.jpg"
+        },
+        {
+          "id": "fs_pirate_captain_w",
+          "name": "Pirate captain",
+          "gender": "w",
+          "scene": "fantasy/fs_pirate_captain_w.jpg"
+        },
+        {
+          "id": "fs_mermaid_cove_w",
+          "name": "Mermaid cove",
+          "gender": "w",
+          "scene": "fantasy/fs_mermaid_cove_w.jpg"
+        },
+        {
+          "id": "fs_knight_hero_m",
+          "name": "Knight",
+          "gender": "m",
+          "scene": "fantasy/fs_knight_hero_m.jpg"
+        },
+        {
+          "id": "fs_wizard_tower_m",
+          "name": "Wizard",
+          "gender": "m",
+          "scene": "fantasy/fs_wizard_tower_m.jpg"
+        },
+        {
+          "id": "fs_mech_pilot_m",
+          "name": "Mech pilot",
+          "gender": "m",
+          "scene": "fantasy/fs_mech_pilot_m.jpg"
+        },
+        {
+          "id": "fs_vampire_noble_m",
+          "name": "Vampire noble",
+          "gender": "m",
+          "scene": "fantasy/fs_vampire_noble_m.jpg"
+        },
+        {
+          "id": "fs_steampunk_m",
+          "name": "Steampunk inventor",
+          "gender": "m",
+          "scene": "fantasy/fs_steampunk_m.jpg"
+        },
+        {
+          "id": "fs_space_marine_m",
+          "name": "Planet explorer",
+          "gender": "m",
+          "scene": "fantasy/fs_space_marine_m.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports & Fitness",
+      "templates": [
+        {
+          "id": "sp_sunrise_run_w",
+          "name": "Sunrise run",
+          "gender": "w",
+          "scene": "sports/sp_sunrise_run_w.jpg"
+        },
+        {
+          "id": "sp_yoga_beach_w",
+          "name": "Beach yoga",
+          "gender": "w",
+          "scene": "sports/sp_yoga_beach_w.jpg"
+        },
+        {
+          "id": "sp_boxing_ring_w",
+          "name": "Boxing gym",
+          "gender": "w",
+          "scene": "sports/sp_boxing_ring_w.jpg"
+        },
+        {
+          "id": "sp_tennis_court_w",
+          "name": "Tennis",
+          "gender": "w",
+          "scene": "sports/sp_tennis_court_w.jpg"
+        },
+        {
+          "id": "sp_climb_wall_w",
+          "name": "Climbing",
+          "gender": "w",
+          "scene": "sports/sp_climb_wall_w.jpg"
+        },
+        {
+          "id": "sp_swim_pool_w",
+          "name": "Pool lane",
+          "gender": "w",
+          "scene": "sports/sp_swim_pool_w.jpg"
+        },
+        {
+          "id": "sp_basketball_court_m",
+          "name": "Basketball",
+          "gender": "m",
+          "scene": "sports/sp_basketball_court_m.jpg"
+        },
+        {
+          "id": "sp_soccer_stadium_m",
+          "name": "Soccer stadium",
+          "gender": "m",
+          "scene": "sports/sp_soccer_stadium_m.jpg"
+        },
+        {
+          "id": "sp_boxer_gym_m",
+          "name": "Boxer",
+          "gender": "m",
+          "scene": "sports/sp_boxer_gym_m.jpg"
+        },
+        {
+          "id": "sp_trail_runner_m",
+          "name": "Trail runner",
+          "gender": "m",
+          "scene": "sports/sp_trail_runner_m.jpg"
+        },
+        {
+          "id": "sp_gym_mirror_m",
+          "name": "Weight room",
+          "gender": "m",
+          "scene": "sports/sp_gym_mirror_m.jpg"
+        },
+        {
+          "id": "sp_cycle_city_m",
+          "name": "City cycling",
+          "gender": "m",
+          "scene": "sports/sp_cycle_city_m.jpg"
+        }
+      ]
+    },
+    {
+      "id": "poses",
+      "title": "From the poses",
+      "templates": [
+        {
+          "id": "po_cafe_chin_rest_w",
+          "name": "Café: Chin Rest",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/cafe_chin_rest__women.webp"
+        },
+        {
+          "id": "po_cafe_cup_sip_w",
+          "name": "Café: Cup Sip",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/cafe_cup_sip__women.webp"
+        },
+        {
+          "id": "po_cafe_window_gaze_w",
+          "name": "Café: Window Gaze",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/cafe_window_gaze__women.webp"
+        },
+        {
+          "id": "po_cafe_chin_rest_m_m",
+          "name": "Café: Chin Rest",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/cafe_chin_rest_m__men.webp"
+        },
+        {
+          "id": "po_cafe_cup_sip_m_m",
+          "name": "Café: Cup Sip",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/cafe_cup_sip_m__men.webp"
+        },
+        {
+          "id": "po_cafe_window_gaze_m_m",
+          "name": "Café: Window Gaze",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/cafe_window_gaze_m__men.webp"
+        },
+        {
+          "id": "po_car_driver_seat_w",
+          "name": "Car: Driver Seat",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/car_driver_seat__women.webp"
+        },
+        {
+          "id": "po_car_window_out_w",
+          "name": "Car: Window Lean",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/car_window_out__women.webp"
+        },
+        {
+          "id": "po_car_driver_seat_m_m",
+          "name": "Car: Driver Seat",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/car_driver_seat_m__men.webp"
+        },
+        {
+          "id": "po_car_window_out_m_m",
+          "name": "Car: Window Lean",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/car_window_out_m__men.webp"
+        },
+        {
+          "id": "po_bday_cake_chin_w",
+          "name": "Birthday: Cake Chin Rest",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/bday_cake_chin__women.webp"
+        },
+        {
+          "id": "po_bday_cake_chin_m_m",
+          "name": "Birthday: Cake Chin Rest",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/bday_cake_chin_m__men.webp"
+        },
+        {
+          "id": "po_bday_blow_candles_m_m",
+          "name": "Birthday: Blow the Candles",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/bday_blow_candles_m__men.webp"
+        },
+        {
+          "id": "po_wedding_toast_w",
+          "name": "Wedding Guest: Champagne Toast",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/wedding_toast__women.webp"
+        },
+        {
+          "id": "po_wedding_toast_m_m",
+          "name": "Wedding Guest: Champagne Toast",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/wedding_toast_m__men.webp"
+        },
+        {
+          "id": "po_grad_stole_fix_w",
+          "name": "Graduation: Stole Adjust",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/grad_stole_fix__women.webp"
+        },
+        {
+          "id": "po_grad_stole_fix_m_m",
+          "name": "Graduation: Stole Adjust",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/grad_stole_fix_m__men.webp"
+        },
+        {
+          "id": "po_book_m_stack_carry_m",
+          "name": "Bookstore: Book Stack",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/book_m_stack_carry__men.webp"
+        },
+        {
+          "id": "po_subway_seat_window_w",
+          "name": "Subway & Train: Window Seat",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/subway_seat_window__women.webp"
+        },
+        {
+          "id": "po_plane_window_seat_w",
+          "name": "Airport & Plane: Window Seat",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/plane_window_seat__women.webp"
+        },
+        {
+          "id": "po_rooftop_dinner_w",
+          "name": "Rooftop: Rooftop Dinner",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/rooftop_dinner__women.webp"
+        },
+        {
+          "id": "po_laundry_door_peek_w",
+          "name": "Laundromat: Door Peek",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/laundry_door_peek__women.webp"
+        },
+        {
+          "id": "po_laundry_m_folding_m",
+          "name": "Laundromat: Folding Table",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/laundry_m_folding__men.webp"
+        },
+        {
+          "id": "po_concert_m_crowd_jump_m",
+          "name": "Concert & Festival: Crowd Jump",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/concert_m_crowd_jump__men.webp"
+        },
+        {
+          "id": "po_festival_m_wristband_m",
+          "name": "Concert & Festival: Wristband Shot",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/festival_m_wristband__men.webp"
+        },
+        {
+          "id": "po_tennis_m_balls_hold_m",
+          "name": "Tennis Court: Ball Hold",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/tennis_m_balls_hold__men.webp"
+        },
+        {
+          "id": "po_picnic_pour_w",
+          "name": "Picnic: Pour a Glass",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/picnic_pour__women.webp"
+        },
+        {
+          "id": "po_picnic_m_slice_m",
+          "name": "Picnic: Watermelon Bite",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/picnic_m_slice__men.webp"
+        },
+        {
+          "id": "po_snow_catch_flakes_w",
+          "name": "Snow Day: Catch Snowflakes",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/snow_catch_flakes__women.webp"
+        },
+        {
+          "id": "po_snow_cabin_mug_w",
+          "name": "Snow Day: Cabin Mug",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/snow_cabin_mug__women.webp"
+        },
+        {
+          "id": "po_rain_umbrella_look_w",
+          "name": "Rainy Day: Umbrella Look",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/rain_umbrella_look__women.webp"
+        },
+        {
+          "id": "po_rain_window_sit_w",
+          "name": "Rainy Day: Rainy Window",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/rain_window_sit__women.webp"
+        },
+        {
+          "id": "po_rain_m_cafe_window_m",
+          "name": "Rainy Day: Window Watch",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/rain_m_cafe_window__men.webp"
+        },
+        {
+          "id": "po_christmas_market_mug_warmth_w",
+          "name": "Christmas Market: Mug Warmth",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/christmas_market_mug_warmth__women.webp"
+        },
+        {
+          "id": "po_christmas_market_stall_browse_w",
+          "name": "Christmas Market: Stall Browse",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/christmas_market_stall_browse__women.webp"
+        },
+        {
+          "id": "po_christmas_market_chestnut_share_m",
+          "name": "Christmas Market: Chestnut Share",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/christmas_market_chestnut_share__men.webp"
+        },
+        {
+          "id": "po_christmas_market_cheers_mug_m",
+          "name": "Christmas Market: Cheers Mug",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/christmas_market_cheers_mug__men.webp"
+        },
+        {
+          "id": "po_cozy_holiday_tree_glow_w",
+          "name": "Cozy Holiday: Tree Glow",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/cozy_holiday_tree_glow__women.webp"
+        },
+        {
+          "id": "po_cozy_holiday_gift_wrap_w",
+          "name": "Cozy Holiday: Gift Wrap",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/cozy_holiday_gift_wrap__women.webp"
+        },
+        {
+          "id": "po_cozy_holiday_sofa_sprawl_m",
+          "name": "Cozy Holiday: Sofa Sprawl",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/cozy_holiday_sofa_sprawl__men.webp"
+        },
+        {
+          "id": "po_cozy_holiday_stocking_hang_m",
+          "name": "Cozy Holiday: Stocking Hang",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/cozy_holiday_stocking_hang__men.webp"
+        },
+        {
+          "id": "po_new_years_eve_champagne_toast_w",
+          "name": "New Year's Eve: Champagne Toast",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/new_years_eve_champagne_toast__women.webp"
+        },
+        {
+          "id": "po_new_years_eve_confetti_throw_w",
+          "name": "New Year's Eve: Confetti Throw",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/new_years_eve_confetti_throw__women.webp"
+        },
+        {
+          "id": "po_new_years_eve_bowtie_fix_m",
+          "name": "New Year's Eve: Bow Tie Fix",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/new_years_eve_bowtie_fix__men.webp"
+        },
+        {
+          "id": "po_new_years_eve_pop_bottle_m",
+          "name": "New Year's Eve: Pop The Bottle",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/new_years_eve_pop_bottle__men.webp"
+        },
+        {
+          "id": "po_winter_walk_snow_stroll_w",
+          "name": "Winter Walk: Snow Stroll",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/winter_walk_snow_stroll__women.webp"
+        },
+        {
+          "id": "po_winter_walk_look_back_snow_w",
+          "name": "Winter Walk: Look Back",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/winter_walk_look_back_snow__women.webp"
+        },
+        {
+          "id": "po_winter_walk_hood_up_m",
+          "name": "Winter Walk: Hood Up",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/winter_walk_hood_up__men.webp"
+        },
+        {
+          "id": "po_winter_walk_snowball_ready_m",
+          "name": "Winter Walk: Snowball Ready",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/winter_walk_snowball_ready__men.webp"
+        },
+        {
+          "id": "po_photo_dump_blurry_laugh_w",
+          "name": "Photo Dump: Blurry Laugh",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/photo_dump_blurry_laugh__women.webp"
+        },
+        {
+          "id": "po_photo_dump_coffee_walk_w",
+          "name": "Photo Dump: Coffee Walk",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/photo_dump_coffee_walk__women.webp"
+        },
+        {
+          "id": "po_photo_dump_bike_lean_m",
+          "name": "Photo Dump: Bike Lean",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/photo_dump_bike_lean__men.webp"
+        },
+        {
+          "id": "po_photo_dump_sunglasses_adjust_m",
+          "name": "Photo Dump: Shades Adjust",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/photo_dump_sunglasses_adjust__men.webp"
+        },
+        {
+          "id": "po_record_shop_crate_dig_w",
+          "name": "Record Shop & Thrift: Crate Dig",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/record_shop_crate_dig__women.webp"
+        },
+        {
+          "id": "po_record_shop_headphone_listen_w",
+          "name": "Record Shop & Thrift: Headphone Listen",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/record_shop_headphone_listen__women.webp"
+        },
+        {
+          "id": "po_record_shop_flip_record_read_m",
+          "name": "Record Shop & Thrift: Back Cover Read",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/record_shop_flip_record_read__men.webp"
+        },
+        {
+          "id": "po_record_shop_stack_carry_m",
+          "name": "Record Shop & Thrift: Stack Carry",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/record_shop_stack_carry__men.webp"
+        },
+        {
+          "id": "po_flower_market_bouquet_hide_w",
+          "name": "Flower Market: Bouquet Hide",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/flower_market_bouquet_hide__women.webp"
+        },
+        {
+          "id": "po_flower_market_smell_bloom_w",
+          "name": "Flower Market: Smell The Blooms",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/flower_market_smell_bloom__women.webp"
+        },
+        {
+          "id": "po_flower_market_buy_roses_m",
+          "name": "Flower Market: Buying Roses",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/flower_market_buy_roses__men.webp"
+        },
+        {
+          "id": "po_flower_market_bike_basket_m",
+          "name": "Flower Market: Bike Basket",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/flower_market_bike_basket__men.webp"
+        },
+        {
+          "id": "po_late_night_diner_booth_lean_w",
+          "name": "Late Night Diner: Booth Lean",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/late_night_diner_booth_lean__women.webp"
+        },
+        {
+          "id": "po_late_night_diner_shake_sip_w",
+          "name": "Late Night Diner: Shake Sip",
+          "gender": "w",
+          "scene": "https://posely-poses.pages.dev/poses/images/late_night_diner_shake_sip__women.webp"
+        },
+        {
+          "id": "po_late_night_diner_burger_hold_m",
+          "name": "Late Night Diner: Burger Hold",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/late_night_diner_burger_hold__men.webp"
+        },
+        {
+          "id": "po_late_night_diner_menu_read_m",
+          "name": "Late Night Diner: Menu Read",
+          "gender": "m",
+          "scene": "https://posely-poses.pages.dev/poses/images/late_night_diner_menu_read__men.webp"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "collectibles",
-   "title": "Collectibles",
-   "templates": [
-    {
-     "id": "co_toy_box_m",
-     "name": "Toy box",
-     "gender": "m",
-     "scene": "collectibles/co_toy_box_m.jpg"
-    },
-    {
-     "id": "co_3d_animated_m",
-     "name": "3d animated",
-     "gender": "m",
-     "scene": "collectibles/co_3d_animated_m.jpg"
-    },
-    {
-     "id": "co_trading_card_m",
-     "name": "Trading card",
-     "gender": "m",
-     "scene": "collectibles/co_trading_card_m.jpg"
-    },
-    {
-     "id": "co_comic_cover_m",
-     "name": "Comic cover",
-     "gender": "m",
-     "scene": "collectibles/co_comic_cover_m.jpg"
-    },
-    {
-     "id": "co_caricature_m",
-     "name": "Caricature",
-     "gender": "m",
-     "scene": "collectibles/co_caricature_m.jpg"
-    },
-    {
-     "id": "co_fashion_doll_w",
-     "name": "Fashion doll",
-     "gender": "w",
-     "scene": "collectibles/co_fashion_doll_w.jpg"
-    },
-    {
-     "id": "co_anime_w",
-     "name": "Anime",
-     "gender": "w",
-     "scene": "collectibles/co_anime_w.jpg"
-    },
-    {
-     "id": "co_sticker_sheet_w",
-     "name": "Sticker sheet",
-     "gender": "w",
-     "scene": "collectibles/co_sticker_sheet_w.jpg"
-    },
-    {
-     "id": "co_pop_art_w",
-     "name": "Pop art",
-     "gender": "w",
-     "scene": "collectibles/co_pop_art_w.jpg"
-    },
-    {
-     "id": "co_vinyl_figure_w",
-     "name": "Vinyl figure",
-     "gender": "w",
-     "scene": "collectibles/co_vinyl_figure_w.jpg"
-    }
-   ]
-  },
-  {
-   "id": "lofi_film",
-   "title": "Lo-fi and Film",
-   "templates": [
-    {
-     "id": "lf_35mm_park_m",
-     "name": "35mm park",
-     "gender": "m",
-     "scene": "lofi_film/lf_35mm_park_m.jpg"
-    },
-    {
-     "id": "lf_mirror_flash_m",
-     "name": "Mirror flash",
-     "gender": "m",
-     "scene": "lofi_film/lf_mirror_flash_m.jpg"
-    },
-    {
-     "id": "lf_ultrawide_m",
-     "name": "Ultrawide",
-     "gender": "m",
-     "scene": "lofi_film/lf_ultrawide_m.jpg"
-    },
-    {
-     "id": "lf_blurry_m",
-     "name": "Blurry",
-     "gender": "m",
-     "scene": "lofi_film/lf_blurry_m.jpg"
-    },
-    {
-     "id": "lf_polaroid_m",
-     "name": "Polaroid",
-     "gender": "m",
-     "scene": "lofi_film/lf_polaroid_m.jpg"
-    },
-    {
-     "id": "lf_window_light_w",
-     "name": "Window light",
-     "gender": "w",
-     "scene": "lofi_film/lf_window_light_w.jpg"
-    },
-    {
-     "id": "lf_party_flash_w",
-     "name": "Party flash",
-     "gender": "w",
-     "scene": "lofi_film/lf_party_flash_w.jpg"
-    },
-    {
-     "id": "lf_scrapbook_w",
-     "name": "Scrapbook",
-     "gender": "w",
-     "scene": "lofi_film/lf_scrapbook_w.jpg"
-    },
-    {
-     "id": "lf_disposable_beach_w",
-     "name": "Disposable beach",
-     "gender": "w",
-     "scene": "lofi_film/lf_disposable_beach_w.jpg"
-    },
-    {
-     "id": "lf_notes_candid_w",
-     "name": "Notes candid",
-     "gender": "w",
-     "scene": "lofi_film/lf_notes_candid_w.jpg"
-    }
-   ]
-  },
-  {
-   "id": "cinematic",
-   "title": "Cinematic",
-   "templates": [
-    {
-     "id": "ci_noir_m",
-     "name": "Noir",
-     "gender": "m",
-     "scene": "cinematic/ci_noir_m.jpg"
-    },
-    {
-     "id": "ci_western_m",
-     "name": "Western",
-     "gender": "m",
-     "scene": "cinematic/ci_western_m.jpg"
-    },
-    {
-     "id": "ci_spy_tuxedo_m",
-     "name": "Spy tuxedo",
-     "gender": "m",
-     "scene": "cinematic/ci_spy_tuxedo_m.jpg"
-    },
-    {
-     "id": "ci_space_m",
-     "name": "Space",
-     "gender": "m",
-     "scene": "cinematic/ci_space_m.jpg"
-    },
-    {
-     "id": "ci_neon_rain_m",
-     "name": "Neon rain",
-     "gender": "m",
-     "scene": "cinematic/ci_neon_rain_m.jpg"
-    },
-    {
-     "id": "ci_romance_rain_w",
-     "name": "Romance rain",
-     "gender": "w",
-     "scene": "cinematic/ci_romance_rain_w.jpg"
-    },
-    {
-     "id": "ci_scifi_hero_w",
-     "name": "Scifi hero",
-     "gender": "w",
-     "scene": "cinematic/ci_scifi_hero_w.jpg"
-    },
-    {
-     "id": "ci_period_w",
-     "name": "Period",
-     "gender": "w",
-     "scene": "cinematic/ci_period_w.jpg"
-    },
-    {
-     "id": "ci_thriller_car_w",
-     "name": "Thriller car",
-     "gender": "w",
-     "scene": "cinematic/ci_thriller_car_w.jpg"
-    },
-    {
-     "id": "ci_road_desert_w",
-     "name": "Road desert",
-     "gender": "w",
-     "scene": "cinematic/ci_road_desert_w.jpg"
-    }
-   ]
-  },
-  {
-   "id": "luxury",
-   "title": "Luxury",
-   "templates": [
-    {
-     "id": "lx_old_money_villa_m",
-     "name": "Old money villa",
-     "gender": "m",
-     "scene": "luxury/lx_old_money_villa_m.jpg"
-    },
-    {
-     "id": "lx_yacht_m",
-     "name": "Yacht",
-     "gender": "m",
-     "scene": "luxury/lx_yacht_m.jpg"
-    },
-    {
-     "id": "lx_private_jet_m",
-     "name": "Private jet",
-     "gender": "m",
-     "scene": "luxury/lx_private_jet_m.jpg"
-    },
-    {
-     "id": "lx_opera_m",
-     "name": "Opera",
-     "gender": "m",
-     "scene": "luxury/lx_opera_m.jpg"
-    },
-    {
-     "id": "lx_ski_chalet_m",
-     "name": "Ski chalet",
-     "gender": "m",
-     "scene": "luxury/lx_ski_chalet_m.jpg"
-    },
-    {
-     "id": "lx_magazine_w",
-     "name": "Magazine",
-     "gender": "w",
-     "scene": "luxury/lx_magazine_w.jpg"
-    },
-    {
-     "id": "lx_neo_deco_w",
-     "name": "Neo deco",
-     "gender": "w",
-     "scene": "luxury/lx_neo_deco_w.jpg"
-    },
-    {
-     "id": "lx_vamp_w",
-     "name": "Vamp",
-     "gender": "w",
-     "scene": "luxury/lx_vamp_w.jpg"
-    },
-    {
-     "id": "lx_penthouse_w",
-     "name": "Penthouse",
-     "gender": "w",
-     "scene": "luxury/lx_penthouse_w.jpg"
-    },
-    {
-     "id": "lx_paris_balcony_w",
-     "name": "Paris balcony",
-     "gender": "w",
-     "scene": "luxury/lx_paris_balcony_w.jpg"
-    }
-   ]
-  },
-  {
-   "id": "poses",
-   "title": "From the poses",
-   "templates": [
-    {
-     "id": "po_cafe_chin_rest_w",
-     "name": "Caf\u00e9: Chin Rest",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/cafe_chin_rest__women.webp"
-    },
-    {
-     "id": "po_cafe_cup_sip_w",
-     "name": "Caf\u00e9: Cup Sip",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/cafe_cup_sip__women.webp"
-    },
-    {
-     "id": "po_cafe_window_gaze_w",
-     "name": "Caf\u00e9: Window Gaze",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/cafe_window_gaze__women.webp"
-    },
-    {
-     "id": "po_cafe_chin_rest_m_m",
-     "name": "Caf\u00e9: Chin Rest",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/cafe_chin_rest_m__men.webp"
-    },
-    {
-     "id": "po_cafe_cup_sip_m_m",
-     "name": "Caf\u00e9: Cup Sip",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/cafe_cup_sip_m__men.webp"
-    },
-    {
-     "id": "po_cafe_window_gaze_m_m",
-     "name": "Caf\u00e9: Window Gaze",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/cafe_window_gaze_m__men.webp"
-    },
-    {
-     "id": "po_car_driver_seat_w",
-     "name": "Car: Driver Seat",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/car_driver_seat__women.webp"
-    },
-    {
-     "id": "po_car_window_out_w",
-     "name": "Car: Window Lean",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/car_window_out__women.webp"
-    },
-    {
-     "id": "po_car_driver_seat_m_m",
-     "name": "Car: Driver Seat",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/car_driver_seat_m__men.webp"
-    },
-    {
-     "id": "po_car_window_out_m_m",
-     "name": "Car: Window Lean",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/car_window_out_m__men.webp"
-    },
-    {
-     "id": "po_bday_cake_chin_w",
-     "name": "Birthday: Cake Chin Rest",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/bday_cake_chin__women.webp"
-    },
-    {
-     "id": "po_bday_cake_chin_m_m",
-     "name": "Birthday: Cake Chin Rest",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/bday_cake_chin_m__men.webp"
-    },
-    {
-     "id": "po_bday_blow_candles_m_m",
-     "name": "Birthday: Blow the Candles",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/bday_blow_candles_m__men.webp"
-    },
-    {
-     "id": "po_wedding_toast_w",
-     "name": "Wedding Guest: Champagne Toast",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/wedding_toast__women.webp"
-    },
-    {
-     "id": "po_wedding_toast_m_m",
-     "name": "Wedding Guest: Champagne Toast",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/wedding_toast_m__men.webp"
-    },
-    {
-     "id": "po_grad_stole_fix_w",
-     "name": "Graduation: Stole Adjust",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/grad_stole_fix__women.webp"
-    },
-    {
-     "id": "po_grad_stole_fix_m_m",
-     "name": "Graduation: Stole Adjust",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/grad_stole_fix_m__men.webp"
-    },
-    {
-     "id": "po_book_m_stack_carry_m",
-     "name": "Bookstore: Book Stack",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/book_m_stack_carry__men.webp"
-    },
-    {
-     "id": "po_subway_seat_window_w",
-     "name": "Subway & Train: Window Seat",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/subway_seat_window__women.webp"
-    },
-    {
-     "id": "po_plane_window_seat_w",
-     "name": "Airport & Plane: Window Seat",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/plane_window_seat__women.webp"
-    },
-    {
-     "id": "po_rooftop_dinner_w",
-     "name": "Rooftop: Rooftop Dinner",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/rooftop_dinner__women.webp"
-    },
-    {
-     "id": "po_laundry_door_peek_w",
-     "name": "Laundromat: Door Peek",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/laundry_door_peek__women.webp"
-    },
-    {
-     "id": "po_laundry_m_folding_m",
-     "name": "Laundromat: Folding Table",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/laundry_m_folding__men.webp"
-    },
-    {
-     "id": "po_concert_m_crowd_jump_m",
-     "name": "Concert & Festival: Crowd Jump",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/concert_m_crowd_jump__men.webp"
-    },
-    {
-     "id": "po_festival_m_wristband_m",
-     "name": "Concert & Festival: Wristband Shot",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/festival_m_wristband__men.webp"
-    },
-    {
-     "id": "po_tennis_m_balls_hold_m",
-     "name": "Tennis Court: Ball Hold",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/tennis_m_balls_hold__men.webp"
-    },
-    {
-     "id": "po_picnic_pour_w",
-     "name": "Picnic: Pour a Glass",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/picnic_pour__women.webp"
-    },
-    {
-     "id": "po_picnic_m_slice_m",
-     "name": "Picnic: Watermelon Bite",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/picnic_m_slice__men.webp"
-    },
-    {
-     "id": "po_snow_catch_flakes_w",
-     "name": "Snow Day: Catch Snowflakes",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/snow_catch_flakes__women.webp"
-    },
-    {
-     "id": "po_snow_cabin_mug_w",
-     "name": "Snow Day: Cabin Mug",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/snow_cabin_mug__women.webp"
-    },
-    {
-     "id": "po_rain_umbrella_look_w",
-     "name": "Rainy Day: Umbrella Look",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/rain_umbrella_look__women.webp"
-    },
-    {
-     "id": "po_rain_window_sit_w",
-     "name": "Rainy Day: Rainy Window",
-     "gender": "w",
-     "scene": "https://posely-poses.pages.dev/poses/images/rain_window_sit__women.webp"
-    },
-    {
-     "id": "po_rain_m_cafe_window_m",
-     "name": "Rainy Day: Window Watch",
-     "gender": "m",
-     "scene": "https://posely-poses.pages.dev/poses/images/rain_m_cafe_window__men.webp"
-    }
-   ]
-  }
- ]
+  ]
 }

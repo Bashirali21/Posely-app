@@ -130,4 +130,5 @@
     <string name="splash_tag_mirror">मिरर सेल्फ़ी</string>
     <string name="splash_tag_cafe">कैफ़े</string>
     <string name="splash_tag_night">नाइट आउट</string>
+    <string name="template_sample_photos_title">या सैंपल फ़ोटो चुनें</string>
 </resources>

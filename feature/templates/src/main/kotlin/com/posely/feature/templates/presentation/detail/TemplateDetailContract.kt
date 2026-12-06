@@ -9,7 +9,7 @@ import com.posely.data.templates.domain.model.Template
 enum class DetailPhase { Idle, Generating, Done }
 
 /** Why the last attempt gave no photo; each maps to a plain message. */
-enum class FailureKind { BlockedInput, BlockedOutput, BlockedText, NoTriesLeft, SlowDown, Unavailable, NotConfigured, BadPhoto, SafetyUnavailable }
+enum class FailureKind { BlockedInput, BlockedOutput, BlockedText, NoTriesLeft, SlowDown, Unavailable, NotConfigured, BadPhoto, SafetyUnavailable, TextNeeded }
 
 class TemplateDetailUiState(
     val template: Template? = null,

@@ -1,0 +1,505 @@
+{
+  "category": {
+    "id": "flower_market",
+    "name": "Flower Market",
+    "color": "#F783AC",
+    "order": 32,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a flower market in soft daylight",
+    "season": null
+  },
+  "research": "Trend notes: tulip bouquets, hiding behind flowers, smelling blooms, carrying paper-wrapped bunches.",
+  "poses": [
+    {
+      "id": "flower_market_bouquet_hide",
+      "name": "Bouquet Hide",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "bouquet over the lower face",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "shoulders in",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold a bouquet up to your chin",
+        "Look at the camera over the flowers",
+        "Pull your shoulders in"
+      ],
+      "prompt": {
+        "action": "holds a big bouquet of tulips up to cover the lower face, looking at the camera over the flowers",
+        "outfit": {
+          "women": "a white shirt and a light cardigan"
+        },
+        "scene": "A flower market with buckets of colorful flowers behind, soft daylight"
+      }
+    },
+    {
+      "id": "flower_market_smell_bloom",
+      "name": "Smell The Blooms",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "lean in",
+          "anchor": "head"
+        },
+        {
+          "text": "hold a stem",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "eyes closed",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean in to smell a flower",
+        "Hold a stem gently",
+        "Close your eyes"
+      ],
+      "prompt": {
+        "action": "leans in to smell a flower held in one hand with eyes closed, bending slightly forward",
+        "outfit": {
+          "women": "a knit top and a long skirt"
+        },
+        "scene": "A flower stall with buckets of peonies and tulips, soft daylight"
+      }
+    },
+    {
+      "id": "flower_market_market_carry",
+      "name": "Market Carry",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "carry the bouquet",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "walk past the stalls",
+          "anchor": "legs"
+        },
+        {
+          "text": "look at the flowers",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Carry a paper-wrapped bouquet",
+        "Walk past the stalls",
+        "Look at the flowers on the side"
+      ],
+      "prompt": {
+        "action": "walks past flower stalls carrying a paper-wrapped bouquet in the crook of one arm, looking at the flowers beside, other hand holding a tote bag",
+        "outfit": {
+          "women": "a linen dress and flat sandals"
+        },
+        "scene": "A busy flower market street with buckets of blooms, sunny morning"
+      }
+    },
+    {
+      "id": "flower_market_crouch_buckets",
+      "name": "Crouch By Buckets",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "crouching",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "crouch low",
+          "anchor": "legs"
+        },
+        {
+          "text": "touch a flower",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Crouch next to the flower buckets",
+        "Touch a flower with one hand",
+        "Look at the camera and smile"
+      ],
+      "prompt": {
+        "action": "crouches next to buckets of tulips touching a flower with one hand, looking at the camera with a smile",
+        "outfit": {
+          "women": "a sundress and white sneakers"
+        },
+        "scene": "Rows of flower buckets on a sunny market pavement"
+      }
+    },
+    {
+      "id": "flower_market_arm_full",
+      "name": "Armful",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hug the flowers",
+          "anchor": "hands"
+        },
+        {
+          "text": "rest your cheek on them",
+          "anchor": "head"
+        },
+        {
+          "text": "eyes closed",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hug a big armful of flowers",
+        "Rest your cheek on the blooms",
+        "Close your eyes and smile"
+      ],
+      "prompt": {
+        "action": "hugs a huge armful of fresh flowers resting the cheek on them, eyes closed with a happy smile",
+        "outfit": {
+          "women": "a pastel knit and a long skirt"
+        },
+        "scene": "A flower market stall with white and pink blooms, soft daylight"
+      }
+    },
+    {
+      "id": "flower_market_wrap_paper",
+      "name": "Wrap It Up",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "pay at the stall",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hold the flowers",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "laugh",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand at the stall holding your flowers",
+        "Hand over the money",
+        "Laugh with the florist"
+      ],
+      "prompt": {
+        "action": "stands at a flower stall holding a wrapped bouquet in one hand and handing money with the other, laughing at someone off camera",
+        "outfit": {
+          "women": "a striped shirt and a long skirt"
+        },
+        "scene": "A flower stall with a florist's counter and buckets, sunny"
+      }
+    },
+    {
+      "id": "flower_market_buy_roses",
+      "name": "Buying Roses",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold a bunch up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the florist",
+          "anchor": "head"
+        },
+        {
+          "text": "wallet in the other hand",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Hold a bunch of roses",
+        "Look at the florist",
+        "Smile as you pay"
+      ],
+      "prompt": {
+        "action": "holds up a bunch of red roses in one hand while looking at a florist off camera, smiling",
+        "outfit": {
+          "men": "a light blue shirt and a beige jacket"
+        },
+        "scene": "A flower market stall with buckets of roses, sunny morning"
+      }
+    },
+    {
+      "id": "flower_market_bike_basket",
+      "name": "Bike Basket",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "hand on the handlebar",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "flowers in the basket",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand with your bike",
+        "Put the flowers in the basket",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "stands next to a bicycle with a basket full of fresh flowers, one hand on the handlebar, looking at the camera",
+        "outfit": {
+          "men": "a linen shirt and light trousers"
+        },
+        "scene": "A sunny cobblestone street next to a flower market"
+      }
+    },
+    {
+      "id": "flower_market_sniff_sunflower",
+      "name": "Sunflower Sniff",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold a sunflower",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "scrunch your nose",
+          "anchor": "head"
+        },
+        {
+          "text": "lean in",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold a big sunflower",
+        "Lean in and sniff it",
+        "Scrunch your nose"
+      ],
+      "prompt": {
+        "action": "holds a big sunflower close to the face scrunching the nose in a playful sniff",
+        "outfit": {
+          "men": "a white tee and an open shirt"
+        },
+        "scene": "A flower market with rows of sunflowers, bright sunshine"
+      }
+    },
+    {
+      "id": "flower_market_tulip_row",
+      "name": "Tulip Row",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "no-face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "walk between the rows",
+          "anchor": "legs"
+        },
+        {
+          "text": "hands behind you",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the flowers",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk between rows of flowers",
+        "Hands clasped behind your back",
+        "Look down at the blooms"
+      ],
+      "prompt": {
+        "action": "walks between rows of colorful tulips with hands clasped behind the back, looking down at the blooms, seen from the side",
+        "outfit": {
+          "men": "a cream knit sweater and trousers"
+        },
+        "scene": "A tulip field or market rows of tulips in soft daylight"
+      }
+    },
+    {
+      "id": "flower_market_stem_trim",
+      "name": "Stem Trim",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "candid",
+        "no-face"
+      ],
+      "hints": [
+        {
+          "text": "hold the scissors",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hold the stems",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "look at the cut",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold a handful of stems",
+        "Trim them with scissors",
+        "Look closely at the cut"
+      ],
+      "prompt": {
+        "action": "trims the stems of a bouquet with scissors, looking at the cut closely, a workbench with flowers around",
+        "outfit": {
+          "men": "an apron over a plain tee"
+        },
+        "scene": "A florist workbench with flowers and paper, soft daylight"
+      }
+    },
+    {
+      "id": "flower_market_bucket_carry",
+      "name": "Bucket Carry",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "carry the bucket",
+          "anchor": "hands"
+        },
+        {
+          "text": "lean away to balance",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "walk with a smile",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Carry a heavy bucket of flowers",
+        "Lean away to balance",
+        "Walk with a smile"
+      ],
+      "prompt": {
+        "action": "carries a heavy bucket full of flowers in one hand leaning slightly away to balance, walking with a smile",
+        "outfit": {
+          "men": "a rolled-sleeve shirt and work trousers"
+        },
+        "scene": "A flower market lane with buckets of blooms, morning light"
+      }
+    }
+  ]
+}

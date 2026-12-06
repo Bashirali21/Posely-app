@@ -1,0 +1,293 @@
+{
+ "note": "Batch 3 styles read from the user's screenshots (Documents/styless, public likes/comments as shown). Own prompts, no copied images/text; no celebrity names.",
+ "styles": [
+  {
+   "id": "low_key_shadow",
+   "name": "Dark shadow portrait",
+   "source_likes": 4200,
+   "source_comments": 9300,
+   "prompt": "A dark, moody low-key portrait of {p}, a single hard beam of light cutting across the face from one side, deep black shadows swallowing the rest, tousled hair falling over the forehead, intense calm gaze, black knit sweater, rich skin texture.",
+   "variants": [
+    "face tilted up, chin raised, light across one eye",
+    "looking down at the camera from above, hair over the brow",
+    "face half turned away, a sliver of light on the cheekbone",
+    "head resting on one hand, light grazing the nose and lips"
+   ],
+   "photo": true,
+   "mode": "swap",
+   "group": "portrait",
+   "guidance": "Dark moody low-key portrait of the person: one hard beam of light cutting across the face, deep black shadows, tousled hair over the forehead, black knit sweater, intense calm gaze, rich real skin texture, cinematic."
+  },
+  {
+   "id": "color_pop_crowd",
+   "name": "Color pop in the crowd",
+   "source_likes": 4100,
+   "source_comments": 5700,
+   "prompt": "A black-and-white street photograph of a dense crowd of people on a city street in Paris, everyone in monochrome and slightly blurred, and {p} in the middle of the crowd sharp and in full color, wearing one vivid bright coat (acid green or tangerine orange), the only color in the frame, shallow depth of field.",
+   "variants": [
+    "acid-green coat and black sunglasses, looking at the camera",
+    "tangerine-orange jacket, looking off to the side",
+    "red trench coat, walking toward the camera",
+    "cobalt-blue puffer jacket, hands in pockets, standing still"
+   ],
+   "photo": true,
+   "mode": "swap",
+   "group": "bw",
+   "guidance": "Photoreal street photo: the person stands in a dense crowd that is all black-and-white and slightly motion-blurred, while the person alone is sharp and in full color in one vivid bright coat (acid green or tangerine orange) — the only color in the frame; shallow depth of field."
+  },
+  {
+   "id": "watercolor_half",
+   "name": "Watercolor painting",
+   "source_likes": 3300,
+   "source_comments": 3200,
+   "prompt": "A soft hand-painted watercolor and fine-pen ink illustration on cream paper of {p} on a sunny Mediterranean coastal road beside a vintage red convertible, loose translucent washes, delicate ink lines, a charming storybook look. One single illustration, not a photograph, no second image, no split.",
+   "variants": [
+    "sitting on the car hood, laughing",
+    "standing by the car door, hand shading the eyes",
+    "leaning on the windshield, looking back over the shoulder",
+    "sitting on the open trunk with legs dangling"
+   ],
+   "photo": false,
+   "mode": "effect",
+   "group": "drawn",
+   "guidance": "Redraw this photo as a single soft hand-painted watercolor and fine-pen ink illustration on cream paper: loose translucent washes, delicate ink lines, keep the same person, face, hair, clothes and pose. Output only the illustration, not the photo, no split image."
+  },
+  {
+   "id": "amber_field",
+   "name": "Amber field",
+   "source_likes": 2600,
+   "source_comments": 4100,
+   "prompt": "A cinematic fashion photograph of {p} in a long tailored camel overcoat standing in a field of tall golden grass at sunset, the grass glowing amber in the foreground as soft blur, warm backlight rim on the hair and profile, grainy 35mm film look, quiet powerful mood.",
+   "variants": [
+    "profile view looking into the sun, grass blurred in front",
+    "walking through the field in a blurred streak, coat flowing",
+    "standing still, face turned toward the camera, backlit hair",
+    "sitting low in the grass, looking over the shoulder"
+   ],
+   "photo": true,
+   "mode": "swap",
+   "group": "warm",
+   "guidance": "Cinematic fashion photo: the person in a long camel overcoat in a field of tall golden grass at sunset, amber grass glowing as soft foreground blur, warm backlit rim light, grainy 35mm film, quiet powerful mood."
+  },
+  {
+   "id": "flat_illustration",
+   "name": "Flat vector illustration",
+   "source_likes": 1900,
+   "source_comments": 4200,
+   "prompt": "A bold flat editorial vector illustration of {p} sitting cross-legged in baggy trousers, a white tank top and chunky sneakers with a hand on the cheek, confident clean outlines, limited flat colors, a soft cloud shape behind them, off-white background. One single illustration, not a photograph, no second image, no split.",
+   "variants": [
+    "sitting cross-legged, chin on hand",
+    "sitting with knees up, arms wrapped around the legs",
+    "lying on the side propped on an elbow",
+    "sitting back leaning on both hands, legs stretched out"
+   ],
+   "photo": false,
+   "mode": "effect",
+   "group": "drawn",
+   "guidance": "Redraw this photo as a single bold flat editorial vector illustration: confident clean outlines, limited flat colors, a soft cloud shape behind, off-white background, keep the same person, face, hair, clothes and pose. Output only the illustration, not the photo, no split image."
+  },
+  {
+   "id": "gel_portrait",
+   "name": "Pink-blue gel portrait",
+   "source_likes": 1500,
+   "source_comments": 2500,
+   "prompt": "A glossy studio beauty portrait of {p} against a seamless dark backdrop, lit by two colored gels: hot magenta on one side of the face and electric blue on the other, a black t-shirt, glossy lips, skin glowing, hair flowing, looking straight into the camera.",
+   "variants": [
+    "face front, magenta left, blue right",
+    "three-quarter turn, hair across the shoulder",
+    "head tilted, eyes to the camera, hand touching the jaw",
+    "close crop on face and shoulders, hair blowing"
+   ],
+   "photo": true,
+   "mode": "swap",
+   "group": "cinema",
+   "guidance": "Glossy studio beauty portrait: the person in front of a dark backdrop lit by two colored gels, hot magenta on one side and electric blue on the other, black t-shirt, glowing skin, looking straight into the camera."
+  },
+  {
+   "id": "ghost_motion",
+   "name": "Ghost in motion",
+   "source_likes": 1100,
+   "source_comments": 1400,
+   "prompt": "A high-fashion photograph on a seamless pale grey studio background of {p} caught mid-stride, the body dissolving into long white-and-black motion-blur streaks, sheer oversized translucent layers flowing around the figure, only the head and one shoe sharp, minimal and editorial.",
+   "variants": [
+    "running left to right, sheer jacket flying",
+    "spinning, a huge translucent skirt of fabric swirling",
+    "jumping, fabric trailing behind in the air",
+    "walking fast toward the camera, coat billowing, blurred"
+   ],
+   "photo": true,
+   "mode": "swap",
+   "group": "bw",
+   "guidance": "High-fashion studio photo on a pale grey background: the person caught mid-stride, body dissolving into long white-and-black motion-blur streaks with sheer oversized translucent layers flowing around, only the face sharp, minimal and editorial."
+  },
+  {
+   "id": "golden_window",
+   "name": "Golden window light",
+   "source_likes": 941,
+   "source_comments": 100,
+   "prompt": "An intimate editorial portrait of {p} with warm golden window light falling across half the face, a soft draped cream cloth in the foreground, large gold jhumka-style earrings or a gold chain, glowing skin, dark warm shadows, a hand near the face, soft film grain, eyes looking into the lens.",
+   "variants": [
+    "peeking from behind a cream drape, one hand near the cheek",
+    "looking over the drape at the camera, side light",
+    "face in a patch of sunlight, eyes closed softly",
+    "resting the cheek on a hand, window light on the eyes"
+   ],
+   "photo": true,
+   "mode": "swap",
+   "group": "warm",
+   "guidance": "Intimate editorial portrait: the person with warm golden window light across half the face, a soft cream drape in the foreground, a gold chain or earrings, glowing skin, dark warm shadows, soft film grain."
+  },
+  {
+   "id": "giant_head",
+   "name": "Sitting on my giant head",
+   "source_likes": 707,
+   "source_comments": 170,
+   "prompt": "A playful surreal studio photograph: {p} in a plain beige t-shirt, light jeans and white sneakers sitting casually on top of an enormous oversized version of their own head lying on its side on a seamless beige floor, the giant head wearing yellow tinted glasses and with eyes closed, soft studio light, a photography backdrop stand visible at the edge.",
+   "variants": [
+    "sitting on the giant head, legs dangling, smiling",
+    "leaning back on one hand, ankles crossed",
+    "sitting cross-legged on top, chin on hand",
+    "standing with one foot on the giant cheek, hand on hip"
+   ],
+   "photo": true,
+   "mode": "swap",
+   "group": "portrait",
+   "guidance": "Playful surreal studio photo: the person in a plain tee, light jeans and white sneakers sitting casually on top of an enormous oversized version of their own head lying on its side on a seamless beige floor; same face on the giant head, soft studio light."
+  },
+  {
+   "id": "triptych",
+   "name": "Cinematic triptych",
+   "source_likes": 656,
+   "source_comments": 1900,
+   "prompt": "A cinematic triptych in one tall image with three stacked frames: the top frame a medium shot of {p} in a dark room with a hand through the hair, the middle frame an extreme close-up of the eye and nose in warm side light, the bottom frame a wide shot of the figure standing in the dark, ember-orange low-key light, moody film grade, thin black borders between the frames.",
+   "variants": [
+    "black tee, one hand through the hair, warm ember light",
+    "dark jacket, looking down, a glint of light on the eye",
+    "white shirt, standing still in a dark doorway",
+    "a long coat, looking away, orange rim light"
+   ],
+   "photo": true,
+   "mode": "swap",
+   "group": "cinema",
+   "guidance": "A cinematic triptych in one tall image with three stacked frames of the person: a medium shot, an extreme close-up of the eye, and a wide shot in a dark room, ember-orange low-key light, moody film grade, thin black borders."
+  },
+  {
+   "id": "crayon_sketch",
+   "name": "Crayon sketch duo",
+   "source_likes": 589,
+   "source_comments": 1200,
+   "prompt": "A hand-drawn crayon and colored-pencil sketch on cream paper of {p} and their reflection in a lift mirror, scribbly loose lines, saturated yellow, blue and brown strokes, graphic t-shirt, casual pose holding a phone, naive charming art style, a cartoon drawing and not a photo.",
+   "variants": [
+    "taking a mirror selfie in a lift, peace sign",
+    "leaning against the lift wall, holding a coffee",
+    "laughing, looking at the phone in a puffer jacket",
+    "striking a pose with sunglasses and a camera"
+   ],
+   "photo": false,
+   "mode": "effect",
+   "group": "drawn",
+   "guidance": "Turn this photo into a hand-drawn crayon and colored-pencil sketch on cream paper: scribbly loose lines, saturated yellow, blue and brown strokes, naive charming art style, keep the same face, hair, clothes and pose; a drawing, not a photo."
+  },
+  {
+   "id": "gta_art",
+   "name": "Game poster art",
+   "source_likes": 547,
+   "source_comments": 914,
+   "prompt": "A vivid painted video-game loading-screen style illustration of {p} in oversized streetwear at golden hour, with a big Ferris wheel and a sunset sky behind, warm saturated colors, thick clean outlines, soft painterly shading, glowing sky, stylized but recognizable face.",
+   "variants": [
+    "standing with arms relaxed, in front of the Ferris wheel",
+    "sitting on the edge of a sports car at the sea at sunset",
+    "sitting on a street curb with headphones and a tennis racket",
+    "leaning on a railing looking at the sunset"
+   ],
+   "photo": false,
+   "mode": "swap",
+   "group": "drawn",
+   "guidance": "Painted video-game loading-screen style illustration of the person in oversized streetwear at golden hour, a big Ferris wheel and a sunset sky behind, warm saturated colors, thick clean outlines, soft painterly shading, stylized but recognizable face."
+  },
+  {
+   "id": "photobooth_grid",
+   "name": "Photo booth grid",
+   "source_likes": 398,
+   "source_comments": 665,
+   "prompt": "A vintage black-and-white photo-booth contact sheet of {p}: a 3 by 4 grid of twelve small frames of the same face, each with a different goofy or charming expression (kiss, wink, tongue out, hand on cheek, finger on lips, laugh), cream border, film grain, high contrast monochrome.",
+   "variants": [
+    "close faces, hand on cheek and wink",
+    "with a beanie, funny faces, tongue out",
+    "finger on the lips and a kiss, hair over the eyes",
+    "laughing, hands framing the face, looking sideways"
+   ],
+   "photo": true,
+   "mode": "swap",
+   "group": "bw",
+   "guidance": "A vintage black-and-white photo-booth contact sheet of the person: a grid of twelve small frames of the same face, each with a different expression (kiss, wink, tongue out, hand on cheek, finger on lips, laugh), cream border, film grain, high-contrast monochrome."
+  },
+  {
+   "id": "pool_hall",
+   "name": "Billiards night",
+   "source_likes": 314,
+   "source_comments": 581,
+   "prompt": "An ultra-realistic cinematic portrait of {p} leaning over a green felt pool table in a dark wood-paneled billiards hall, a warm pendant lamp glowing overhead, balls blurred in the foreground, focused intense look at the camera, dark fitted shirt, shallow depth of field, moody warm shadows.",
+   "variants": [
+    "lining up a shot, eyes to the camera",
+    "standing tall holding the cue, wood-paneled room behind",
+    "leaning on the table, chalking the cue",
+    "seated on a leather chair beside the table, cue across the knees"
+   ],
+   "photo": true,
+   "mode": "swap",
+   "group": "cinema",
+   "guidance": "Ultra-realistic cinematic portrait: the person leaning over a green felt pool table in a dark wood-paneled billiards hall, a warm pendant lamp glowing overhead, balls blurred in the foreground, intense look at the camera, shallow depth of field."
+  },
+  {
+   "id": "beauty_campaign",
+   "name": "Beauty campaign",
+   "source_likes": 246,
+   "source_comments": 803,
+   "prompt": "A bright, high-end beauty campaign close-up of {p} against a clean white backdrop, glowing dewy skin with a rosy blush on the cheeks, glossy lips, hands framing the face, a fun expression, soft frontal beauty light, crisp magazine retouching but real skin texture.",
+   "variants": [
+    "hands pressed on both cheeks, lips in a kiss",
+    "one eye winking, hand on the cheek",
+    "face half hidden in a white knit turtleneck",
+    "laughing with the tongue out, shoulder up"
+   ],
+   "photo": true,
+   "mode": "swap",
+   "group": "portrait",
+   "guidance": "Bright high-end beauty campaign close-up of the person against a clean white backdrop: glowing dewy skin, rosy blush, glossy lips, hands framing the face, a fun expression, soft frontal light, real skin texture."
+  },
+  {
+   "id": "cobalt_blur",
+   "name": "Cobalt blur",
+   "source_likes": 265,
+   "source_comments": 403,
+   "prompt": "A striking editorial photograph of {p} in profile in a long black coat and a black cap against a saturated cobalt-blue backdrop, walking so that the body smears into a soft horizontal motion blur while the face stays fairly sharp, a faint haze of blue fog, minimal and graphic.",
+   "variants": [
+    "walking in profile, motion smear behind",
+    "standing in profile, head slightly lowered, black cap",
+    "turning the head toward the camera, coat swirling",
+    "hands in pockets, walking, wavy hair, blue fog"
+   ],
+   "photo": true,
+   "mode": "swap",
+   "group": "cinema",
+   "guidance": "Striking editorial photo: the person in profile in a long black coat against a saturated cobalt-blue backdrop, the body smearing into a soft horizontal motion blur while the face stays fairly sharp, faint blue haze, minimal and graphic."
+  },
+  {
+   "id": "my_weather",
+   "name": "My weather today",
+   "source_likes": 5000,
+   "source_comments": 3000,
+   "photo": true,
+   "mode": "swap",
+   "group": "cinema",
+   "count": 1,
+   "gender": "w",
+   "prompt": "A surreal cinematic photograph: {p} in a yellow raincoat standing in the middle of a bright sunny golden wheat field under a clear blue sky, and directly above only their head floats one small dense grey storm cloud, a personal cloud that rains soft silver rain only on them, a tiny flash of lightning inside the cloud, the wet raincoat and glistening hair, while the whole rest of the world around them stays dry and sunlit, the person looking up at the cloud with a funny resigned half-smile, whimsical but photorealistic, sharp, warm light, film look.",
+   "variants": [
+    "looking up at their own little rain cloud"
+   ],
+   "guidance": "Surreal cinematic photo: the person in a yellow raincoat stands in a bright sunny golden field under a clear blue sky, and directly above only their head floats one small dense grey storm cloud, their own personal cloud, raining soft silver rain only on them with a tiny flash of lightning inside it; the rest of the world stays dry and sunlit; a funny resigned half-smile; whimsical but photorealistic, warm light, film look."
+  }
+ ]
+}

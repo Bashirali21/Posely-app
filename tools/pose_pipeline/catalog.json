@@ -200,6 +200,70 @@
       "season": null,
       "order": 25,
       "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, outside on a rainy day"
+    },
+    {
+      "id": "christmas_market",
+      "name": "Christmas Market",
+      "color": "#FF6B6B",
+      "order": 26,
+      "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, at an evening Christmas market",
+      "season": null
+    },
+    {
+      "id": "cozy_holiday",
+      "name": "Cozy Holiday",
+      "color": "#E76F51",
+      "order": 27,
+      "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a cozy living room at Christmas",
+      "season": null
+    },
+    {
+      "id": "new_years_eve",
+      "name": "New Year's Eve",
+      "color": "#F59F00",
+      "order": 28,
+      "shot": "Photo taken by a friend on an iPhone with the flash on, at eye level from a few steps away, at a New Year's Eve party",
+      "season": null
+    },
+    {
+      "id": "winter_walk",
+      "name": "Winter Walk",
+      "color": "#A5D8FF",
+      "order": 29,
+      "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a snowy city street in daytime",
+      "season": null
+    },
+    {
+      "id": "photo_dump",
+      "name": "Photo Dump",
+      "color": "#FF8787",
+      "order": 30,
+      "shot": "Candid photo taken by a friend on an iPhone, slightly off-center and a little imperfect like a real photo dump post",
+      "season": null
+    },
+    {
+      "id": "record_shop",
+      "name": "Record Shop & Thrift",
+      "color": "#B08968",
+      "order": 31,
+      "shot": "Photo taken by a friend on a film-style iPhone camera at eye level from a few steps away, in a record store",
+      "season": null
+    },
+    {
+      "id": "flower_market",
+      "name": "Flower Market",
+      "color": "#F783AC",
+      "order": 32,
+      "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a flower market in soft daylight",
+      "season": null
+    },
+    {
+      "id": "late_night_diner",
+      "name": "Late Night Diner",
+      "color": "#FFA94D",
+      "order": 33,
+      "shot": "Photo taken by a friend on an iPhone with a harsh flash at eye level across the table, in a late-night diner",
+      "season": null
     }
   ],
   "poses": [
@@ -8372,6 +8436,4038 @@
         },
         "scene": "Rainy park with green trees, raindrops visible"
       }
+    },
+    {
+      "id": "christmas_market_mug_warmth",
+      "category": "christmas_market",
+      "name": "Mug Warmth",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "cozy"
+      ],
+      "hints": [
+        {
+          "text": "both hands on the mug",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "shoulders relaxed",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold a hot drink with both hands",
+        "Look at the camera over the mug",
+        "Let the lights glow behind you"
+      ],
+      "prompt": {
+        "action": "stands at a Christmas market holding a steaming mug with both hands close to the chest, looking at the camera with a soft smile",
+        "outfit": {
+          "women": "a cream wool coat, a red scarf, a knit beanie"
+        },
+        "scene": "Wooden market stalls with warm string lights and blurred crowds in the evening"
+      }
+    },
+    {
+      "id": "christmas_market_stall_browse",
+      "category": "christmas_market",
+      "name": "Stall Browse",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "pick up an ornament",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look down at it",
+          "anchor": "head"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand at a stall and pick up a small ornament",
+        "Look at it, not the camera",
+        "Shift your weight to one leg"
+      ],
+      "prompt": {
+        "action": "stands at a market stall holding a glass ornament up in one hand and looking down at it, other hand in the coat pocket",
+        "outfit": {
+          "women": "a camel coat, a plaid scarf, black boots"
+        },
+        "scene": "A market stall full of ornaments and lights, evening, soft glow"
+      }
+    },
+    {
+      "id": "christmas_market_lights_walk",
+      "category": "christmas_market",
+      "name": "Lights Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "walk slowly",
+          "anchor": "legs"
+        },
+        {
+          "text": "hands in pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "glance to the side",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk slowly down the aisle of stalls",
+        "Hands in your coat pockets",
+        "Glance sideways as you pass the lights"
+      ],
+      "prompt": {
+        "action": "walks slowly down a lit Christmas market aisle with both hands in coat pockets, glancing to one side",
+        "outfit": {
+          "women": "a long black coat, a cream scarf, white sneakers"
+        },
+        "scene": "A Christmas market aisle with string lights overhead and stalls on both sides at dusk"
+      }
+    },
+    {
+      "id": "christmas_market_sweet_treat",
+      "category": "christmas_market",
+      "name": "Sweet Treat",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold the treat up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "big bite",
+          "anchor": "head"
+        },
+        {
+          "text": "other hand on your chest",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Hold a sweet treat near your mouth",
+        "Take a big happy bite",
+        "Rest your other hand on your chest"
+      ],
+      "prompt": {
+        "action": "takes a bite of a warm cinnamon pastry held in one hand, eyes closed with a happy expression",
+        "outfit": {
+          "women": "a red knit sweater, a white beanie"
+        },
+        "scene": "Beside a food stall at a Christmas market, steam and string lights in the background"
+      }
+    },
+    {
+      "id": "christmas_market_tree_lean",
+      "category": "christmas_market",
+      "name": "Tree Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "lean on the railing",
+          "anchor": "hips"
+        },
+        {
+          "text": "cross your ankles",
+          "anchor": "feet"
+        },
+        {
+          "text": "look off to the side",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean back on a railing near the big tree",
+        "Cross your ankles",
+        "Look off to the side"
+      ],
+      "prompt": {
+        "action": "leans back against a wooden railing in front of a large lit Christmas tree, ankles crossed, looking off to the side",
+        "outfit": {
+          "women": "a black puffer coat, a red beanie, jeans and boots"
+        },
+        "scene": "A big decorated Christmas tree glowing in a town square in the evening"
+      }
+    },
+    {
+      "id": "christmas_market_scarf_wrap",
+      "category": "christmas_market",
+      "name": "Scarf Wrap",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "pull the scarf up",
+          "anchor": "hands"
+        },
+        {
+          "text": "eyes to the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "shoulders in",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Pull your scarf up to your chin",
+        "Look at the camera with your eyes",
+        "Pull your shoulders in a little"
+      ],
+      "prompt": {
+        "action": "pulls a thick scarf up towards the chin with both hands, looking at the camera, cold cheeks",
+        "outfit": {
+          "women": "a beige coat and a big chunky knit scarf"
+        },
+        "scene": "A Christmas market in the evening with warm lights blurred behind"
+      }
+    },
+    {
+      "id": "christmas_market_chestnut_share",
+      "category": "christmas_market",
+      "name": "Chestnut Share",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold the cone out",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "grin at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "other hand in pocket",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Hold a paper cone of roasted chestnuts",
+        "Offer it towards the camera",
+        "Grin"
+      ],
+      "prompt": {
+        "action": "holds out a paper cone of roasted chestnuts towards the camera with one hand, grinning, the other hand in the coat pocket",
+        "outfit": {
+          "men": "a navy peacoat and a grey scarf"
+        },
+        "scene": "A Christmas market stall selling roasted chestnuts with steam and string lights in the evening"
+      }
+    },
+    {
+      "id": "christmas_market_cheers_mug",
+      "category": "christmas_market",
+      "name": "Cheers Mug",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "raise the mug",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "slight lean in",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Raise your mug towards the camera",
+        "Lean in a little",
+        "Look at the camera and smile"
+      ],
+      "prompt": {
+        "action": "raises a steaming mug towards the camera in a cheers, leaning in slightly with a warm smile",
+        "outfit": {
+          "men": "a dark green parka and a beanie"
+        },
+        "scene": "A busy Christmas market in the evening with warm string lights blurred behind"
+      }
+    },
+    {
+      "id": "christmas_market_hat_try",
+      "category": "christmas_market",
+      "name": "Hat Try-On",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "adjust the hat",
+          "anchor": "hands"
+        },
+        {
+          "text": "look in the little mirror",
+          "anchor": "head"
+        },
+        {
+          "text": "elbows out",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Try on a knit hat at a stall",
+        "Adjust it with both hands",
+        "Check the little mirror"
+      ],
+      "prompt": {
+        "action": "tries on a knit hat at a market stall adjusting it with both hands while looking into a small mirror on the stall",
+        "outfit": {
+          "men": "a grey wool coat over a hoodie"
+        },
+        "scene": "A Christmas market stall selling knitted hats under string lights, evening"
+      }
+    },
+    {
+      "id": "christmas_market_bridge_view",
+      "category": "christmas_market",
+      "name": "Bridge View",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "lean on the rail",
+          "anchor": "hips"
+        },
+        {
+          "text": "mug in one hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the lights",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean on a stone bridge rail",
+        "Hold a warm mug loosely",
+        "Look at the market lights"
+      ],
+      "prompt": {
+        "action": "leans on a stone bridge railing holding a mug in one hand and looking at a glowing Christmas market below, half turned to the camera",
+        "outfit": {
+          "men": "a black wool coat and a beanie"
+        },
+        "scene": "A stone bridge in the evening with a glowing Christmas market and church behind"
+      }
+    },
+    {
+      "id": "christmas_market_sausage_bite",
+      "category": "christmas_market",
+      "name": "Sausage Bite",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold the tray",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "take a bite",
+          "anchor": "head"
+        },
+        {
+          "text": "eyes on the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold a paper tray with a sausage in a bun",
+        "Take a big bite",
+        "Look at the camera mid-chew"
+      ],
+      "prompt": {
+        "action": "takes a big bite of a sausage in a bun held in one hand, a paper tray in the other, eyes on the camera",
+        "outfit": {
+          "men": "a quilted jacket and a wool hat"
+        },
+        "scene": "A Christmas market food stand with steam and lights, evening"
+      }
+    },
+    {
+      "id": "christmas_market_look_up_tree",
+      "category": "christmas_market",
+      "name": "Look Up",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "no-face"
+      ],
+      "hints": [
+        {
+          "text": "hands in pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "look up at the tree",
+          "anchor": "head"
+        },
+        {
+          "text": "feet apart",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Stand in front of the big tree",
+        "Hands in your pockets",
+        "Look up at the top of the tree"
+      ],
+      "prompt": {
+        "action": "stands with hands in the coat pockets and feet apart looking up at a huge glowing Christmas tree, seen from behind and the side",
+        "outfit": {
+          "men": "a long grey coat and a scarf"
+        },
+        "scene": "A large decorated Christmas tree in a town square at dusk with people blurred around"
+      }
+    },
+    {
+      "id": "cozy_holiday_tree_glow",
+      "category": "cozy_holiday",
+      "name": "Tree Glow",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "cozy",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "sit close to the tree",
+          "anchor": "legs"
+        },
+        {
+          "text": "hands round your knees",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the lights",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the floor near the tree",
+        "Hug your knees",
+        "Look at the lights, not the camera"
+      ],
+      "prompt": {
+        "action": "sits on the floor next to a lit Christmas tree hugging the knees and looking up at the lights",
+        "outfit": {
+          "women": "red plaid pajamas and thick socks"
+        },
+        "scene": "A living room with a decorated tree, warm fairy lights, dark evening outside the window"
+      }
+    },
+    {
+      "id": "cozy_holiday_gift_wrap",
+      "category": "cozy_holiday",
+      "name": "Gift Wrap",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold the ribbon",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the box",
+          "anchor": "head"
+        },
+        {
+          "text": "tape in the other hand",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Sit with a gift and some paper",
+        "Tie the ribbon and look at it",
+        "Smile to yourself"
+      ],
+      "prompt": {
+        "action": "sits on the floor wrapping a gift box, one hand tying a ribbon, looking down at the box with a smile",
+        "outfit": {
+          "women": "a cream oversized sweater and jeans"
+        },
+        "scene": "A living room floor with wrapping paper, ribbons and a Christmas tree behind"
+      }
+    },
+    {
+      "id": "cozy_holiday_cocoa_sofa",
+      "category": "cozy_holiday",
+      "name": "Cocoa Sofa",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "cozy",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "hold the mug high",
+          "anchor": "hands"
+        },
+        {
+          "text": "feet up on the sofa",
+          "anchor": "feet"
+        },
+        {
+          "text": "tilt your head",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Curl up in the corner of the sofa",
+        "Hold a cocoa mug with both hands",
+        "Tilt your head and look at the camera"
+      ],
+      "prompt": {
+        "action": "curled up in the corner of a sofa under a blanket holding a mug of hot chocolate with marshmallows with both hands, head tilted",
+        "outfit": {
+          "women": "an oversized cream sweater, a wool blanket"
+        },
+        "scene": "A cozy sofa by a lit Christmas tree and a window, soft lamp light"
+      }
+    },
+    {
+      "id": "cozy_holiday_fireplace_back",
+      "category": "cozy_holiday",
+      "name": "Fireplace Glow",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "one hand on the mantel",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look into the fire",
+          "anchor": "head"
+        },
+        {
+          "text": "one foot forward",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Stand beside the fireplace",
+        "Rest one hand on the mantel",
+        "Look into the fire"
+      ],
+      "prompt": {
+        "action": "stands beside a fireplace with one hand resting on the mantel, looking into the fire, one foot forward",
+        "outfit": {
+          "women": "a knit dress, tights and thick socks"
+        },
+        "scene": "A living room fireplace with stockings and warm firelight, dark room"
+      }
+    },
+    {
+      "id": "cozy_holiday_tree_decorate",
+      "category": "cozy_holiday",
+      "name": "Tree Decorating",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hang the ornament",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the branch",
+          "anchor": "head"
+        },
+        {
+          "text": "other hand holds a box",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Hang an ornament on a branch",
+        "Look at where it goes",
+        "Hold the ornament box in your other hand"
+      ],
+      "prompt": {
+        "action": "hangs a red ornament on a Christmas tree branch with one hand, looking at the branch, a box of ornaments in the other hand",
+        "outfit": {
+          "women": "a red sweater and jeans, hair in a messy bun"
+        },
+        "scene": "A living room with a half-decorated tree and boxes on the floor, warm light"
+      }
+    },
+    {
+      "id": "cozy_holiday_pj_morning",
+      "category": "cozy_holiday",
+      "name": "Pajama Morning",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "sit cross-legged",
+          "anchor": "legs"
+        },
+        {
+          "text": "stretch one arm up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "sleepy smile",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit cross-legged under the tree",
+        "Stretch one arm up",
+        "Give a sleepy smile"
+      ],
+      "prompt": {
+        "action": "sits cross-legged on the floor under a Christmas tree on Christmas morning, one arm stretched up in a yawn, sleepy smile",
+        "outfit": {
+          "women": "matching red-and-white pajamas, messy hair"
+        },
+        "scene": "Christmas morning living room with presents under a tree and soft daylight from a window"
+      }
+    },
+    {
+      "id": "cozy_holiday_sofa_sprawl",
+      "category": "cozy_holiday",
+      "name": "Sofa Sprawl",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "relaxed",
+        "cozy"
+      ],
+      "hints": [
+        {
+          "text": "arm along the back",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "legs crossed",
+          "anchor": "legs"
+        },
+        {
+          "text": "look at the tree",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit back on the sofa",
+        "Put an arm along the back",
+        "Cross your legs and look at the tree"
+      ],
+      "prompt": {
+        "action": "sits back on a sofa with one arm along the backrest and legs crossed, looking at a lit Christmas tree with a relaxed smile",
+        "outfit": {
+          "men": "a grey knit sweater and dark jeans"
+        },
+        "scene": "A living room with a decorated tree, warm lamp light, dark evening outside"
+      }
+    },
+    {
+      "id": "cozy_holiday_stocking_hang",
+      "category": "cozy_holiday",
+      "name": "Stocking Hang",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hang the stocking",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the mantel",
+          "anchor": "head"
+        },
+        {
+          "text": "stretch up",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Reach up to the mantel",
+        "Hang a stocking on the hook",
+        "Look at it and smile"
+      ],
+      "prompt": {
+        "action": "reaches up to hang a red stocking on a fireplace mantel hook, looking at it with a smile",
+        "outfit": {
+          "men": "a red flannel shirt and jeans"
+        },
+        "scene": "A fireplace mantel with garland and candles in a warm living room"
+      }
+    },
+    {
+      "id": "cozy_holiday_tree_lights_untangle",
+      "category": "cozy_holiday",
+      "name": "Light Untangle",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold the lights",
+          "anchor": "hands"
+        },
+        {
+          "text": "frown at the tangle",
+          "anchor": "head"
+        },
+        {
+          "text": "legs crossed",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Sit on the floor with a tangle of lights",
+        "Try to pull them apart",
+        "Look at them with a funny frown"
+      ],
+      "prompt": {
+        "action": "sits on the floor cross-legged holding a big tangle of Christmas lights with a comically puzzled frown",
+        "outfit": {
+          "men": "a grey hoodie and joggers"
+        },
+        "scene": "A living room floor with boxes of decorations and a half-decorated tree"
+      }
+    },
+    {
+      "id": "cozy_holiday_gift_shake",
+      "category": "cozy_holiday",
+      "name": "Gift Shake",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "fun",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hold the box to your ear",
+          "anchor": "hands"
+        },
+        {
+          "text": "shake it",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "raise an eyebrow",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Pick up a wrapped gift",
+        "Hold it to your ear and shake it",
+        "Look curious"
+      ],
+      "prompt": {
+        "action": "holds a wrapped gift box up next to one ear shaking it with a curious raised eyebrow",
+        "outfit": {
+          "men": "a cable-knit sweater and jeans"
+        },
+        "scene": "A living room floor with wrapped presents under a tree, soft light"
+      }
+    },
+    {
+      "id": "cozy_holiday_cocoa_window",
+      "category": "cozy_holiday",
+      "name": "Window Cocoa",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "mug at your chest",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the snow",
+          "anchor": "head"
+        },
+        {
+          "text": "lean on the frame",
+          "anchor": "hips"
+        }
+      ],
+      "steps": [
+        "Stand at the window with a mug",
+        "Lean on the frame",
+        "Watch the snow outside"
+      ],
+      "prompt": {
+        "action": "stands at a window leaning on the frame holding a mug at the chest, watching snow fall outside, seen in side profile",
+        "outfit": {
+          "men": "a thick wool sweater and sweatpants"
+        },
+        "scene": "A cozy living room window with snow falling outside and a tree glowing behind"
+      }
+    },
+    {
+      "id": "cozy_holiday_couch_nap",
+      "category": "cozy_holiday",
+      "name": "Couch Nap",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "lying",
+        "candid",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "lie back",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "hands on your chest",
+          "anchor": "hands"
+        },
+        {
+          "text": "eyes closed",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lie back on the sofa",
+        "Rest your hands on your chest",
+        "Close your eyes with a smile"
+      ],
+      "prompt": {
+        "action": "lies back on a sofa under a blanket with hands resting on the chest and eyes closed, a small smile, a lit tree in the background",
+        "outfit": {
+          "men": "grey pajamas and thick socks"
+        },
+        "scene": "A living room on a winter evening with a lit Christmas tree"
+      }
+    },
+    {
+      "id": "new_years_eve_champagne_toast",
+      "category": "new_years_eve",
+      "name": "Champagne Toast",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "raise your glass",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "big laugh",
+          "anchor": "head"
+        },
+        {
+          "text": "other hand on your hip",
+          "anchor": "hips"
+        }
+      ],
+      "steps": [
+        "Raise your glass to the camera",
+        "Laugh a little",
+        "Put your other hand on your hip"
+      ],
+      "prompt": {
+        "action": "raises a champagne flute towards the camera with a big laugh, other hand on the hip",
+        "outfit": {
+          "women": "a sparkly silver sequin dress"
+        },
+        "scene": "A party with warm lights, balloons and blurred friends at night, flash photo"
+      }
+    },
+    {
+      "id": "new_years_eve_confetti_throw",
+      "category": "new_years_eve",
+      "name": "Confetti Throw",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "action",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "throw both hands up",
+          "anchor": "hands"
+        },
+        {
+          "text": "head back, laughing",
+          "anchor": "head"
+        },
+        {
+          "text": "knees slightly bent",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Hold some confetti in both hands",
+        "Throw it up and laugh",
+        "Bend your knees a little"
+      ],
+      "prompt": {
+        "action": "tosses a handful of gold confetti into the air with both hands, head tilted back, laughing",
+        "outfit": {
+          "women": "a gold sequin top and black trousers"
+        },
+        "scene": "A dark party room with string lights and gold balloons, flash photo"
+      }
+    },
+    {
+      "id": "new_years_eve_countdown_look",
+      "category": "new_years_eve",
+      "name": "Countdown Look",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "check your wrist",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "shoulders back",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Look down at your watch",
+        "Glance up at the camera",
+        "Stand tall"
+      ],
+      "prompt": {
+        "action": "looks down at a watch on the wrist with a small smile, then glancing up at the camera, a drink in the other hand",
+        "outfit": {
+          "women": "a black satin slip dress and a thin gold necklace"
+        },
+        "scene": "A New Year's Eve party with a banner and balloons at night, soft flash"
+      }
+    },
+    {
+      "id": "new_years_eve_sparkler_swirl",
+      "category": "new_years_eve",
+      "name": "Sparkler Swirl",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "action",
+        "night"
+      ],
+      "hints": [
+        {
+          "text": "draw a circle with it",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the sparkler",
+          "anchor": "head"
+        },
+        {
+          "text": "one foot back",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Hold a sparkler out to the side",
+        "Look at it as you draw a circle",
+        "Put one foot back"
+      ],
+      "prompt": {
+        "action": "holds a lit sparkler out to one side drawing a circle of light, looking at it, one foot stepped back",
+        "outfit": {
+          "women": "a long black coat over a black dress, hair down"
+        },
+        "scene": "A dark winter night in a backyard with fairy lights and a little snow"
+      }
+    },
+    {
+      "id": "new_years_eve_balcony_view",
+      "category": "new_years_eve",
+      "name": "Balcony View",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "lean on the rail",
+          "anchor": "hips"
+        },
+        {
+          "text": "look at the skyline",
+          "anchor": "head"
+        },
+        {
+          "text": "drink in your hand",
+          "anchor": "rightHand"
+        }
+      ],
+      "steps": [
+        "Lean on the balcony rail",
+        "Look out over the lights",
+        "Hold your drink loosely"
+      ],
+      "prompt": {
+        "action": "leans on a balcony rail with a drink in one hand, looking out at city lights, half turned to the camera",
+        "outfit": {
+          "women": "a black velvet dress and a fuzzy jacket"
+        },
+        "scene": "A high balcony at night with a glittering city skyline and fireworks haze in the distance"
+      }
+    },
+    {
+      "id": "new_years_eve_mirror_glam",
+      "category": "new_years_eve",
+      "name": "Mirror Glam",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "mirror",
+        "standing",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "phone at chest height",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hip popped",
+          "anchor": "hips"
+        },
+        {
+          "text": "chin down a bit",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold your phone at chest height",
+        "Pop one hip",
+        "Tuck your chin slightly"
+      ],
+      "prompt": {
+        "action": "takes a mirror selfie holding a phone at chest height, one hip popped, chin tucked slightly, full outfit visible",
+        "outfit": {
+          "women": "a sparkly sequin mini dress and heels"
+        },
+        "scene": "A bedroom mirror with warm lamps and a party getting-ready mess behind"
+      }
+    },
+    {
+      "id": "new_years_eve_bowtie_fix",
+      "category": "new_years_eve",
+      "name": "Bow Tie Fix",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "adjust the bow tie",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "chin slightly up",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Adjust your bow tie with both hands",
+        "Look at the camera",
+        "Lift your chin a little"
+      ],
+      "prompt": {
+        "action": "adjusts a bow tie with both hands looking at the camera, chin slightly up, confident",
+        "outfit": {
+          "men": "a black tuxedo and a bow tie"
+        },
+        "scene": "A party hallway with warm lights and balloons at night, flash photo"
+      }
+    },
+    {
+      "id": "new_years_eve_pop_bottle",
+      "category": "new_years_eve",
+      "name": "Pop The Bottle",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "action",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold the bottle up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "turn your face",
+          "anchor": "head"
+        },
+        {
+          "text": "brace your stance",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Hold a champagne bottle up",
+        "Turn your face away as the cork pops",
+        "Brace your stance"
+      ],
+      "prompt": {
+        "action": "holds up a champagne bottle as the cork pops, face turned away laughing, foam spraying",
+        "outfit": {
+          "men": "a black shirt with the sleeves rolled and a watch"
+        },
+        "scene": "A party with balloons and warm lights at night, flash photo"
+      }
+    },
+    {
+      "id": "new_years_eve_group_cheer_solo",
+      "category": "new_years_eve",
+      "name": "Cheers Solo",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "glass up high",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "shout cheers",
+          "anchor": "head"
+        },
+        {
+          "text": "other fist up",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Raise your glass high",
+        "Shout cheers",
+        "Pump your other fist"
+      ],
+      "prompt": {
+        "action": "raises a glass high with one arm and pumps the other fist, shouting cheers with a huge smile",
+        "outfit": {
+          "men": "a dark blazer over a black tee"
+        },
+        "scene": "A crowded New Year's Eve party with confetti, flash photo"
+      }
+    },
+    {
+      "id": "new_years_eve_rooftop_midnight",
+      "category": "new_years_eve",
+      "name": "Midnight Rooftop",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "night"
+      ],
+      "hints": [
+        {
+          "text": "hands in your coat",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the fireworks",
+          "anchor": "head"
+        },
+        {
+          "text": "feet apart",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Stand on the rooftop edge area",
+        "Hands in your coat pockets",
+        "Look up at the fireworks"
+      ],
+      "prompt": {
+        "action": "stands with hands in the coat pockets looking up at fireworks over a city skyline, seen from behind and the side",
+        "outfit": {
+          "men": "a long dark overcoat and a scarf"
+        },
+        "scene": "A rooftop at night with city lights and colourful fireworks in the sky"
+      }
+    },
+    {
+      "id": "new_years_eve_tie_loosen",
+      "category": "new_years_eve",
+      "name": "Tie Loosen",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "loosen the tie",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "tired smile",
+          "anchor": "head"
+        },
+        {
+          "text": "lean on the wall",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Lean on the wall",
+        "Loosen your tie with one hand",
+        "Give a tired happy smile"
+      ],
+      "prompt": {
+        "action": "leans on a wall loosening a tie with one hand and a tired happy smile, confetti on the shoulders",
+        "outfit": {
+          "men": "a white shirt, a loose tie and a dark suit jacket"
+        },
+        "scene": "A hallway after a party with confetti on the floor and warm light"
+      }
+    },
+    {
+      "id": "new_years_eve_elevator_selfie",
+      "category": "new_years_eve",
+      "name": "Elevator Selfie",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "mirror",
+        "standing",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "phone at chest height",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        },
+        {
+          "text": "look at the screen",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand in front of an elevator mirror",
+        "Hold your phone at chest height",
+        "Look at the screen"
+      ],
+      "prompt": {
+        "action": "takes a mirror selfie in a mirrored elevator holding a phone at chest height, weight on one leg, looking at the screen",
+        "outfit": {
+          "men": "a black suit and open-collar shirt"
+        },
+        "scene": "A mirrored elevator with warm lights, a party night"
+      }
+    },
+    {
+      "id": "winter_walk_snow_stroll",
+      "category": "winter_walk",
+      "name": "Snow Stroll",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "walk towards the camera",
+          "anchor": "legs"
+        },
+        {
+          "text": "hands in your coat",
+          "anchor": "hands"
+        },
+        {
+          "text": "look ahead",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk slowly down the snowy street",
+        "Hands in your coat pockets",
+        "Look slightly past the camera"
+      ],
+      "prompt": {
+        "action": "walks slowly towards the camera down a snowy street with both hands in coat pockets, looking slightly past the camera",
+        "outfit": {
+          "women": "a long camel coat, a cream scarf and boots"
+        },
+        "scene": "A quiet city street covered with fresh snow, parked cars and bare trees, soft overcast daylight"
+      }
+    },
+    {
+      "id": "winter_walk_look_back_snow",
+      "category": "winter_walk",
+      "name": "Look Back",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "look over your shoulder",
+          "anchor": "head"
+        },
+        {
+          "text": "step forward",
+          "anchor": "feet"
+        },
+        {
+          "text": "one hand in a pocket",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Walk away from the camera",
+        "Turn your head back over your shoulder",
+        "Keep one hand in a pocket"
+      ],
+      "prompt": {
+        "action": "walks away from the camera down a snowy street turning the head back over the shoulder with a soft smile, one hand in a pocket",
+        "outfit": {
+          "women": "a black wool coat, a red scarf, a beanie"
+        },
+        "scene": "A snowy city street with lamp posts and falling snow, soft daylight"
+      }
+    },
+    {
+      "id": "winter_walk_snowflake_catch",
+      "category": "winter_walk",
+      "name": "Snowflake Catch",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "palm out to the snow",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look up",
+          "anchor": "head"
+        },
+        {
+          "text": "eyes soft",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold one palm out",
+        "Look up at the snow",
+        "Smile with your eyes"
+      ],
+      "prompt": {
+        "action": "stands with one palm held out to catch falling snowflakes, looking up with a soft smile",
+        "outfit": {
+          "women": "a white puffer jacket and a pom-pom beanie"
+        },
+        "scene": "A snowy park with light snow falling and blurred trees behind"
+      }
+    },
+    {
+      "id": "winter_walk_bench_blanket",
+      "category": "winter_walk",
+      "name": "Bench Break",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "cozy",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "sit on the back of the bench",
+          "anchor": "hips"
+        },
+        {
+          "text": "feet on the seat",
+          "anchor": "feet"
+        },
+        {
+          "text": "mug in both hands",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Sit on the back of a park bench",
+        "Put your feet on the seat",
+        "Hold a warm drink"
+      ],
+      "prompt": {
+        "action": "sits on the backrest of a snowy park bench with feet on the seat holding a takeaway coffee cup in both hands, looking at the camera",
+        "outfit": {
+          "women": "a long coat, a chunky scarf and boots"
+        },
+        "scene": "A snowy park bench under bare trees with soft overcast daylight"
+      }
+    },
+    {
+      "id": "winter_walk_snow_lay",
+      "category": "winter_walk",
+      "name": "Snow Angel",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "lying",
+        "fun",
+        "action"
+      ],
+      "hints": [
+        {
+          "text": "arms wide",
+          "anchor": "hands"
+        },
+        {
+          "text": "legs out",
+          "anchor": "legs"
+        },
+        {
+          "text": "look up",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lie back in the snow",
+        "Spread your arms and legs wide",
+        "Look up and smile"
+      ],
+      "prompt": {
+        "action": "lies on their back in fresh snow with arms and legs spread wide making a snow angel, smiling up at the sky, shot from above",
+        "outfit": {
+          "women": "a bright red puffer jacket and a white beanie"
+        },
+        "scene": "A field of fresh white snow, shot from above, bright daylight"
+      }
+    },
+    {
+      "id": "winter_walk_crosswalk_pose",
+      "category": "winter_walk",
+      "name": "Crosswalk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "mid stride",
+          "anchor": "legs"
+        },
+        {
+          "text": "swing your arms",
+          "anchor": "hands"
+        },
+        {
+          "text": "chin up",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk across the crosswalk mid-stride",
+        "Swing your arms naturally",
+        "Chin up"
+      ],
+      "prompt": {
+        "action": "walks mid-stride across a snowy crosswalk with arms swinging naturally and chin up, a cold breath cloud visible",
+        "outfit": {
+          "women": "a long black puffer coat, white sneakers"
+        },
+        "scene": "A snowy city crosswalk with cars waiting and tall buildings, grey winter daylight"
+      }
+    },
+    {
+      "id": "winter_walk_hood_up",
+      "category": "winter_walk",
+      "name": "Hood Up",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "hands in pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "head slightly down",
+          "anchor": "head"
+        },
+        {
+          "text": "steady stride",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Pull your hood up",
+        "Hands deep in your pockets",
+        "Walk with a steady stride"
+      ],
+      "prompt": {
+        "action": "walks along a snowy street with the hood up and hands deep in the jacket pockets, head slightly down",
+        "outfit": {
+          "men": "a black puffer jacket, a beanie and boots"
+        },
+        "scene": "A snowy city street with parked cars and bare trees, grey winter daylight"
+      }
+    },
+    {
+      "id": "winter_walk_snowball_ready",
+      "category": "winter_walk",
+      "name": "Snowball Ready",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "action",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "draw the arm back",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "eyes on the target",
+          "anchor": "head"
+        },
+        {
+          "text": "step forward",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Pack a snowball in your hand",
+        "Draw your arm back",
+        "Look at the camera as if it's the target"
+      ],
+      "prompt": {
+        "action": "draws an arm back about to throw a snowball at the camera, a mischievous grin, one foot forward",
+        "outfit": {
+          "men": "a navy winter jacket and a wool hat"
+        },
+        "scene": "A snowy park with trees and fresh snow, bright overcast daylight"
+      }
+    },
+    {
+      "id": "winter_walk_breath_cloud",
+      "category": "winter_walk",
+      "name": "Cold Breath",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "rub your hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "breathe out",
+          "anchor": "head"
+        },
+        {
+          "text": "shoulders up",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Rub your hands together",
+        "Breathe out a cloud",
+        "Pull your shoulders up against the cold"
+      ],
+      "prompt": {
+        "action": "rubs both hands together and breathes out a visible cloud, shoulders pulled up against the cold, looking at the camera",
+        "outfit": {
+          "men": "a grey parka and a beanie"
+        },
+        "scene": "A snowy city street in cold daylight"
+      }
+    },
+    {
+      "id": "winter_walk_gate_lean",
+      "category": "winter_walk",
+      "name": "Gate Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "lean on the gate",
+          "anchor": "hips"
+        },
+        {
+          "text": "arms crossed",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean on an iron park gate",
+        "Cross your arms",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "leans on an iron park gate with arms crossed and ankles crossed, looking at the camera, snow on the ground",
+        "outfit": {
+          "men": "a long wool coat and a scarf"
+        },
+        "scene": "A snowy park entrance with an iron gate and bare trees"
+      }
+    },
+    {
+      "id": "winter_walk_sled_sit",
+      "category": "winter_walk",
+      "name": "Sled Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "fun",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hold the rope",
+          "anchor": "hands"
+        },
+        {
+          "text": "legs on the sled",
+          "anchor": "legs"
+        },
+        {
+          "text": "big smile",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on a wooden sled",
+        "Hold the rope with both hands",
+        "Smile big"
+      ],
+      "prompt": {
+        "action": "sits on a wooden sled holding its rope with both hands, feet up on the front, big smile, snowy hill behind",
+        "outfit": {
+          "men": "a puffer jacket, a beanie and mittens"
+        },
+        "scene": "A snowy hill with trees and sledding tracks under a blue-grey sky"
+      }
+    },
+    {
+      "id": "winter_walk_steps_sit",
+      "category": "winter_walk",
+      "name": "Steps Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "relaxed",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "elbows on knees",
+          "anchor": "legs"
+        },
+        {
+          "text": "hands clasped",
+          "anchor": "hands"
+        },
+        {
+          "text": "look ahead",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on a snowy set of steps",
+        "Rest your elbows on your knees",
+        "Look ahead calmly"
+      ],
+      "prompt": {
+        "action": "sits on a snowy stone staircase with elbows on knees and hands clasped, looking ahead calmly",
+        "outfit": {
+          "men": "a dark parka and boots"
+        },
+        "scene": "Stone steps dusted with snow beside an old city building, grey daylight"
+      }
+    },
+    {
+      "id": "photo_dump_blurry_laugh",
+      "category": "photo_dump",
+      "name": "Blurry Laugh",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "laugh at something off camera",
+          "anchor": "head"
+        },
+        {
+          "text": "hand over your mouth",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "shoulders loose",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Look at a friend off camera",
+        "Laugh and cover your mouth",
+        "Let your shoulders go loose"
+      ],
+      "prompt": {
+        "action": "laughs hard looking at something off camera, one hand half covering the mouth, slightly motion-blurred",
+        "outfit": {
+          "women": "a white tee under an open denim jacket"
+        },
+        "scene": "A city sidewalk with blurred shops behind, afternoon daylight"
+      }
+    },
+    {
+      "id": "photo_dump_coffee_walk",
+      "category": "photo_dump",
+      "name": "Coffee Walk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "coffee in one hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "mid step",
+          "anchor": "legs"
+        },
+        {
+          "text": "look away",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk with a takeaway coffee in one hand",
+        "Keep a relaxed step",
+        "Look away from the camera"
+      ],
+      "prompt": {
+        "action": "walks along a sidewalk holding a takeaway coffee cup in one hand, mid-step, looking away, tote bag on the shoulder",
+        "outfit": {
+          "women": "an oversized blazer, a graphic tee and straight jeans"
+        },
+        "scene": "A busy city sidewalk with trees and storefronts, bright afternoon"
+      }
+    },
+    {
+      "id": "photo_dump_hand_in_hair",
+      "category": "photo_dump",
+      "name": "Hand In Hair",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "run a hand through your hair",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look down",
+          "anchor": "head"
+        },
+        {
+          "text": "slight smile",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Run one hand through your hair",
+        "Look down and away",
+        "Let a small smile happen"
+      ],
+      "prompt": {
+        "action": "runs one hand through the hair, looking down and away with a slight smile",
+        "outfit": {
+          "women": "a fitted knit top and small hoop earrings"
+        },
+        "scene": "Beside a sunny window in an apartment, soft light"
+      }
+    },
+    {
+      "id": "photo_dump_shadow_shot",
+      "category": "photo_dump",
+      "name": "Shadow Shot",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "no-face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "arms in a frame",
+          "anchor": "hands"
+        },
+        {
+          "text": "stand sideways to the sun",
+          "anchor": "hips"
+        },
+        {
+          "text": "long shadow on the ground",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand with the sun at your side",
+        "Shape your arms into a simple frame",
+        "Let your long shadow fall on the wall"
+      ],
+      "prompt": {
+        "action": "stands sideways to the low sun with arms shaped in a simple frame, a long shadow stretching across the ground and wall, face turned away",
+        "outfit": {
+          "women": "a linen shirt and wide trousers"
+        },
+        "scene": "A sunlit plaster wall and pavement at golden hour, a strong long shadow"
+      }
+    },
+    {
+      "id": "photo_dump_car_window",
+      "category": "photo_dump",
+      "name": "Car Window",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "rest your arm on the window",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look out the window",
+          "anchor": "head"
+        },
+        {
+          "text": "sunglasses on",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit in the passenger seat",
+        "Rest your arm on the open window",
+        "Look out at the road"
+      ],
+      "prompt": {
+        "action": "sits in a car passenger seat with an arm resting on the open window, sunglasses on, looking out at the road, wind in the hair",
+        "outfit": {
+          "women": "a ribbed tank top and sunglasses"
+        },
+        "scene": "Inside a car in the afternoon, the road and trees blurred outside the window"
+      }
+    },
+    {
+      "id": "photo_dump_floor_sit",
+      "category": "photo_dump",
+      "name": "Floor Sit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "relaxed",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "lean back on your hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "legs stretched out",
+          "anchor": "legs"
+        },
+        {
+          "text": "head tilted back",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the floor and lean back on your hands",
+        "Stretch your legs out",
+        "Tilt your head back, eyes closed"
+      ],
+      "prompt": {
+        "action": "sits on a wooden floor leaning back on both hands, legs stretched out, head tilted back with eyes closed in the sun",
+        "outfit": {
+          "women": "a baggy tee and light denim shorts"
+        },
+        "scene": "A bright apartment floor by a large window with warm sun patches"
+      }
+    },
+    {
+      "id": "photo_dump_bike_lean",
+      "category": "photo_dump",
+      "name": "Bike Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "lean on the bike",
+          "anchor": "hips"
+        },
+        {
+          "text": "hand on the handlebar",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look away",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand next to a bike",
+        "Lean on it with one hand on the bar",
+        "Look away from the camera"
+      ],
+      "prompt": {
+        "action": "stands leaning on a parked bicycle with one hand on the handlebar, looking away from the camera",
+        "outfit": {
+          "men": "a linen shirt, rolled jeans and sneakers"
+        },
+        "scene": "A sunny side street with plants and brick walls, afternoon"
+      }
+    },
+    {
+      "id": "photo_dump_sunglasses_adjust",
+      "category": "photo_dump",
+      "name": "Shades Adjust",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "touch the sunglasses",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "slight smirk",
+          "anchor": "head"
+        },
+        {
+          "text": "chin down",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Touch the arm of your sunglasses",
+        "Tuck your chin slightly",
+        "Let a small smirk happen"
+      ],
+      "prompt": {
+        "action": "adjusts sunglasses with one hand, chin tucked, a small smirk, looking at the camera",
+        "outfit": {
+          "men": "a white tee and an open shirt"
+        },
+        "scene": "A bright sunny street with blurred shops behind"
+      }
+    },
+    {
+      "id": "photo_dump_curb_sit",
+      "category": "photo_dump",
+      "name": "Curb Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "sit on the curb",
+          "anchor": "legs"
+        },
+        {
+          "text": "elbows on knees",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the curb",
+        "Rest your elbows on your knees",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "sits on a curb with elbows on knees looking at the camera, a skateboard beside him",
+        "outfit": {
+          "men": "a vintage tee, baggy jeans and sneakers"
+        },
+        "scene": "A quiet street at golden hour with a parked car and a skateboard"
+      }
+    },
+    {
+      "id": "photo_dump_headphones_walk",
+      "category": "photo_dump",
+      "name": "Headphones Walk",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "walk away from the camera",
+          "anchor": "legs"
+        },
+        {
+          "text": "headphones on",
+          "anchor": "head"
+        },
+        {
+          "text": "hands in pockets",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Walk down the sidewalk",
+        "Headphones on, hands in pockets",
+        "Glance back at the camera"
+      ],
+      "prompt": {
+        "action": "walks along a sidewalk with big headphones on and hands in pockets, glancing back at the camera",
+        "outfit": {
+          "men": "a hooded sweatshirt and wide jeans"
+        },
+        "scene": "A city sidewalk with trees and blurred cars, overcast afternoon"
+      }
+    },
+    {
+      "id": "photo_dump_stair_phone",
+      "category": "photo_dump",
+      "name": "Stair Scroll",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "phone in one hand",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "sit on the steps",
+          "anchor": "legs"
+        },
+        {
+          "text": "look at the screen",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on outdoor stairs",
+        "Hold your phone casually",
+        "Look down at the screen"
+      ],
+      "prompt": {
+        "action": "sits on outdoor concrete stairs looking down at a phone held in one hand, legs spread, relaxed",
+        "outfit": {
+          "men": "a washed denim jacket and a plain tee"
+        },
+        "scene": "Outdoor concrete stairs in a city plaza, soft afternoon light"
+      }
+    },
+    {
+      "id": "photo_dump_laugh_walk_back",
+      "category": "photo_dump",
+      "name": "Laughing Back",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "walking",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "walk backwards",
+          "anchor": "legs"
+        },
+        {
+          "text": "laugh",
+          "anchor": "head"
+        },
+        {
+          "text": "arms loose",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Walk backwards away from the camera",
+        "Laugh at the person filming",
+        "Let your arms swing loose"
+      ],
+      "prompt": {
+        "action": "walks backwards away from the camera laughing, arms swinging loose, slightly motion blurred",
+        "outfit": {
+          "men": "a bomber jacket and jeans"
+        },
+        "scene": "A sunny city street with blurred shops, afternoon light"
+      }
+    },
+    {
+      "id": "record_shop_crate_dig",
+      "category": "record_shop",
+      "name": "Crate Dig",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "flip through records",
+          "anchor": "hands"
+        },
+        {
+          "text": "look down",
+          "anchor": "head"
+        },
+        {
+          "text": "lean on the bin",
+          "anchor": "hips"
+        }
+      ],
+      "steps": [
+        "Stand at a record bin",
+        "Flip through the records",
+        "Look down at the covers"
+      ],
+      "prompt": {
+        "action": "stands at a record bin flipping through vinyl records, looking down at the covers, leaning on the bin",
+        "outfit": {
+          "women": "a vintage denim jacket and a band tee"
+        },
+        "scene": "A record store with crates of vinyl and posters on the walls, warm tungsten light"
+      }
+    },
+    {
+      "id": "record_shop_headphone_listen",
+      "category": "record_shop",
+      "name": "Headphone Listen",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "hold the headphones to your ear",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "eyes closed",
+          "anchor": "head"
+        },
+        {
+          "text": "sway a little",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold one headphone to your ear",
+        "Close your eyes",
+        "Sway a little to the music"
+      ],
+      "prompt": {
+        "action": "holds one side of big headphones to the ear with eyes closed, swaying slightly, a record sleeve in the other hand",
+        "outfit": {
+          "women": "a cropped cardigan and baggy jeans"
+        },
+        "scene": "A listening station in a record store with shelves of vinyl behind"
+      }
+    },
+    {
+      "id": "record_shop_album_cover",
+      "category": "record_shop",
+      "name": "Album Cover",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "hold the record up",
+          "anchor": "hands"
+        },
+        {
+          "text": "record covers part of your face",
+          "anchor": "head"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold a record up in front of you",
+        "Let it cover part of your face",
+        "Look at the camera with one eye"
+      ],
+      "prompt": {
+        "action": "holds a vinyl record sleeve up in front of the lower face, looking at the camera over the top of it",
+        "outfit": {
+          "women": "a knit vest over a white shirt"
+        },
+        "scene": "A record store aisle with colorful album covers behind, film look"
+      }
+    },
+    {
+      "id": "record_shop_rail_flip",
+      "category": "record_shop",
+      "name": "Rail Flip",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "hold a jacket up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the tag",
+          "anchor": "head"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Hold a jacket from a clothes rail",
+        "Look at the price tag",
+        "Shift your weight to one leg"
+      ],
+      "prompt": {
+        "action": "holds a vintage jacket on a hanger from a clothes rail in one hand, looking at the price tag, weight on one leg",
+        "outfit": {
+          "women": "a oversized tee, a mini skirt and chunky sneakers"
+        },
+        "scene": "A thrift store with long racks of clothes under warm lights"
+      }
+    },
+    {
+      "id": "record_shop_jukebox_lean",
+      "category": "record_shop",
+      "name": "Jukebox Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "lean against it",
+          "anchor": "hips"
+        },
+        {
+          "text": "cross your arms",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean back against the jukebox",
+        "Cross your arms loosely",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "leans back against an old jukebox with arms crossed loosely and ankles crossed, looking at the camera",
+        "outfit": {
+          "women": "a leather jacket, a white tee and jeans"
+        },
+        "scene": "A retro record-store corner with a glowing jukebox and posters, warm light"
+      }
+    },
+    {
+      "id": "record_shop_vinyl_sit",
+      "category": "record_shop",
+      "name": "Vinyl Sit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "sit on the floor",
+          "anchor": "legs"
+        },
+        {
+          "text": "records around you",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at a cover",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the floor with a stack of records",
+        "Hold one up to read it",
+        "Smile at a find"
+      ],
+      "prompt": {
+        "action": "sits cross-legged on the floor with a stack of vinyl records around, holding one up to read the back, smiling",
+        "outfit": {
+          "women": "a cardigan and a mini skirt with tights"
+        },
+        "scene": "The floor between record shelves in a store, warm tungsten light"
+      }
+    },
+    {
+      "id": "record_shop_flip_record_read",
+      "category": "record_shop",
+      "name": "Back Cover Read",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "hold the record",
+          "anchor": "hands"
+        },
+        {
+          "text": "read the back",
+          "anchor": "head"
+        },
+        {
+          "text": "lean on the shelf",
+          "anchor": "hips"
+        }
+      ],
+      "steps": [
+        "Hold a record in both hands",
+        "Read the back cover",
+        "Lean on the shelf"
+      ],
+      "prompt": {
+        "action": "holds a vinyl record in both hands reading the back cover with raised eyebrows, leaning on a shelf",
+        "outfit": {
+          "men": "a corduroy jacket and a band tee"
+        },
+        "scene": "A record store with shelves of vinyl and posters, warm tungsten light"
+      }
+    },
+    {
+      "id": "record_shop_turntable_drop",
+      "category": "record_shop",
+      "name": "Needle Drop",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "classic",
+        "no-face"
+      ],
+      "hints": [
+        {
+          "text": "lower the needle",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the record",
+          "anchor": "head"
+        },
+        {
+          "text": "other hand on the table",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Stand at a turntable",
+        "Lower the needle onto the record",
+        "Watch it spin"
+      ],
+      "prompt": {
+        "action": "stands at a turntable lowering the needle onto a spinning record with one hand, looking down at it, seen in side profile",
+        "outfit": {
+          "men": "a flannel shirt and glasses"
+        },
+        "scene": "A listening corner of a record store with a turntable and shelves"
+      }
+    },
+    {
+      "id": "record_shop_stack_carry",
+      "category": "record_shop",
+      "name": "Stack Carry",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "carry the stack",
+          "anchor": "hands"
+        },
+        {
+          "text": "look ahead",
+          "anchor": "head"
+        },
+        {
+          "text": "steady walk",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Pick up a stack of records",
+        "Carry them against your chest",
+        "Walk to the counter"
+      ],
+      "prompt": {
+        "action": "walks down a record store aisle carrying a tall stack of records against the chest, looking ahead with a smile",
+        "outfit": {
+          "men": "a denim jacket and a plain tee"
+        },
+        "scene": "A record store aisle with colorful shelves, warm light"
+      }
+    },
+    {
+      "id": "record_shop_counter_pay",
+      "category": "record_shop",
+      "name": "Counter Pay",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hand over the money",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "record in the other hand",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "look at the clerk",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand at the counter",
+        "Hand over some cash",
+        "Hold your record in the other hand"
+      ],
+      "prompt": {
+        "action": "stands at a record store counter handing over cash with one hand and holding a record in the other, looking at someone off camera",
+        "outfit": {
+          "men": "a varsity jacket and a tee"
+        },
+        "scene": "A record store counter with stickers and a register, warm light"
+      }
+    },
+    {
+      "id": "record_shop_poster_lean",
+      "category": "record_shop",
+      "name": "Poster Wall",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "hands in pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "lean on the wall",
+          "anchor": "hips"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean on a wall of band posters",
+        "Hands in your pockets",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "leans on a wall covered in band posters with hands in the pockets and one foot up behind, looking at the camera",
+        "outfit": {
+          "men": "a leather jacket, a white tee and jeans"
+        },
+        "scene": "A wall covered in old concert posters in a record shop"
+      }
+    },
+    {
+      "id": "record_shop_air_guitar",
+      "category": "record_shop",
+      "name": "Air Guitar",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "action",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "strum the air",
+          "anchor": "hands"
+        },
+        {
+          "text": "head back",
+          "anchor": "head"
+        },
+        {
+          "text": "knees bent",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Close your eyes",
+        "Strum an air guitar",
+        "Bend your knees and lean back"
+      ],
+      "prompt": {
+        "action": "plays air guitar in a record store aisle with the head tilted back and knees bent, eyes closed, big grin",
+        "outfit": {
+          "men": "a band tee, jeans and boots"
+        },
+        "scene": "A record store aisle with shelves and posters, warm light"
+      }
+    },
+    {
+      "id": "flower_market_bouquet_hide",
+      "category": "flower_market",
+      "name": "Bouquet Hide",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "bouquet over the lower face",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "shoulders in",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold a bouquet up to your chin",
+        "Look at the camera over the flowers",
+        "Pull your shoulders in"
+      ],
+      "prompt": {
+        "action": "holds a big bouquet of tulips up to cover the lower face, looking at the camera over the flowers",
+        "outfit": {
+          "women": "a white shirt and a light cardigan"
+        },
+        "scene": "A flower market with buckets of colorful flowers behind, soft daylight"
+      }
+    },
+    {
+      "id": "flower_market_smell_bloom",
+      "category": "flower_market",
+      "name": "Smell The Blooms",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "lean in",
+          "anchor": "head"
+        },
+        {
+          "text": "hold a stem",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "eyes closed",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean in to smell a flower",
+        "Hold a stem gently",
+        "Close your eyes"
+      ],
+      "prompt": {
+        "action": "leans in to smell a flower held in one hand with eyes closed, bending slightly forward",
+        "outfit": {
+          "women": "a knit top and a long skirt"
+        },
+        "scene": "A flower stall with buckets of peonies and tulips, soft daylight"
+      }
+    },
+    {
+      "id": "flower_market_market_carry",
+      "category": "flower_market",
+      "name": "Market Carry",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "carry the bouquet",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "walk past the stalls",
+          "anchor": "legs"
+        },
+        {
+          "text": "look at the flowers",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Carry a paper-wrapped bouquet",
+        "Walk past the stalls",
+        "Look at the flowers on the side"
+      ],
+      "prompt": {
+        "action": "walks past flower stalls carrying a paper-wrapped bouquet in the crook of one arm, looking at the flowers beside, other hand holding a tote bag",
+        "outfit": {
+          "women": "a linen dress and flat sandals"
+        },
+        "scene": "A busy flower market street with buckets of blooms, sunny morning"
+      }
+    },
+    {
+      "id": "flower_market_crouch_buckets",
+      "category": "flower_market",
+      "name": "Crouch By Buckets",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "crouching",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "crouch low",
+          "anchor": "legs"
+        },
+        {
+          "text": "touch a flower",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Crouch next to the flower buckets",
+        "Touch a flower with one hand",
+        "Look at the camera and smile"
+      ],
+      "prompt": {
+        "action": "crouches next to buckets of tulips touching a flower with one hand, looking at the camera with a smile",
+        "outfit": {
+          "women": "a sundress and white sneakers"
+        },
+        "scene": "Rows of flower buckets on a sunny market pavement"
+      }
+    },
+    {
+      "id": "flower_market_arm_full",
+      "category": "flower_market",
+      "name": "Armful",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hug the flowers",
+          "anchor": "hands"
+        },
+        {
+          "text": "rest your cheek on them",
+          "anchor": "head"
+        },
+        {
+          "text": "eyes closed",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hug a big armful of flowers",
+        "Rest your cheek on the blooms",
+        "Close your eyes and smile"
+      ],
+      "prompt": {
+        "action": "hugs a huge armful of fresh flowers resting the cheek on them, eyes closed with a happy smile",
+        "outfit": {
+          "women": "a pastel knit and a long skirt"
+        },
+        "scene": "A flower market stall with white and pink blooms, soft daylight"
+      }
+    },
+    {
+      "id": "flower_market_wrap_paper",
+      "category": "flower_market",
+      "name": "Wrap It Up",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "pay at the stall",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hold the flowers",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "laugh",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand at the stall holding your flowers",
+        "Hand over the money",
+        "Laugh with the florist"
+      ],
+      "prompt": {
+        "action": "stands at a flower stall holding a wrapped bouquet in one hand and handing money with the other, laughing at someone off camera",
+        "outfit": {
+          "women": "a striped shirt and a long skirt"
+        },
+        "scene": "A flower stall with a florist's counter and buckets, sunny"
+      }
+    },
+    {
+      "id": "flower_market_buy_roses",
+      "category": "flower_market",
+      "name": "Buying Roses",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold a bunch up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the florist",
+          "anchor": "head"
+        },
+        {
+          "text": "wallet in the other hand",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Hold a bunch of roses",
+        "Look at the florist",
+        "Smile as you pay"
+      ],
+      "prompt": {
+        "action": "holds up a bunch of red roses in one hand while looking at a florist off camera, smiling",
+        "outfit": {
+          "men": "a light blue shirt and a beige jacket"
+        },
+        "scene": "A flower market stall with buckets of roses, sunny morning"
+      }
+    },
+    {
+      "id": "flower_market_bike_basket",
+      "category": "flower_market",
+      "name": "Bike Basket",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "hand on the handlebar",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "flowers in the basket",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand with your bike",
+        "Put the flowers in the basket",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "stands next to a bicycle with a basket full of fresh flowers, one hand on the handlebar, looking at the camera",
+        "outfit": {
+          "men": "a linen shirt and light trousers"
+        },
+        "scene": "A sunny cobblestone street next to a flower market"
+      }
+    },
+    {
+      "id": "flower_market_sniff_sunflower",
+      "category": "flower_market",
+      "name": "Sunflower Sniff",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold a sunflower",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "scrunch your nose",
+          "anchor": "head"
+        },
+        {
+          "text": "lean in",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold a big sunflower",
+        "Lean in and sniff it",
+        "Scrunch your nose"
+      ],
+      "prompt": {
+        "action": "holds a big sunflower close to the face scrunching the nose in a playful sniff",
+        "outfit": {
+          "men": "a white tee and an open shirt"
+        },
+        "scene": "A flower market with rows of sunflowers, bright sunshine"
+      }
+    },
+    {
+      "id": "flower_market_tulip_row",
+      "category": "flower_market",
+      "name": "Tulip Row",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "no-face",
+        "aesthetic"
+      ],
+      "hints": [
+        {
+          "text": "walk between the rows",
+          "anchor": "legs"
+        },
+        {
+          "text": "hands behind you",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the flowers",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk between rows of flowers",
+        "Hands clasped behind your back",
+        "Look down at the blooms"
+      ],
+      "prompt": {
+        "action": "walks between rows of colorful tulips with hands clasped behind the back, looking down at the blooms, seen from the side",
+        "outfit": {
+          "men": "a cream knit sweater and trousers"
+        },
+        "scene": "A tulip field or market rows of tulips in soft daylight"
+      }
+    },
+    {
+      "id": "flower_market_stem_trim",
+      "category": "flower_market",
+      "name": "Stem Trim",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "candid",
+        "no-face"
+      ],
+      "hints": [
+        {
+          "text": "hold the scissors",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hold the stems",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "look at the cut",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold a handful of stems",
+        "Trim them with scissors",
+        "Look closely at the cut"
+      ],
+      "prompt": {
+        "action": "trims the stems of a bouquet with scissors, looking at the cut closely, a workbench with flowers around",
+        "outfit": {
+          "men": "an apron over a plain tee"
+        },
+        "scene": "A florist workbench with flowers and paper, soft daylight"
+      }
+    },
+    {
+      "id": "flower_market_bucket_carry",
+      "category": "flower_market",
+      "name": "Bucket Carry",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "carry the bucket",
+          "anchor": "hands"
+        },
+        {
+          "text": "lean away to balance",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "walk with a smile",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Carry a heavy bucket of flowers",
+        "Lean away to balance",
+        "Walk with a smile"
+      ],
+      "prompt": {
+        "action": "carries a heavy bucket full of flowers in one hand leaning slightly away to balance, walking with a smile",
+        "outfit": {
+          "men": "a rolled-sleeve shirt and work trousers"
+        },
+        "scene": "A flower market lane with buckets of blooms, morning light"
+      }
+    },
+    {
+      "id": "late_night_diner_booth_lean",
+      "category": "late_night_diner",
+      "name": "Booth Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "flash"
+      ],
+      "hints": [
+        {
+          "text": "elbow on the table",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "chin on your hand",
+          "anchor": "head"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Slide into the booth",
+        "Rest your elbow and chin on your hand",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "sits in a diner booth with an elbow on the table and chin on one hand, looking at the camera, flash on",
+        "outfit": {
+          "women": "a black leather jacket and a white tank top"
+        },
+        "scene": "A late-night diner with a red vinyl booth, chrome and neon signs, harsh flash"
+      }
+    },
+    {
+      "id": "late_night_diner_shake_sip",
+      "category": "late_night_diner",
+      "name": "Shake Sip",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "sip through the straw",
+          "anchor": "head"
+        },
+        {
+          "text": "both hands on the glass",
+          "anchor": "hands"
+        },
+        {
+          "text": "eyes up",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold a milkshake with both hands",
+        "Sip through the straw",
+        "Look up at the camera"
+      ],
+      "prompt": {
+        "action": "holds a tall milkshake glass with both hands sipping through a straw, eyes looking up at the camera",
+        "outfit": {
+          "women": "a cropped knit top and hoop earrings"
+        },
+        "scene": "A diner table with fries and a burger, red booth, flash photography"
+      }
+    },
+    {
+      "id": "late_night_diner_fry_toss",
+      "category": "late_night_diner",
+      "name": "Fry Dip",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold a fry up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "laugh",
+          "anchor": "head"
+        },
+        {
+          "text": "lean back",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold up a fry",
+        "Laugh and lean back",
+        "Look at someone across the table"
+      ],
+      "prompt": {
+        "action": "holds up a french fry between two fingers laughing, leaning back in the booth, looking at someone across the table",
+        "outfit": {
+          "women": "a striped tee and a cardigan"
+        },
+        "scene": "A diner booth with plates of fries and drinks, flash photography"
+      }
+    },
+    {
+      "id": "late_night_diner_counter_stool",
+      "category": "late_night_diner",
+      "name": "Counter Stool",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "sitting",
+        "classic",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "sit sideways on the stool",
+          "anchor": "hips"
+        },
+        {
+          "text": "elbow on the counter",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look over your shoulder",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit sideways on the counter stool",
+        "Rest one elbow on the counter",
+        "Look over your shoulder at the camera"
+      ],
+      "prompt": {
+        "action": "sits sideways on a diner counter stool with an elbow on the counter, looking over the shoulder at the camera",
+        "outfit": {
+          "women": "a leather jacket, a mini skirt and boots"
+        },
+        "scene": "A diner counter with chrome stools and a neon sign behind, flash photo"
+      }
+    },
+    {
+      "id": "late_night_diner_door_exit",
+      "category": "late_night_diner",
+      "name": "Door Exit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "walking",
+        "candid",
+        "night"
+      ],
+      "hints": [
+        {
+          "text": "push the door open",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look back",
+          "anchor": "head"
+        },
+        {
+          "text": "one foot out",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Push open the diner door",
+        "Step out into the night",
+        "Look back at the camera"
+      ],
+      "prompt": {
+        "action": "pushes open a glass diner door with one hand stepping out into the night, looking back at the camera, flash photo",
+        "outfit": {
+          "women": "a puffer jacket and wide jeans"
+        },
+        "scene": "A diner entrance at night with a neon sign and a dark street behind"
+      }
+    },
+    {
+      "id": "late_night_diner_neon_stand",
+      "category": "late_night_diner",
+      "name": "Neon Stand",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "hands in pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "lean on the wall",
+          "anchor": "hips"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean against the wall under the neon sign",
+        "Hands in your pockets",
+        "Look straight at the camera"
+      ],
+      "prompt": {
+        "action": "leans on a wall under a glowing neon diner sign with hands in the pockets, looking straight at the camera, flash photo",
+        "outfit": {
+          "women": "an oversized jacket and a mini skirt with tights"
+        },
+        "scene": "A night street outside a diner under a red neon sign"
+      }
+    },
+    {
+      "id": "late_night_diner_burger_hold",
+      "category": "late_night_diner",
+      "name": "Burger Hold",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold the burger with both hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "big bite",
+          "anchor": "head"
+        },
+        {
+          "text": "elbows on the table",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Pick up a burger with both hands",
+        "Take a big bite",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "holds a big burger with both hands about to take a bite, looking at the camera, elbows on the table",
+        "outfit": {
+          "men": "a plain tee and a varsity jacket"
+        },
+        "scene": "A diner booth with plates and a milkshake, harsh flash"
+      }
+    },
+    {
+      "id": "late_night_diner_menu_read",
+      "category": "late_night_diner",
+      "name": "Menu Read",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "hold the menu",
+          "anchor": "hands"
+        },
+        {
+          "text": "squint at it",
+          "anchor": "head"
+        },
+        {
+          "text": "lean back",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold the menu open",
+        "Squint at the choices",
+        "Lean back in the booth"
+      ],
+      "prompt": {
+        "action": "sits in a booth holding an open menu up with both hands, squinting at it, leaning back",
+        "outfit": {
+          "men": "a flannel shirt and a tee"
+        },
+        "scene": "A late-night diner booth with chrome and neon, harsh flash"
+      }
+    },
+    {
+      "id": "late_night_diner_coffee_refill",
+      "category": "late_night_diner",
+      "name": "Coffee Refill",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "hold the mug out",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the waitress",
+          "anchor": "head"
+        },
+        {
+          "text": "tired grin",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold your mug out",
+        "Look at the waitress off camera",
+        "Give a tired grin"
+      ],
+      "prompt": {
+        "action": "holds a coffee mug out for a refill, looking at a waitress off camera with a tired grin",
+        "outfit": {
+          "men": "a denim jacket and a tee"
+        },
+        "scene": "A diner table with a coffee pot and plates, harsh flash"
+      }
+    },
+    {
+      "id": "late_night_diner_jukebox_lean_m",
+      "category": "late_night_diner",
+      "name": "Jukebox Choose",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "flip the selector",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "lean in",
+          "anchor": "head"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Stand at the jukebox",
+        "Flip through the song selector",
+        "Lean in and read"
+      ],
+      "prompt": {
+        "action": "stands at a diner jukebox flipping through the song selector with one hand, leaning in to read, weight on one leg",
+        "outfit": {
+          "men": "a leather jacket and jeans"
+        },
+        "scene": "A diner corner with a glowing jukebox, neon light, harsh flash"
+      }
+    },
+    {
+      "id": "late_night_diner_window_stare",
+      "category": "late_night_diner",
+      "name": "Window Stare",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "classic",
+        "no-face"
+      ],
+      "hints": [
+        {
+          "text": "rest your chin",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look out the window",
+          "anchor": "head"
+        },
+        {
+          "text": "reflection in the glass",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit by the window",
+        "Rest your chin on your hand",
+        "Stare out at the night"
+      ],
+      "prompt": {
+        "action": "sits by a diner window with chin on one hand staring out at the night street, his reflection in the glass, shot from the side",
+        "outfit": {
+          "men": "a dark jacket and a beanie"
+        },
+        "scene": "A diner window booth at night with rain and neon reflections"
+      }
+    },
+    {
+      "id": "late_night_diner_fry_stack_head",
+      "category": "late_night_diner",
+      "name": "Fry Pile",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "fun",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hold up a fistful of fries",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "laugh",
+          "anchor": "head"
+        },
+        {
+          "text": "lean forward",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Grab a fistful of fries",
+        "Hold them up",
+        "Laugh at the camera"
+      ],
+      "prompt": {
+        "action": "holds up a fistful of french fries towards the camera laughing, leaning forward over a table full of plates",
+        "outfit": {
+          "men": "a hoodie and a chain"
+        },
+        "scene": "A diner booth with fries and shakes, harsh flash"
+      }
     }
   ],
   "generation": [
@@ -9526,6 +13622,582 @@
       "variant": "men",
       "file": "rain_m_soaked_laugh__men",
       "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, outside on a rainy day. A young Latino man, early twenties, stands in the rain with hands up, laughing, hair and shirt getting wet. He wears a white tee. Rainy park with green trees, raindrops visible. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "christmas_market_mug_warmth",
+      "variant": "women",
+      "file": "christmas_market_mug_warmth__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at an evening Christmas market. A young white American woman, early twenties, stands at a Christmas market holding a steaming mug with both hands close to the chest, looking at the camera with a soft smile. She wears a cream wool coat, a red scarf, a knit beanie. Wooden market stalls with warm string lights and blurred crowds in the evening. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "christmas_market_stall_browse",
+      "variant": "women",
+      "file": "christmas_market_stall_browse__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at an evening Christmas market. A young Black American woman, early twenties, stands at a market stall holding a glass ornament up in one hand and looking down at it, other hand in the coat pocket. She wears a camel coat, a plaid scarf, black boots. A market stall full of ornaments and lights, evening, soft glow. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "christmas_market_lights_walk",
+      "variant": "women",
+      "file": "christmas_market_lights_walk__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at an evening Christmas market. A young white European woman, early twenties, walks slowly down a lit Christmas market aisle with both hands in coat pockets, glancing to one side. She wears a long black coat, a cream scarf, white sneakers. A Christmas market aisle with string lights overhead and stalls on both sides at dusk. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "christmas_market_sweet_treat",
+      "variant": "women",
+      "file": "christmas_market_sweet_treat__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at an evening Christmas market. A young Latina woman, early twenties, takes a bite of a warm cinnamon pastry held in one hand, eyes closed with a happy expression. She wears a red knit sweater, a white beanie. Beside a food stall at a Christmas market, steam and string lights in the background. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "christmas_market_tree_lean",
+      "variant": "women",
+      "file": "christmas_market_tree_lean__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at an evening Christmas market. A young white American woman, early twenties, leans back against a wooden railing in front of a large lit Christmas tree, ankles crossed, looking off to the side. She wears a black puffer coat, a red beanie, jeans and boots. A big decorated Christmas tree glowing in a town square in the evening. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "christmas_market_scarf_wrap",
+      "variant": "women",
+      "file": "christmas_market_scarf_wrap__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at an evening Christmas market. A young Black American woman, early twenties, pulls a thick scarf up towards the chin with both hands, looking at the camera, cold cheeks. She wears a beige coat and a big chunky knit scarf. A Christmas market in the evening with warm lights blurred behind. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "christmas_market_chestnut_share",
+      "variant": "men",
+      "file": "christmas_market_chestnut_share__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at an evening Christmas market. A young white European man, early twenties, holds out a paper cone of roasted chestnuts towards the camera with one hand, grinning, the other hand in the coat pocket. He wears a navy peacoat and a grey scarf. A Christmas market stall selling roasted chestnuts with steam and string lights in the evening. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "christmas_market_cheers_mug",
+      "variant": "men",
+      "file": "christmas_market_cheers_mug__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at an evening Christmas market. A young Latino man, early twenties, raises a steaming mug towards the camera in a cheers, leaning in slightly with a warm smile. He wears a dark green parka and a beanie. A busy Christmas market in the evening with warm string lights blurred behind. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "christmas_market_hat_try",
+      "variant": "men",
+      "file": "christmas_market_hat_try__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at an evening Christmas market. A young white American man, early twenties, tries on a knit hat at a market stall adjusting it with both hands while looking into a small mirror on the stall. He wears a grey wool coat over a hoodie. A Christmas market stall selling knitted hats under string lights, evening. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "christmas_market_bridge_view",
+      "variant": "men",
+      "file": "christmas_market_bridge_view__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at an evening Christmas market. A young Black American man, early twenties, leans on a stone bridge railing holding a mug in one hand and looking at a glowing Christmas market below, half turned to the camera. He wears a black wool coat and a beanie. A stone bridge in the evening with a glowing Christmas market and church behind. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "christmas_market_sausage_bite",
+      "variant": "men",
+      "file": "christmas_market_sausage_bite__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at an evening Christmas market. A young white European man, early twenties, takes a big bite of a sausage in a bun held in one hand, a paper tray in the other, eyes on the camera. He wears a quilted jacket and a wool hat. A Christmas market food stand with steam and lights, evening. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "christmas_market_look_up_tree",
+      "variant": "men",
+      "file": "christmas_market_look_up_tree__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at an evening Christmas market. A young Latino man, early twenties, stands with hands in the coat pockets and feet apart looking up at a huge glowing Christmas tree, seen from behind and the side. He wears a long grey coat and a scarf. A large decorated Christmas tree in a town square at dusk with people blurred around. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "cozy_holiday_tree_glow",
+      "variant": "women",
+      "file": "cozy_holiday_tree_glow__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a cozy living room at Christmas. A young white American woman, early twenties, sits on the floor next to a lit Christmas tree hugging the knees and looking up at the lights. She wears red plaid pajamas and thick socks. A living room with a decorated tree, warm fairy lights, dark evening outside the window. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "cozy_holiday_gift_wrap",
+      "variant": "women",
+      "file": "cozy_holiday_gift_wrap__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a cozy living room at Christmas. A young Black American woman, early twenties, sits on the floor wrapping a gift box, one hand tying a ribbon, looking down at the box with a smile. She wears a cream oversized sweater and jeans. A living room floor with wrapping paper, ribbons and a Christmas tree behind. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "cozy_holiday_cocoa_sofa",
+      "variant": "women",
+      "file": "cozy_holiday_cocoa_sofa__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a cozy living room at Christmas. A young white European woman, early twenties, curled up in the corner of a sofa under a blanket holding a mug of hot chocolate with marshmallows with both hands, head tilted. She wears an oversized cream sweater, a wool blanket. A cozy sofa by a lit Christmas tree and a window, soft lamp light. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "cozy_holiday_fireplace_back",
+      "variant": "women",
+      "file": "cozy_holiday_fireplace_back__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a cozy living room at Christmas. A young Latina woman, early twenties, stands beside a fireplace with one hand resting on the mantel, looking into the fire, one foot forward. She wears a knit dress, tights and thick socks. A living room fireplace with stockings and warm firelight, dark room. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "cozy_holiday_tree_decorate",
+      "variant": "women",
+      "file": "cozy_holiday_tree_decorate__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a cozy living room at Christmas. A young white American woman, early twenties, hangs a red ornament on a Christmas tree branch with one hand, looking at the branch, a box of ornaments in the other hand. She wears a red sweater and jeans, hair in a messy bun. A living room with a half-decorated tree and boxes on the floor, warm light. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "cozy_holiday_pj_morning",
+      "variant": "women",
+      "file": "cozy_holiday_pj_morning__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a cozy living room at Christmas. A young Black American woman, early twenties, sits cross-legged on the floor under a Christmas tree on Christmas morning, one arm stretched up in a yawn, sleepy smile. She wears matching red-and-white pajamas, messy hair. Christmas morning living room with presents under a tree and soft daylight from a window. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "cozy_holiday_sofa_sprawl",
+      "variant": "men",
+      "file": "cozy_holiday_sofa_sprawl__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a cozy living room at Christmas. A young white European man, early twenties, sits back on a sofa with one arm along the backrest and legs crossed, looking at a lit Christmas tree with a relaxed smile. He wears a grey knit sweater and dark jeans. A living room with a decorated tree, warm lamp light, dark evening outside. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "cozy_holiday_stocking_hang",
+      "variant": "men",
+      "file": "cozy_holiday_stocking_hang__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a cozy living room at Christmas. A young Latino man, early twenties, reaches up to hang a red stocking on a fireplace mantel hook, looking at it with a smile. He wears a red flannel shirt and jeans. A fireplace mantel with garland and candles in a warm living room. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "cozy_holiday_tree_lights_untangle",
+      "variant": "men",
+      "file": "cozy_holiday_tree_lights_untangle__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a cozy living room at Christmas. A young white American man, early twenties, sits on the floor cross-legged holding a big tangle of Christmas lights with a comically puzzled frown. He wears a grey hoodie and joggers. A living room floor with boxes of decorations and a half-decorated tree. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "cozy_holiday_gift_shake",
+      "variant": "men",
+      "file": "cozy_holiday_gift_shake__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a cozy living room at Christmas. A young Black American man, early twenties, holds a wrapped gift box up next to one ear shaking it with a curious raised eyebrow. He wears a cable-knit sweater and jeans. A living room floor with wrapped presents under a tree, soft light. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "cozy_holiday_cocoa_window",
+      "variant": "men",
+      "file": "cozy_holiday_cocoa_window__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a cozy living room at Christmas. A young white European man, early twenties, stands at a window leaning on the frame holding a mug at the chest, watching snow fall outside, seen in side profile. He wears a thick wool sweater and sweatpants. A cozy living room window with snow falling outside and a tree glowing behind. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "cozy_holiday_couch_nap",
+      "variant": "men",
+      "file": "cozy_holiday_couch_nap__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a cozy living room at Christmas. A young Latino man, early twenties, lies back on a sofa under a blanket with hands resting on the chest and eyes closed, a small smile, a lit tree in the background. He wears grey pajamas and thick socks. A living room on a winter evening with a lit Christmas tree. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "new_years_eve_champagne_toast",
+      "variant": "women",
+      "file": "new_years_eve_champagne_toast__women",
+      "prompt": "Photo taken by a friend on an iPhone with the flash on, at eye level from a few steps away, at a New Year's Eve party. A young white American woman, early twenties, raises a champagne flute towards the camera with a big laugh, other hand on the hip. She wears a sparkly silver sequin dress. A party with warm lights, balloons and blurred friends at night, flash photo. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "new_years_eve_confetti_throw",
+      "variant": "women",
+      "file": "new_years_eve_confetti_throw__women",
+      "prompt": "Photo taken by a friend on an iPhone with the flash on, at eye level from a few steps away, at a New Year's Eve party. A young Black American woman, early twenties, tosses a handful of gold confetti into the air with both hands, head tilted back, laughing. She wears a gold sequin top and black trousers. A dark party room with string lights and gold balloons, flash photo. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "new_years_eve_countdown_look",
+      "variant": "women",
+      "file": "new_years_eve_countdown_look__women",
+      "prompt": "Photo taken by a friend on an iPhone with the flash on, at eye level from a few steps away, at a New Year's Eve party. A young white European woman, early twenties, looks down at a watch on the wrist with a small smile, then glancing up at the camera, a drink in the other hand. She wears a black satin slip dress and a thin gold necklace. A New Year's Eve party with a banner and balloons at night, soft flash. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "new_years_eve_sparkler_swirl",
+      "variant": "women",
+      "file": "new_years_eve_sparkler_swirl__women",
+      "prompt": "Photo taken by a friend on an iPhone with the flash on, at eye level from a few steps away, at a New Year's Eve party. A young Latina woman, early twenties, holds a lit sparkler out to one side drawing a circle of light, looking at it, one foot stepped back. She wears a long black coat over a black dress, hair down. A dark winter night in a backyard with fairy lights and a little snow. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "new_years_eve_balcony_view",
+      "variant": "women",
+      "file": "new_years_eve_balcony_view__women",
+      "prompt": "Photo taken by a friend on an iPhone with the flash on, at eye level from a few steps away, at a New Year's Eve party. A young white American woman, early twenties, leans on a balcony rail with a drink in one hand, looking out at city lights, half turned to the camera. She wears a black velvet dress and a fuzzy jacket. A high balcony at night with a glittering city skyline and fireworks haze in the distance. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "new_years_eve_mirror_glam",
+      "variant": "women",
+      "file": "new_years_eve_mirror_glam__women",
+      "prompt": "Photo taken by a friend on an iPhone with the flash on, at eye level from a few steps away, at a New Year's Eve party. A young Black American woman, early twenties, takes a mirror selfie holding a phone at chest height, one hip popped, chin tucked slightly, full outfit visible. She wears a sparkly sequin mini dress and heels. A bedroom mirror with warm lamps and a party getting-ready mess behind. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "new_years_eve_bowtie_fix",
+      "variant": "men",
+      "file": "new_years_eve_bowtie_fix__men",
+      "prompt": "Photo taken by a friend on an iPhone with the flash on, at eye level from a few steps away, at a New Year's Eve party. A young white European man, early twenties, adjusts a bow tie with both hands looking at the camera, chin slightly up, confident. He wears a black tuxedo and a bow tie. A party hallway with warm lights and balloons at night, flash photo. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "new_years_eve_pop_bottle",
+      "variant": "men",
+      "file": "new_years_eve_pop_bottle__men",
+      "prompt": "Photo taken by a friend on an iPhone with the flash on, at eye level from a few steps away, at a New Year's Eve party. A young Latino man, early twenties, holds up a champagne bottle as the cork pops, face turned away laughing, foam spraying. He wears a black shirt with the sleeves rolled and a watch. A party with balloons and warm lights at night, flash photo. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "new_years_eve_group_cheer_solo",
+      "variant": "men",
+      "file": "new_years_eve_group_cheer_solo__men",
+      "prompt": "Photo taken by a friend on an iPhone with the flash on, at eye level from a few steps away, at a New Year's Eve party. A young white American man, early twenties, raises a glass high with one arm and pumps the other fist, shouting cheers with a huge smile. He wears a dark blazer over a black tee. A crowded New Year's Eve party with confetti, flash photo. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "new_years_eve_rooftop_midnight",
+      "variant": "men",
+      "file": "new_years_eve_rooftop_midnight__men",
+      "prompt": "Photo taken by a friend on an iPhone with the flash on, at eye level from a few steps away, at a New Year's Eve party. A young Black American man, early twenties, stands with hands in the coat pockets looking up at fireworks over a city skyline, seen from behind and the side. He wears a long dark overcoat and a scarf. A rooftop at night with city lights and colourful fireworks in the sky. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "new_years_eve_tie_loosen",
+      "variant": "men",
+      "file": "new_years_eve_tie_loosen__men",
+      "prompt": "Photo taken by a friend on an iPhone with the flash on, at eye level from a few steps away, at a New Year's Eve party. A young white European man, early twenties, leans on a wall loosening a tie with one hand and a tired happy smile, confetti on the shoulders. He wears a white shirt, a loose tie and a dark suit jacket. A hallway after a party with confetti on the floor and warm light. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "new_years_eve_elevator_selfie",
+      "variant": "men",
+      "file": "new_years_eve_elevator_selfie__men",
+      "prompt": "Photo taken by a friend on an iPhone with the flash on, at eye level from a few steps away, at a New Year's Eve party. A young Latino man, early twenties, takes a mirror selfie in a mirrored elevator holding a phone at chest height, weight on one leg, looking at the screen. He wears a black suit and open-collar shirt. A mirrored elevator with warm lights, a party night. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "winter_walk_snow_stroll",
+      "variant": "women",
+      "file": "winter_walk_snow_stroll__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a snowy city street in daytime. A young white American woman, early twenties, walks slowly towards the camera down a snowy street with both hands in coat pockets, looking slightly past the camera. She wears a long camel coat, a cream scarf and boots. A quiet city street covered with fresh snow, parked cars and bare trees, soft overcast daylight. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "winter_walk_look_back_snow",
+      "variant": "women",
+      "file": "winter_walk_look_back_snow__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a snowy city street in daytime. A young Black American woman, early twenties, walks away from the camera down a snowy street turning the head back over the shoulder with a soft smile, one hand in a pocket. She wears a black wool coat, a red scarf, a beanie. A snowy city street with lamp posts and falling snow, soft daylight. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "winter_walk_snowflake_catch",
+      "variant": "women",
+      "file": "winter_walk_snowflake_catch__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a snowy city street in daytime. A young white European woman, early twenties, stands with one palm held out to catch falling snowflakes, looking up with a soft smile. She wears a white puffer jacket and a pom-pom beanie. A snowy park with light snow falling and blurred trees behind. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "winter_walk_bench_blanket",
+      "variant": "women",
+      "file": "winter_walk_bench_blanket__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a snowy city street in daytime. A young Latina woman, early twenties, sits on the backrest of a snowy park bench with feet on the seat holding a takeaway coffee cup in both hands, looking at the camera. She wears a long coat, a chunky scarf and boots. A snowy park bench under bare trees with soft overcast daylight. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "winter_walk_snow_lay",
+      "variant": "women",
+      "file": "winter_walk_snow_lay__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a snowy city street in daytime. A young white American woman, early twenties, lies on their back in fresh snow with arms and legs spread wide making a snow angel, smiling up at the sky, shot from above. She wears a bright red puffer jacket and a white beanie. A field of fresh white snow, shot from above, bright daylight. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "winter_walk_crosswalk_pose",
+      "variant": "women",
+      "file": "winter_walk_crosswalk_pose__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a snowy city street in daytime. A young Black American woman, early twenties, walks mid-stride across a snowy crosswalk with arms swinging naturally and chin up, a cold breath cloud visible. She wears a long black puffer coat, white sneakers. A snowy city crosswalk with cars waiting and tall buildings, grey winter daylight. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "winter_walk_hood_up",
+      "variant": "men",
+      "file": "winter_walk_hood_up__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a snowy city street in daytime. A young white European man, early twenties, walks along a snowy street with the hood up and hands deep in the jacket pockets, head slightly down. He wears a black puffer jacket, a beanie and boots. A snowy city street with parked cars and bare trees, grey winter daylight. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "winter_walk_snowball_ready",
+      "variant": "men",
+      "file": "winter_walk_snowball_ready__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a snowy city street in daytime. A young Latino man, early twenties, draws an arm back about to throw a snowball at the camera, a mischievous grin, one foot forward. He wears a navy winter jacket and a wool hat. A snowy park with trees and fresh snow, bright overcast daylight. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "winter_walk_breath_cloud",
+      "variant": "men",
+      "file": "winter_walk_breath_cloud__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a snowy city street in daytime. A young white American man, early twenties, rubs both hands together and breathes out a visible cloud, shoulders pulled up against the cold, looking at the camera. He wears a grey parka and a beanie. A snowy city street in cold daylight. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "winter_walk_gate_lean",
+      "variant": "men",
+      "file": "winter_walk_gate_lean__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a snowy city street in daytime. A young Black American man, early twenties, leans on an iron park gate with arms crossed and ankles crossed, looking at the camera, snow on the ground. He wears a long wool coat and a scarf. A snowy park entrance with an iron gate and bare trees. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "winter_walk_sled_sit",
+      "variant": "men",
+      "file": "winter_walk_sled_sit__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a snowy city street in daytime. A young white European man, early twenties, sits on a wooden sled holding its rope with both hands, feet up on the front, big smile, snowy hill behind. He wears a puffer jacket, a beanie and mittens. A snowy hill with trees and sledding tracks under a blue-grey sky. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "winter_walk_steps_sit",
+      "variant": "men",
+      "file": "winter_walk_steps_sit__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a snowy city street in daytime. A young Latino man, early twenties, sits on a snowy stone staircase with elbows on knees and hands clasped, looking ahead calmly. He wears a dark parka and boots. Stone steps dusted with snow beside an old city building, grey daylight. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "photo_dump_blurry_laugh",
+      "variant": "women",
+      "file": "photo_dump_blurry_laugh__women",
+      "prompt": "Candid photo taken by a friend on an iPhone, slightly off-center and a little imperfect like a real photo dump post. A young white American woman, early twenties, laughs hard looking at something off camera, one hand half covering the mouth, slightly motion-blurred. She wears a white tee under an open denim jacket. A city sidewalk with blurred shops behind, afternoon daylight. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "photo_dump_coffee_walk",
+      "variant": "women",
+      "file": "photo_dump_coffee_walk__women",
+      "prompt": "Candid photo taken by a friend on an iPhone, slightly off-center and a little imperfect like a real photo dump post. A young Black American woman, early twenties, walks along a sidewalk holding a takeaway coffee cup in one hand, mid-step, looking away, tote bag on the shoulder. She wears an oversized blazer, a graphic tee and straight jeans. A busy city sidewalk with trees and storefronts, bright afternoon. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "photo_dump_hand_in_hair",
+      "variant": "women",
+      "file": "photo_dump_hand_in_hair__women",
+      "prompt": "Candid photo taken by a friend on an iPhone, slightly off-center and a little imperfect like a real photo dump post. A young white European woman, early twenties, runs one hand through the hair, looking down and away with a slight smile. She wears a fitted knit top and small hoop earrings. Beside a sunny window in an apartment, soft light. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "photo_dump_shadow_shot",
+      "variant": "women",
+      "file": "photo_dump_shadow_shot__women",
+      "prompt": "Candid photo taken by a friend on an iPhone, slightly off-center and a little imperfect like a real photo dump post. A young Latina woman, early twenties, stands sideways to the low sun with arms shaped in a simple frame, a long shadow stretching across the ground and wall, face turned away. She wears a linen shirt and wide trousers. A sunlit plaster wall and pavement at golden hour, a strong long shadow. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "photo_dump_car_window",
+      "variant": "women",
+      "file": "photo_dump_car_window__women",
+      "prompt": "Candid photo taken by a friend on an iPhone, slightly off-center and a little imperfect like a real photo dump post. A young white American woman, early twenties, sits in a car passenger seat with an arm resting on the open window, sunglasses on, looking out at the road, wind in the hair. She wears a ribbed tank top and sunglasses. Inside a car in the afternoon, the road and trees blurred outside the window. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "photo_dump_floor_sit",
+      "variant": "women",
+      "file": "photo_dump_floor_sit__women",
+      "prompt": "Candid photo taken by a friend on an iPhone, slightly off-center and a little imperfect like a real photo dump post. A young Black American woman, early twenties, sits on a wooden floor leaning back on both hands, legs stretched out, head tilted back with eyes closed in the sun. She wears a baggy tee and light denim shorts. A bright apartment floor by a large window with warm sun patches. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "photo_dump_bike_lean",
+      "variant": "men",
+      "file": "photo_dump_bike_lean__men",
+      "prompt": "Candid photo taken by a friend on an iPhone, slightly off-center and a little imperfect like a real photo dump post. A young white European man, early twenties, stands leaning on a parked bicycle with one hand on the handlebar, looking away from the camera. He wears a linen shirt, rolled jeans and sneakers. A sunny side street with plants and brick walls, afternoon. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "photo_dump_sunglasses_adjust",
+      "variant": "men",
+      "file": "photo_dump_sunglasses_adjust__men",
+      "prompt": "Candid photo taken by a friend on an iPhone, slightly off-center and a little imperfect like a real photo dump post. A young Latino man, early twenties, adjusts sunglasses with one hand, chin tucked, a small smirk, looking at the camera. He wears a white tee and an open shirt. A bright sunny street with blurred shops behind. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "photo_dump_curb_sit",
+      "variant": "men",
+      "file": "photo_dump_curb_sit__men",
+      "prompt": "Candid photo taken by a friend on an iPhone, slightly off-center and a little imperfect like a real photo dump post. A young white American man, early twenties, sits on a curb with elbows on knees looking at the camera, a skateboard beside him. He wears a vintage tee, baggy jeans and sneakers. A quiet street at golden hour with a parked car and a skateboard. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "photo_dump_headphones_walk",
+      "variant": "men",
+      "file": "photo_dump_headphones_walk__men",
+      "prompt": "Candid photo taken by a friend on an iPhone, slightly off-center and a little imperfect like a real photo dump post. A young Black American man, early twenties, walks along a sidewalk with big headphones on and hands in pockets, glancing back at the camera. He wears a hooded sweatshirt and wide jeans. A city sidewalk with trees and blurred cars, overcast afternoon. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "photo_dump_stair_phone",
+      "variant": "men",
+      "file": "photo_dump_stair_phone__men",
+      "prompt": "Candid photo taken by a friend on an iPhone, slightly off-center and a little imperfect like a real photo dump post. A young white European man, early twenties, sits on outdoor concrete stairs looking down at a phone held in one hand, legs spread, relaxed. He wears a washed denim jacket and a plain tee. Outdoor concrete stairs in a city plaza, soft afternoon light. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "photo_dump_laugh_walk_back",
+      "variant": "men",
+      "file": "photo_dump_laugh_walk_back__men",
+      "prompt": "Candid photo taken by a friend on an iPhone, slightly off-center and a little imperfect like a real photo dump post. A young Latino man, early twenties, walks backwards away from the camera laughing, arms swinging loose, slightly motion blurred. He wears a bomber jacket and jeans. A sunny city street with blurred shops, afternoon light. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "record_shop_crate_dig",
+      "variant": "women",
+      "file": "record_shop_crate_dig__women",
+      "prompt": "Photo taken by a friend on a film-style iPhone camera at eye level from a few steps away, in a record store. A young white American woman, early twenties, stands at a record bin flipping through vinyl records, looking down at the covers, leaning on the bin. She wears a vintage denim jacket and a band tee. A record store with crates of vinyl and posters on the walls, warm tungsten light. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "record_shop_headphone_listen",
+      "variant": "women",
+      "file": "record_shop_headphone_listen__women",
+      "prompt": "Photo taken by a friend on a film-style iPhone camera at eye level from a few steps away, in a record store. A young Black American woman, early twenties, holds one side of big headphones to the ear with eyes closed, swaying slightly, a record sleeve in the other hand. She wears a cropped cardigan and baggy jeans. A listening station in a record store with shelves of vinyl behind. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "record_shop_album_cover",
+      "variant": "women",
+      "file": "record_shop_album_cover__women",
+      "prompt": "Photo taken by a friend on a film-style iPhone camera at eye level from a few steps away, in a record store. A young white European woman, early twenties, holds a vinyl record sleeve up in front of the lower face, looking at the camera over the top of it. She wears a knit vest over a white shirt. A record store aisle with colorful album covers behind, film look. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "record_shop_rail_flip",
+      "variant": "women",
+      "file": "record_shop_rail_flip__women",
+      "prompt": "Photo taken by a friend on a film-style iPhone camera at eye level from a few steps away, in a record store. A young Latina woman, early twenties, holds a vintage jacket on a hanger from a clothes rail in one hand, looking at the price tag, weight on one leg. She wears a oversized tee, a mini skirt and chunky sneakers. A thrift store with long racks of clothes under warm lights. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "record_shop_jukebox_lean",
+      "variant": "women",
+      "file": "record_shop_jukebox_lean__women",
+      "prompt": "Photo taken by a friend on a film-style iPhone camera at eye level from a few steps away, in a record store. A young white American woman, early twenties, leans back against an old jukebox with arms crossed loosely and ankles crossed, looking at the camera. She wears a leather jacket, a white tee and jeans. A retro record-store corner with a glowing jukebox and posters, warm light. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "record_shop_vinyl_sit",
+      "variant": "women",
+      "file": "record_shop_vinyl_sit__women",
+      "prompt": "Photo taken by a friend on a film-style iPhone camera at eye level from a few steps away, in a record store. A young Black American woman, early twenties, sits cross-legged on the floor with a stack of vinyl records around, holding one up to read the back, smiling. She wears a cardigan and a mini skirt with tights. The floor between record shelves in a store, warm tungsten light. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "record_shop_flip_record_read",
+      "variant": "men",
+      "file": "record_shop_flip_record_read__men",
+      "prompt": "Photo taken by a friend on a film-style iPhone camera at eye level from a few steps away, in a record store. A young white European man, early twenties, holds a vinyl record in both hands reading the back cover with raised eyebrows, leaning on a shelf. He wears a corduroy jacket and a band tee. A record store with shelves of vinyl and posters, warm tungsten light. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "record_shop_turntable_drop",
+      "variant": "men",
+      "file": "record_shop_turntable_drop__men",
+      "prompt": "Photo taken by a friend on a film-style iPhone camera at eye level from a few steps away, in a record store. A young Latino man, early twenties, stands at a turntable lowering the needle onto a spinning record with one hand, looking down at it, seen in side profile. He wears a flannel shirt and glasses. A listening corner of a record store with a turntable and shelves. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "record_shop_stack_carry",
+      "variant": "men",
+      "file": "record_shop_stack_carry__men",
+      "prompt": "Photo taken by a friend on a film-style iPhone camera at eye level from a few steps away, in a record store. A young white American man, early twenties, walks down a record store aisle carrying a tall stack of records against the chest, looking ahead with a smile. He wears a denim jacket and a plain tee. A record store aisle with colorful shelves, warm light. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "record_shop_counter_pay",
+      "variant": "men",
+      "file": "record_shop_counter_pay__men",
+      "prompt": "Photo taken by a friend on a film-style iPhone camera at eye level from a few steps away, in a record store. A young Black American man, early twenties, stands at a record store counter handing over cash with one hand and holding a record in the other, looking at someone off camera. He wears a varsity jacket and a tee. A record store counter with stickers and a register, warm light. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "record_shop_poster_lean",
+      "variant": "men",
+      "file": "record_shop_poster_lean__men",
+      "prompt": "Photo taken by a friend on a film-style iPhone camera at eye level from a few steps away, in a record store. A young white European man, early twenties, leans on a wall covered in band posters with hands in the pockets and one foot up behind, looking at the camera. He wears a leather jacket, a white tee and jeans. A wall covered in old concert posters in a record shop. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "record_shop_air_guitar",
+      "variant": "men",
+      "file": "record_shop_air_guitar__men",
+      "prompt": "Photo taken by a friend on a film-style iPhone camera at eye level from a few steps away, in a record store. A young Latino man, early twenties, plays air guitar in a record store aisle with the head tilted back and knees bent, eyes closed, big grin. He wears a band tee, jeans and boots. A record store aisle with shelves and posters, warm light. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "flower_market_bouquet_hide",
+      "variant": "women",
+      "file": "flower_market_bouquet_hide__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a flower market in soft daylight. A young white American woman, early twenties, holds a big bouquet of tulips up to cover the lower face, looking at the camera over the flowers. She wears a white shirt and a light cardigan. A flower market with buckets of colorful flowers behind, soft daylight. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "flower_market_smell_bloom",
+      "variant": "women",
+      "file": "flower_market_smell_bloom__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a flower market in soft daylight. A young Black American woman, early twenties, leans in to smell a flower held in one hand with eyes closed, bending slightly forward. She wears a knit top and a long skirt. A flower stall with buckets of peonies and tulips, soft daylight. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "flower_market_market_carry",
+      "variant": "women",
+      "file": "flower_market_market_carry__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a flower market in soft daylight. A young white European woman, early twenties, walks past flower stalls carrying a paper-wrapped bouquet in the crook of one arm, looking at the flowers beside, other hand holding a tote bag. She wears a linen dress and flat sandals. A busy flower market street with buckets of blooms, sunny morning. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "flower_market_crouch_buckets",
+      "variant": "women",
+      "file": "flower_market_crouch_buckets__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a flower market in soft daylight. A young Latina woman, early twenties, crouches next to buckets of tulips touching a flower with one hand, looking at the camera with a smile. She wears a sundress and white sneakers. Rows of flower buckets on a sunny market pavement. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "flower_market_arm_full",
+      "variant": "women",
+      "file": "flower_market_arm_full__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a flower market in soft daylight. A young white American woman, early twenties, hugs a huge armful of fresh flowers resting the cheek on them, eyes closed with a happy smile. She wears a pastel knit and a long skirt. A flower market stall with white and pink blooms, soft daylight. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "flower_market_wrap_paper",
+      "variant": "women",
+      "file": "flower_market_wrap_paper__women",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a flower market in soft daylight. A young Black American woman, early twenties, stands at a flower stall holding a wrapped bouquet in one hand and handing money with the other, laughing at someone off camera. She wears a striped shirt and a long skirt. A flower stall with a florist's counter and buckets, sunny. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "flower_market_buy_roses",
+      "variant": "men",
+      "file": "flower_market_buy_roses__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a flower market in soft daylight. A young white European man, early twenties, holds up a bunch of red roses in one hand while looking at a florist off camera, smiling. He wears a light blue shirt and a beige jacket. A flower market stall with buckets of roses, sunny morning. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "flower_market_bike_basket",
+      "variant": "men",
+      "file": "flower_market_bike_basket__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a flower market in soft daylight. A young Latino man, early twenties, stands next to a bicycle with a basket full of fresh flowers, one hand on the handlebar, looking at the camera. He wears a linen shirt and light trousers. A sunny cobblestone street next to a flower market. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "flower_market_sniff_sunflower",
+      "variant": "men",
+      "file": "flower_market_sniff_sunflower__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a flower market in soft daylight. A young white American man, early twenties, holds a big sunflower close to the face scrunching the nose in a playful sniff. He wears a white tee and an open shirt. A flower market with rows of sunflowers, bright sunshine. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "flower_market_tulip_row",
+      "variant": "men",
+      "file": "flower_market_tulip_row__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a flower market in soft daylight. A young Black American man, early twenties, walks between rows of colorful tulips with hands clasped behind the back, looking down at the blooms, seen from the side. He wears a cream knit sweater and trousers. A tulip field or market rows of tulips in soft daylight. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "flower_market_stem_trim",
+      "variant": "men",
+      "file": "flower_market_stem_trim__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a flower market in soft daylight. A young white European man, early twenties, trims the stems of a bouquet with scissors, looking at the cut closely, a workbench with flowers around. He wears an apron over a plain tee. A florist workbench with flowers and paper, soft daylight. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "flower_market_bucket_carry",
+      "variant": "men",
+      "file": "flower_market_bucket_carry__men",
+      "prompt": "Photo taken by a friend on an iPhone at eye level from a few steps away, at a flower market in soft daylight. A young Latino man, early twenties, carries a heavy bucket full of flowers in one hand leaning slightly away to balance, walking with a smile. He wears a rolled-sleeve shirt and work trousers. A flower market lane with buckets of blooms, morning light. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "late_night_diner_booth_lean",
+      "variant": "women",
+      "file": "late_night_diner_booth_lean__women",
+      "prompt": "Photo taken by a friend on an iPhone with a harsh flash at eye level across the table, in a late-night diner. A young white American woman, early twenties, sits in a diner booth with an elbow on the table and chin on one hand, looking at the camera, flash on. She wears a black leather jacket and a white tank top. A late-night diner with a red vinyl booth, chrome and neon signs, harsh flash. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "late_night_diner_shake_sip",
+      "variant": "women",
+      "file": "late_night_diner_shake_sip__women",
+      "prompt": "Photo taken by a friend on an iPhone with a harsh flash at eye level across the table, in a late-night diner. A young Black American woman, early twenties, holds a tall milkshake glass with both hands sipping through a straw, eyes looking up at the camera. She wears a cropped knit top and hoop earrings. A diner table with fries and a burger, red booth, flash photography. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "late_night_diner_fry_toss",
+      "variant": "women",
+      "file": "late_night_diner_fry_toss__women",
+      "prompt": "Photo taken by a friend on an iPhone with a harsh flash at eye level across the table, in a late-night diner. A young white European woman, early twenties, holds up a french fry between two fingers laughing, leaning back in the booth, looking at someone across the table. She wears a striped tee and a cardigan. A diner booth with plates of fries and drinks, flash photography. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "late_night_diner_counter_stool",
+      "variant": "women",
+      "file": "late_night_diner_counter_stool__women",
+      "prompt": "Photo taken by a friend on an iPhone with a harsh flash at eye level across the table, in a late-night diner. A young Latina woman, early twenties, sits sideways on a diner counter stool with an elbow on the counter, looking over the shoulder at the camera. She wears a leather jacket, a mini skirt and boots. A diner counter with chrome stools and a neon sign behind, flash photo. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "late_night_diner_door_exit",
+      "variant": "women",
+      "file": "late_night_diner_door_exit__women",
+      "prompt": "Photo taken by a friend on an iPhone with a harsh flash at eye level across the table, in a late-night diner. A young white American woman, early twenties, pushes open a glass diner door with one hand stepping out into the night, looking back at the camera, flash photo. She wears a puffer jacket and wide jeans. A diner entrance at night with a neon sign and a dark street behind. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "late_night_diner_neon_stand",
+      "variant": "women",
+      "file": "late_night_diner_neon_stand__women",
+      "prompt": "Photo taken by a friend on an iPhone with a harsh flash at eye level across the table, in a late-night diner. A young Black American woman, early twenties, leans on a wall under a glowing neon diner sign with hands in the pockets, looking straight at the camera, flash photo. She wears an oversized jacket and a mini skirt with tights. A night street outside a diner under a red neon sign. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "late_night_diner_burger_hold",
+      "variant": "men",
+      "file": "late_night_diner_burger_hold__men",
+      "prompt": "Photo taken by a friend on an iPhone with a harsh flash at eye level across the table, in a late-night diner. A young white European man, early twenties, holds a big burger with both hands about to take a bite, looking at the camera, elbows on the table. He wears a plain tee and a varsity jacket. A diner booth with plates and a milkshake, harsh flash. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "late_night_diner_menu_read",
+      "variant": "men",
+      "file": "late_night_diner_menu_read__men",
+      "prompt": "Photo taken by a friend on an iPhone with a harsh flash at eye level across the table, in a late-night diner. A young Latino man, early twenties, sits in a booth holding an open menu up with both hands, squinting at it, leaning back. He wears a flannel shirt and a tee. A late-night diner booth with chrome and neon, harsh flash. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "late_night_diner_coffee_refill",
+      "variant": "men",
+      "file": "late_night_diner_coffee_refill__men",
+      "prompt": "Photo taken by a friend on an iPhone with a harsh flash at eye level across the table, in a late-night diner. A young white American man, early twenties, holds a coffee mug out for a refill, looking at a waitress off camera with a tired grin. He wears a denim jacket and a tee. A diner table with a coffee pot and plates, harsh flash. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "late_night_diner_jukebox_lean_m",
+      "variant": "men",
+      "file": "late_night_diner_jukebox_lean_m__men",
+      "prompt": "Photo taken by a friend on an iPhone with a harsh flash at eye level across the table, in a late-night diner. A young Black American man, early twenties, stands at a diner jukebox flipping through the song selector with one hand, leaning in to read, weight on one leg. He wears a leather jacket and jeans. A diner corner with a glowing jukebox, neon light, harsh flash. Whole body from head to shoes fits in the frame, shoes visible at the bottom. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "late_night_diner_window_stare",
+      "variant": "men",
+      "file": "late_night_diner_window_stare__men",
+      "prompt": "Photo taken by a friend on an iPhone with a harsh flash at eye level across the table, in a late-night diner. A young white European man, early twenties, sits by a diner window with chin on one hand staring out at the night street, his reflection in the glass, shot from the side. He wears a dark jacket and a beanie. A diner window booth at night with rain and neon reflections. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
+    },
+    {
+      "pose_id": "late_night_diner_fry_stack_head",
+      "variant": "men",
+      "file": "late_night_diner_fry_stack_head__men",
+      "prompt": "Photo taken by a friend on an iPhone with a harsh flash at eye level across the table, in a late-night diner. A young Latino man, early twenties, holds up a fistful of french fries towards the camera laughing, leaning forward over a table full of plates. He wears a hoodie and a chain. A diner booth with fries and shakes, harsh flash. Framed from the waist up. Real unedited iPhone photo, natural light, real skin texture, fabric creases, ordinary person, no text or watermark."
     }
   ]
 }

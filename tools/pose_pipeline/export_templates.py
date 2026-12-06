@@ -33,6 +33,8 @@ def build(site: Path = SITE) -> int:
     count = 0
     for category in catalog["categories"]:
         for t in category["templates"]:
+            if t["scene"].startswith("http"):
+                continue  # pose-photo templates point at the already-published /poses/ images
             src = SOURCE / t["scene"]
             if not src.exists():
                 raise SystemExit(f"missing scene image for {t['id']}: {src}")

@@ -48,7 +48,15 @@ class TemplateDetailViewModel(
                 analytics.log(AnalyticsEvents.TEMPLATE_PHOTO_PICKED)
                 updateState { copy(photoUri = action.uri, failure = null) }
             }
-            is TemplateDetailUiAction.OnTweakChange -> updateState { copy(tweak = action.text.take(MAX_TWEAK), failure = null) }
+            is TemplateDetailUiAction.OnTweakChange -> updateState {
+                // Only a template that prints the user's own text (a year or a name) has this box.
+                val input = template?.textInput
+                val cleaned = when (input?.kind) {
+                    "year" -> action.text.filter { it.isDigit() }
+                    else -> action.text.filter { it.isLetter() || it == ' ' || it == '\'' || it == '-' }
+                }
+                copy(tweak = cleaned.take(input?.maxLength ?: 0), failure = null)
+            }
             TemplateDetailUiAction.OnCreateClick -> create()
             TemplateDetailUiAction.OnConsentAccept -> {
                 analytics.log(AnalyticsEvents.TEMPLATE_CONSENT_ACCEPT)
@@ -90,9 +98,17 @@ class TemplateDetailViewModel(
         when {
             !state.aiReady -> updateState { copy(failure = FailureKind.NotConfigured) }
             state.photoUri == null -> sendEffect(TemplateDetailUiEffect.PickPhoto)
+            state.template?.textInput != null && !textLooksComplete(state) -> updateState { copy(failure = FailureKind.TextNeeded) }
             !generation.hasConsent() -> updateState { copy(showConsent = true) }
             else -> generate()
         }
+    }
+
+    /** A year needs four digits; a name needs at least one letter. */
+    private fun textLooksComplete(state: TemplateDetailUiState): Boolean {
+        val input = state.template?.textInput ?: return true
+        val text = state.tweak.trim()
+        return if (input.kind == "year") text.length == 4 else text.any { it.isLetter() }
     }
 
     private var generateJob: Job? = null

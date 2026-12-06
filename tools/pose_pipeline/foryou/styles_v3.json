@@ -1,0 +1,29 @@
+{
+  "note": "Styles from the user's own screenshots of real posts (same like/comment counts = slides of one post). See screenshots_batch1.tsv. Our own prompts; no brand logos, no cash, no alcohol, no religious clothing in the prompts. {p} = person description. jali_shadow has hidden likes: source_likes is an estimate (score_estimated) taken from its 1.7K comments.",
+  "styles": [
+    {"rank": 99, "id": "clay_model", "name": "Clay me", "source_likes": 2000, "source_comments": 707,
+     "prompt": "A handmade claymation figure of {p} sitting on a plain pastel beige backdrop, soft studio light, the same pose and clothes as the person, sleepy half-closed eyes, a slightly sarcastic smile, visible clay texture and fingerprints.",
+     "variants": ["sitting on the floor with one knee up, leaning back on one arm", "sitting close, arm over the knee, relaxed", "standing with hands in pockets, head tilted", "leaning on one hand, legs crossed"]},
+    {"rank": 99, "id": "light_beam", "name": "Light beam", "source_likes": 691, "source_comments": 2100,
+     "prompt": "A black-and-white low-key portrait of {p} in black clothes against a pure black background, a single narrow shaft of light cutting across the eyes, the rest of the face in deep shadow, intense gaze, fine grain.",
+     "variants": ["looking over the shoulder, light across the eyes", "head in profile, light across the cheekbone and eye", "face turned three quarters, one hand near the chin", "looking down at the camera, light across the eyes"]},
+    {"rank": 99, "id": "rush_hour", "name": "Rush hour", "source_likes": 609, "source_comments": 615,
+     "prompt": "A cinematic film photograph of {p} sitting or standing perfectly still and sharp in a busy transit scene while everything behind is motion-blurred by a long exposure: moving people and a passing train, muted warm film colors, shallow depth of field.",
+     "variants": ["crouching on a tiled subway platform in an oversized grey wool coat, a yellow train blurred behind", "standing at a snowy city crossing in a thick cream scarf and puffer coat, soft snowfall, blurred crowd and glowing car lights", "leaning back on a white tiled metro wall with eyes closed in a navy jacket, a blurred crowd streaming past"]},
+    {"rank": 99, "id": "fly_high", "name": "Fly high", "source_likes": 385, "source_comments": 397,
+     "prompt": "A warm golden-hour photograph of {p} in a loose linen or cotton shirt outdoors at sunset, a flock of birds flying all around, some soft and blurred close to the camera, dust and warm light in the air, film grain.",
+     "variants": ["looking back over the shoulder, birds blurred in the foreground", "hair blowing across the face, birds in the pale sky behind", "kneeling in tall grass looking up at the birds, side profile", "standing with the jacket open, birds flying past"]},
+    {"rank": 99, "id": "night_streetwear", "name": "Night streetwear", "source_likes": 323, "source_comments": 713,
+     "prompt": "A dark moody streetwear portrait of {p} at night, low-key cinematic light, baggy dark cargo pants and a retro track jacket or oversized tee, shallow depth of field, grain.",
+     "variants": ["standing next to an open black car door at night, hands in the jacket pockets, looking down at the camera", "sitting in a dim music studio beside a speaker, sunglasses on, long hair, looking down", "leaning on a car roof under a single streetlight", "walking away from a parked car, glancing back"]},
+    {"rank": 99, "id": "flash_street", "name": "Flash street", "source_likes": 273, "source_comments": 340,
+     "prompt": "A raw film-flash street snapshot of {p} in baggy light-wash jeans, a grey zip hoodie, chunky white sneakers and black wraparound sunglasses, harsh direct flash, a bare concrete background, 35mm film grain.",
+     "variants": ["sitting on a concrete curb with elbows on the knees, looking up at the camera", "a tight crop on the face and shoulders with the sunglasses on, shot from a low tilted angle", "standing against a concrete wall with hands in the hoodie pocket", "crouching on the pavement, looking over the sunglasses"]},
+    {"rank": 99, "id": "afterparty_flash", "name": "After-party flash", "source_likes": 264, "source_comments": 430,
+     "prompt": "A disposable-camera flash photo of {p} dressed up in a black leather jacket after a party, messy hair, tired cool expression, rich old-fashioned interior with warm tungsten light, grainy film look.",
+     "variants": ["sitting in a deep green marble bathtub in a leather jacket and a loose tie, head resting on one hand, a glass bottle in the other hand", "sitting on the floor of an old brass elevator with the doors open, leg up, a small note on the floor", "leaning on a velvet sofa in a dim hallway, looking at the camera", "sitting on a marble staircase with the jacket off one shoulder"]},
+    {"rank": 99, "id": "jali_shadow", "name": "Window lattice", "source_likes": 1000, "score_estimated": true, "source_comments": 1700,
+     "prompt": "A dark cinematic portrait of {p} in dark clothes standing beside a window with a carved lattice screen, the sunlight throwing a pattern of lattice shadows across the face and clothes, the rest of the frame deep black, calm gaze to the side.",
+     "variants": ["standing three quarters, looking out of the window, hands clasped", "face in profile, one hand resting on the window frame", "leaning on the wall, light pattern across the shoulder", "looking over the shoulder at the camera"]}
+  ]
+}

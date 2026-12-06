@@ -134,4 +134,5 @@
     <string name="splash_tag_mirror">سيلفي المرآة</string>
     <string name="splash_tag_cafe">مقهى</string>
     <string name="splash_tag_night">سهرة</string>
+    <string name="template_sample_photos_title">أو جرب صورة توضيحية</string>
 </resources>

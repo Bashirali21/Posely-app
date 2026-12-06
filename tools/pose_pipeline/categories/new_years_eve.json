@@ -1,0 +1,505 @@
+{
+  "category": {
+    "id": "new_years_eve",
+    "name": "New Year's Eve",
+    "color": "#F59F00",
+    "order": 28,
+    "shot": "Photo taken by a friend on an iPhone with the flash on, at eye level from a few steps away, at a New Year's Eve party",
+    "season": null
+  },
+  "research": "Trend notes: sparkle outfits, party flash, champagne toasts, countdown selfies, confetti.",
+  "poses": [
+    {
+      "id": "new_years_eve_champagne_toast",
+      "name": "Champagne Toast",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "raise your glass",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "big laugh",
+          "anchor": "head"
+        },
+        {
+          "text": "other hand on your hip",
+          "anchor": "hips"
+        }
+      ],
+      "steps": [
+        "Raise your glass to the camera",
+        "Laugh a little",
+        "Put your other hand on your hip"
+      ],
+      "prompt": {
+        "action": "raises a champagne flute towards the camera with a big laugh, other hand on the hip",
+        "outfit": {
+          "women": "a sparkly silver sequin dress"
+        },
+        "scene": "A party with warm lights, balloons and blurred friends at night, flash photo"
+      }
+    },
+    {
+      "id": "new_years_eve_confetti_throw",
+      "name": "Confetti Throw",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "action",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "throw both hands up",
+          "anchor": "hands"
+        },
+        {
+          "text": "head back, laughing",
+          "anchor": "head"
+        },
+        {
+          "text": "knees slightly bent",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Hold some confetti in both hands",
+        "Throw it up and laugh",
+        "Bend your knees a little"
+      ],
+      "prompt": {
+        "action": "tosses a handful of gold confetti into the air with both hands, head tilted back, laughing",
+        "outfit": {
+          "women": "a gold sequin top and black trousers"
+        },
+        "scene": "A dark party room with string lights and gold balloons, flash photo"
+      }
+    },
+    {
+      "id": "new_years_eve_countdown_look",
+      "name": "Countdown Look",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "check your wrist",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "shoulders back",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Look down at your watch",
+        "Glance up at the camera",
+        "Stand tall"
+      ],
+      "prompt": {
+        "action": "looks down at a watch on the wrist with a small smile, then glancing up at the camera, a drink in the other hand",
+        "outfit": {
+          "women": "a black satin slip dress and a thin gold necklace"
+        },
+        "scene": "A New Year's Eve party with a banner and balloons at night, soft flash"
+      }
+    },
+    {
+      "id": "new_years_eve_sparkler_swirl",
+      "name": "Sparkler Swirl",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "action",
+        "night"
+      ],
+      "hints": [
+        {
+          "text": "draw a circle with it",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the sparkler",
+          "anchor": "head"
+        },
+        {
+          "text": "one foot back",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Hold a sparkler out to the side",
+        "Look at it as you draw a circle",
+        "Put one foot back"
+      ],
+      "prompt": {
+        "action": "holds a lit sparkler out to one side drawing a circle of light, looking at it, one foot stepped back",
+        "outfit": {
+          "women": "a long black coat over a black dress, hair down"
+        },
+        "scene": "A dark winter night in a backyard with fairy lights and a little snow"
+      }
+    },
+    {
+      "id": "new_years_eve_balcony_view",
+      "name": "Balcony View",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "lean on the rail",
+          "anchor": "hips"
+        },
+        {
+          "text": "look at the skyline",
+          "anchor": "head"
+        },
+        {
+          "text": "drink in your hand",
+          "anchor": "rightHand"
+        }
+      ],
+      "steps": [
+        "Lean on the balcony rail",
+        "Look out over the lights",
+        "Hold your drink loosely"
+      ],
+      "prompt": {
+        "action": "leans on a balcony rail with a drink in one hand, looking out at city lights, half turned to the camera",
+        "outfit": {
+          "women": "a black velvet dress and a fuzzy jacket"
+        },
+        "scene": "A high balcony at night with a glittering city skyline and fireworks haze in the distance"
+      }
+    },
+    {
+      "id": "new_years_eve_mirror_glam",
+      "name": "Mirror Glam",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "mirror",
+        "standing",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "phone at chest height",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "hip popped",
+          "anchor": "hips"
+        },
+        {
+          "text": "chin down a bit",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold your phone at chest height",
+        "Pop one hip",
+        "Tuck your chin slightly"
+      ],
+      "prompt": {
+        "action": "takes a mirror selfie holding a phone at chest height, one hip popped, chin tucked slightly, full outfit visible",
+        "outfit": {
+          "women": "a sparkly sequin mini dress and heels"
+        },
+        "scene": "A bedroom mirror with warm lamps and a party getting-ready mess behind"
+      }
+    },
+    {
+      "id": "new_years_eve_bowtie_fix",
+      "name": "Bow Tie Fix",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "adjust the bow tie",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        },
+        {
+          "text": "chin slightly up",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Adjust your bow tie with both hands",
+        "Look at the camera",
+        "Lift your chin a little"
+      ],
+      "prompt": {
+        "action": "adjusts a bow tie with both hands looking at the camera, chin slightly up, confident",
+        "outfit": {
+          "men": "a black tuxedo and a bow tie"
+        },
+        "scene": "A party hallway with warm lights and balloons at night, flash photo"
+      }
+    },
+    {
+      "id": "new_years_eve_pop_bottle",
+      "name": "Pop The Bottle",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "action",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold the bottle up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "turn your face",
+          "anchor": "head"
+        },
+        {
+          "text": "brace your stance",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Hold a champagne bottle up",
+        "Turn your face away as the cork pops",
+        "Brace your stance"
+      ],
+      "prompt": {
+        "action": "holds up a champagne bottle as the cork pops, face turned away laughing, foam spraying",
+        "outfit": {
+          "men": "a black shirt with the sleeves rolled and a watch"
+        },
+        "scene": "A party with balloons and warm lights at night, flash photo"
+      }
+    },
+    {
+      "id": "new_years_eve_group_cheer_solo",
+      "name": "Cheers Solo",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "glass up high",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "shout cheers",
+          "anchor": "head"
+        },
+        {
+          "text": "other fist up",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Raise your glass high",
+        "Shout cheers",
+        "Pump your other fist"
+      ],
+      "prompt": {
+        "action": "raises a glass high with one arm and pumps the other fist, shouting cheers with a huge smile",
+        "outfit": {
+          "men": "a dark blazer over a black tee"
+        },
+        "scene": "A crowded New Year's Eve party with confetti, flash photo"
+      }
+    },
+    {
+      "id": "new_years_eve_rooftop_midnight",
+      "name": "Midnight Rooftop",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "night"
+      ],
+      "hints": [
+        {
+          "text": "hands in your coat",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the fireworks",
+          "anchor": "head"
+        },
+        {
+          "text": "feet apart",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Stand on the rooftop edge area",
+        "Hands in your coat pockets",
+        "Look up at the fireworks"
+      ],
+      "prompt": {
+        "action": "stands with hands in the coat pockets looking up at fireworks over a city skyline, seen from behind and the side",
+        "outfit": {
+          "men": "a long dark overcoat and a scarf"
+        },
+        "scene": "A rooftop at night with city lights and colourful fireworks in the sky"
+      }
+    },
+    {
+      "id": "new_years_eve_tie_loosen",
+      "name": "Tie Loosen",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "loosen the tie",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "tired smile",
+          "anchor": "head"
+        },
+        {
+          "text": "lean on the wall",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Lean on the wall",
+        "Loosen your tie with one hand",
+        "Give a tired happy smile"
+      ],
+      "prompt": {
+        "action": "leans on a wall loosening a tie with one hand and a tired happy smile, confetti on the shoulders",
+        "outfit": {
+          "men": "a white shirt, a loose tie and a dark suit jacket"
+        },
+        "scene": "A hallway after a party with confetti on the floor and warm light"
+      }
+    },
+    {
+      "id": "new_years_eve_elevator_selfie",
+      "name": "Elevator Selfie",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "mirror",
+        "standing",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "phone at chest height",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        },
+        {
+          "text": "look at the screen",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand in front of an elevator mirror",
+        "Hold your phone at chest height",
+        "Look at the screen"
+      ],
+      "prompt": {
+        "action": "takes a mirror selfie in a mirrored elevator holding a phone at chest height, weight on one leg, looking at the screen",
+        "outfit": {
+          "men": "a black suit and open-collar shirt"
+        },
+        "scene": "A mirrored elevator with warm lights, a party night"
+      }
+    }
+  ]
+}

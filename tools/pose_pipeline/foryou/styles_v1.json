@@ -1,0 +1,141 @@
+{
+  "note": "Styles from the real top photo posts of an AI-prompt account (public likes/comments read 2026-12-06). Each post is a carousel: one cover slide, ~6 sample slides of the SAME style on different people/poses, and a last 'comment PROMPT' slide. I looked at the sample slides, then wrote our own prompts; no image or prompt text was copied. {p} = person description (gen_templates.py PERSON). rank = real likes of the source post. Each style has 'variants' (poses/angles seen in the samples) so one style can become several templates. Format idea seen in several: the original photo is shown as a small inset in the corner of the result.",
+  "avoid": "The 'B&W poster' samples use real celebrity names and likenesses. We must not do that: our version is generic (no names, no celebrity faces).",
+  "styles": [
+    {
+      "rank": 1,
+      "id": "dark_crow",
+      "name": "Dark crows",
+      "source_likes": 199000,
+      "source_comments": 185000,
+      "prompt": "A black-and-white portrait photo of {p} in a long black wool coat standing in an empty field under a heavy overcast sky, wind in the hair, looking off to the side, a flock of black crows flying around them, shot from a low angle, moody, high contrast, fine film grain.",
+      "variants": [
+        "looking up at the crows, collar up, low angle",
+        "3/4 turn, hair blowing across the face, crows close",
+        "profile view, hands in coat pockets",
+        "standing still, crows overhead, wide shot"
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "pixel_painting",
+      "name": "Pixel painting",
+      "source_likes": 84000,
+      "source_comments": 77000,
+      "prompt": "A detailed pixel-art style digital painting of {p} as a game-art character, wearing streetwear (a cap, an oversized hoodie, baggy cargo pants and chunky sneakers), sitting relaxed on the brick steps of a city stoop with a green door and small posters, warm autumn light, textured painterly pixels, rich colors, same face and pose as the photo.",
+      "variants": [
+        "sitting on a brick stoop with headphones",
+        "chin on hand on stone steps, tote bag",
+        "sitting on an off-road vehicle at a canyon lake overlook",
+        "leaning on a graffiti wall at golden hour"
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "crowd_blur",
+      "name": "Still in the crowd",
+      "source_likes": 47000,
+      "source_comments": 111000,
+      "prompt": "A cinematic street photo of {p} in a black puffer jacket standing perfectly still and sharp, looking up and slightly to the side, in the middle of a busy crowd of blurred people moving past, long-exposure motion blur, cool grey-teal tones, shallow depth of field, shot at eye level.",
+      "variants": [
+        "looking up with a small smile",
+        "looking to the side, serious",
+        "hands in pockets, crowd rushing past",
+        "red beanie and scarf in the blurred crowd"
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "beach_bw",
+      "name": "Moody shore",
+      "source_likes": 2304,
+      "source_comments": 4927,
+      "prompt": "A black-and-white editorial photo of {p} at the shoreline in a loose open white shirt, wind-tossed hair, one hand at the neck, waves around the legs, dramatic dusk clouds over the sea, fine film grain.",
+      "variants": [
+        "walking through shallow surf seen from the side",
+        "sitting on wet sand with the reflection and dramatic clouds",
+        "standing, shirt open and blowing, hand on neck"
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "angel_wings",
+      "name": "Angel wings",
+      "source_likes": 2114,
+      "source_comments": 3249,
+      "prompt": "A black-and-white portrait of {p} with the head bowed and eyes lowered, a huge glowing white feathered wing spread behind them, soft rim light, deep black background, cinematic and dreamy.",
+      "variants": [
+        "head bowed, one big wing behind",
+        "face turned down into the wing, strong rim light",
+        "both wings, looking down, dark background"
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "bw_poster",
+      "name": "Black & white poster",
+      "source_likes": 2093,
+      "source_comments": 5365,
+      "prompt": "A black-and-white poster-style portrait of {p} on a pure black background, the face half lit from the side and looking down, a dark jacket, a large empty dark area for a name, no text, no logos.",
+      "variants": [
+        "face on the right, looking down, space on the left",
+        "long dark hair, face half in shadow",
+        "side profile, sharp rim light"
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "studio_noir",
+      "name": "Studio noir",
+      "source_likes": 1947,
+      "source_comments": 4706,
+      "prompt": "A black-and-white studio portrait of {p} with a soft grey gradient backdrop, dark coat, dramatic soft light, magazine cover look, no text.",
+      "variants": [
+        "head tilted back, chin up, black oversized sweatshirt, arms behind",
+        "a faint second silhouette (double exposure) behind, dark coat",
+        "dark coat collar pulled up over the lower face with a beam of light across"
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "golden_travel",
+      "name": "Golden travel",
+      "source_likes": 1437,
+      "source_comments": 3042,
+      "prompt": "A warm golden-hour travel photo of {p} walking barefoot along a sunset beach on a rocky coast in a light linen outfit, sea and boats behind, soft glowing light, relaxed, candid.",
+      "variants": [
+        "heart gesture with the hands against a blue sky with clouds",
+        "sitting on the roof of a car in the mountains with small hand-drawn doodles (sun, clouds, hearts) over the sky",
+        "lying in a meadow of wildflowers shot from above, vintage camera and a book beside"
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "neon_smear",
+      "name": "Neon smear",
+      "source_likes": 1307,
+      "source_comments": 1945,
+      "prompt": "A cinematic portrait of {p} with a horizontal motion-smear and ghosting effect across the face, intense orange and teal gel lighting, a dark hoodie, dark background, intense direct gaze.",
+      "variants": [
+        "orange glow on the left, teal on the right, face smeared to the left",
+        "teal background with a red streak through the eyes",
+        "heavy orange smear over half of the face"
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "macro_realism",
+      "name": "Macro realism",
+      "source_likes": 1266,
+      "source_comments": 4722,
+      "prompt": "An extreme close-up macro beauty photo of {p}'s face, hyper-detailed skin with freckles and pores, soft natural window light, ultra realistic.",
+      "variants": [
+        "the eye and eyebrow with sharp lashes",
+        "the lips and chin, glossy and natural",
+        "profile close-up of the nose and cheek with freckles",
+        "low golden sun on the face with hair strands across the eye, long lashes",
+        "half the face in warm shadow, a hand resting on the cheek, cream knit sweater"
+      ]
+    }
+  ]
+}

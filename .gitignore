@@ -17,3 +17,4 @@ tools/pages/node_modules/
 *.aab
 node_modules/
 .wrangler/
+tools/template_thumbs/

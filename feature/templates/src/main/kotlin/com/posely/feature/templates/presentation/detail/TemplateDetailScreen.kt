@@ -15,6 +15,8 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
@@ -32,6 +34,7 @@ import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import com.posely.data.templates.domain.model.Template
 import com.posely.designsystem.R
@@ -123,15 +126,51 @@ private fun ColumnScope.PickSection(state: TemplateDetailUiState, onAction: (Tem
         }
     }
     Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-        Text(stringResource(R.string.template_change_label), style = Posely.type.caption, color = colors.ink)
-        OutlinedTextField(
-            value = state.tweak,
-            onValueChange = { onAction(TemplateDetailUiAction.OnTweakChange(it)) },
-            placeholder = { Text(stringResource(R.string.template_change_hint)) },
-            singleLine = true,
-            keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
-            modifier = Modifier.fillMaxWidth(),
-        )
+        Text(stringResource(R.string.template_sample_photos_title), style = Posely.type.caption, color = colors.inkMuted)
+        Row(
+            horizontalArrangement = Arrangement.spacedBy(10.dp),
+            modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+        ) {
+            val sampleUris = listOf(
+                "asset:///sample_photos/sample_1.jpg",
+                "asset:///sample_photos/sample_2.jpg",
+                "asset:///sample_photos/sample_3.jpg",
+                "asset:///sample_photos/sample_4.jpg",
+            )
+            sampleUris.forEach { sampleUri ->
+                val isSelected = state.photoUri == sampleUri
+                StickerCard(
+                    modifier = Modifier.width(72.dp).aspectRatio(3f / 4f),
+                    color = if (isSelected) colors.pink else colors.surface,
+                    contentPadding = PaddingValues(0.dp),
+                    onClick = { onAction(TemplateDetailUiAction.OnPhotoPicked(sampleUri)) },
+                ) {
+                    PhotoImage(
+                        source = sampleUri,
+                        contentDescription = null,
+                        modifier = Modifier.fillMaxSize(),
+                        maxSidePx = 300,
+                    )
+                }
+            }
+        }
+    }
+    // The text box exists only for templates that print the user's own text (a birth year, a name).
+    state.template?.textInput?.let { input ->
+        Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(input.label, style = Posely.type.caption, color = colors.ink)
+            OutlinedTextField(
+                value = state.tweak,
+                onValueChange = { onAction(TemplateDetailUiAction.OnTweakChange(it)) },
+                placeholder = { Text(input.hint) },
+                singleLine = true,
+                keyboardOptions = KeyboardOptions(
+                    keyboardType = if (input.kind == "year") KeyboardType.Number else KeyboardType.Text,
+                    imeAction = ImeAction.Done,
+                ),
+                modifier = Modifier.fillMaxWidth(),
+            )
+        }
     }
     StickerButton(
         text = stringResource(R.string.template_create),
@@ -220,6 +259,7 @@ private fun FailureCard(kind: FailureKind) {
         FailureKind.NotConfigured -> R.string.template_failure_not_configured
         FailureKind.BadPhoto -> R.string.template_failure_bad_photo
         FailureKind.SafetyUnavailable -> R.string.template_failure_safety
+        FailureKind.TextNeeded -> R.string.template_failure_text_needed
     }
     StickerCard(modifier = Modifier.fillMaxWidth(), color = Posely.colors.pink) {
         Text(stringResource(message), style = Posely.type.label, color = Posely.colors.onSticker)

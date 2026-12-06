@@ -1,0 +1,505 @@
+{
+  "category": {
+    "id": "record_shop",
+    "name": "Record Shop & Thrift",
+    "color": "#B08968",
+    "order": 31,
+    "shot": "Photo taken by a friend on a film-style iPhone camera at eye level from a few steps away, in a record store",
+    "season": null
+  },
+  "research": "Trend notes: analog grain, crate digging, vintage jackets, headphones on, thrift-store rails.",
+  "poses": [
+    {
+      "id": "record_shop_crate_dig",
+      "name": "Crate Dig",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "flip through records",
+          "anchor": "hands"
+        },
+        {
+          "text": "look down",
+          "anchor": "head"
+        },
+        {
+          "text": "lean on the bin",
+          "anchor": "hips"
+        }
+      ],
+      "steps": [
+        "Stand at a record bin",
+        "Flip through the records",
+        "Look down at the covers"
+      ],
+      "prompt": {
+        "action": "stands at a record bin flipping through vinyl records, looking down at the covers, leaning on the bin",
+        "outfit": {
+          "women": "a vintage denim jacket and a band tee"
+        },
+        "scene": "A record store with crates of vinyl and posters on the walls, warm tungsten light"
+      }
+    },
+    {
+      "id": "record_shop_headphone_listen",
+      "name": "Headphone Listen",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "hold the headphones to your ear",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "eyes closed",
+          "anchor": "head"
+        },
+        {
+          "text": "sway a little",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Hold one headphone to your ear",
+        "Close your eyes",
+        "Sway a little to the music"
+      ],
+      "prompt": {
+        "action": "holds one side of big headphones to the ear with eyes closed, swaying slightly, a record sleeve in the other hand",
+        "outfit": {
+          "women": "a cropped cardigan and baggy jeans"
+        },
+        "scene": "A listening station in a record store with shelves of vinyl behind"
+      }
+    },
+    {
+      "id": "record_shop_album_cover",
+      "name": "Album Cover",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "hold the record up",
+          "anchor": "hands"
+        },
+        {
+          "text": "record covers part of your face",
+          "anchor": "head"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold a record up in front of you",
+        "Let it cover part of your face",
+        "Look at the camera with one eye"
+      ],
+      "prompt": {
+        "action": "holds a vinyl record sleeve up in front of the lower face, looking at the camera over the top of it",
+        "outfit": {
+          "women": "a knit vest over a white shirt"
+        },
+        "scene": "A record store aisle with colorful album covers behind, film look"
+      }
+    },
+    {
+      "id": "record_shop_rail_flip",
+      "name": "Rail Flip",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "outfit"
+      ],
+      "hints": [
+        {
+          "text": "hold a jacket up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the tag",
+          "anchor": "head"
+        },
+        {
+          "text": "weight on one leg",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Hold a jacket from a clothes rail",
+        "Look at the price tag",
+        "Shift your weight to one leg"
+      ],
+      "prompt": {
+        "action": "holds a vintage jacket on a hanger from a clothes rail in one hand, looking at the price tag, weight on one leg",
+        "outfit": {
+          "women": "a oversized tee, a mini skirt and chunky sneakers"
+        },
+        "scene": "A thrift store with long racks of clothes under warm lights"
+      }
+    },
+    {
+      "id": "record_shop_jukebox_lean",
+      "name": "Jukebox Lean",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "lean against it",
+          "anchor": "hips"
+        },
+        {
+          "text": "cross your arms",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean back against the jukebox",
+        "Cross your arms loosely",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "leans back against an old jukebox with arms crossed loosely and ankles crossed, looking at the camera",
+        "outfit": {
+          "women": "a leather jacket, a white tee and jeans"
+        },
+        "scene": "A retro record-store corner with a glowing jukebox and posters, warm light"
+      }
+    },
+    {
+      "id": "record_shop_vinyl_sit",
+      "name": "Vinyl Sit",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "sit on the floor",
+          "anchor": "legs"
+        },
+        {
+          "text": "records around you",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at a cover",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the floor with a stack of records",
+        "Hold one up to read it",
+        "Smile at a find"
+      ],
+      "prompt": {
+        "action": "sits cross-legged on the floor with a stack of vinyl records around, holding one up to read the back, smiling",
+        "outfit": {
+          "women": "a cardigan and a mini skirt with tights"
+        },
+        "scene": "The floor between record shelves in a store, warm tungsten light"
+      }
+    },
+    {
+      "id": "record_shop_flip_record_read",
+      "name": "Back Cover Read",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "hold the record",
+          "anchor": "hands"
+        },
+        {
+          "text": "read the back",
+          "anchor": "head"
+        },
+        {
+          "text": "lean on the shelf",
+          "anchor": "hips"
+        }
+      ],
+      "steps": [
+        "Hold a record in both hands",
+        "Read the back cover",
+        "Lean on the shelf"
+      ],
+      "prompt": {
+        "action": "holds a vinyl record in both hands reading the back cover with raised eyebrows, leaning on a shelf",
+        "outfit": {
+          "men": "a corduroy jacket and a band tee"
+        },
+        "scene": "A record store with shelves of vinyl and posters, warm tungsten light"
+      }
+    },
+    {
+      "id": "record_shop_turntable_drop",
+      "name": "Needle Drop",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "classic",
+        "no-face"
+      ],
+      "hints": [
+        {
+          "text": "lower the needle",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the record",
+          "anchor": "head"
+        },
+        {
+          "text": "other hand on the table",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Stand at a turntable",
+        "Lower the needle onto the record",
+        "Watch it spin"
+      ],
+      "prompt": {
+        "action": "stands at a turntable lowering the needle onto a spinning record with one hand, looking down at it, seen in side profile",
+        "outfit": {
+          "men": "a flannel shirt and glasses"
+        },
+        "scene": "A listening corner of a record store with a turntable and shelves"
+      }
+    },
+    {
+      "id": "record_shop_stack_carry",
+      "name": "Stack Carry",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "carry the stack",
+          "anchor": "hands"
+        },
+        {
+          "text": "look ahead",
+          "anchor": "head"
+        },
+        {
+          "text": "steady walk",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Pick up a stack of records",
+        "Carry them against your chest",
+        "Walk to the counter"
+      ],
+      "prompt": {
+        "action": "walks down a record store aisle carrying a tall stack of records against the chest, looking ahead with a smile",
+        "outfit": {
+          "men": "a denim jacket and a plain tee"
+        },
+        "scene": "A record store aisle with colorful shelves, warm light"
+      }
+    },
+    {
+      "id": "record_shop_counter_pay",
+      "name": "Counter Pay",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hand over the money",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "record in the other hand",
+          "anchor": "leftHand"
+        },
+        {
+          "text": "look at the clerk",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Stand at the counter",
+        "Hand over some cash",
+        "Hold your record in the other hand"
+      ],
+      "prompt": {
+        "action": "stands at a record store counter handing over cash with one hand and holding a record in the other, looking at someone off camera",
+        "outfit": {
+          "men": "a varsity jacket and a tee"
+        },
+        "scene": "A record store counter with stickers and a register, warm light"
+      }
+    },
+    {
+      "id": "record_shop_poster_lean",
+      "name": "Poster Wall",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "hands in pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "lean on the wall",
+          "anchor": "hips"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean on a wall of band posters",
+        "Hands in your pockets",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "leans on a wall covered in band posters with hands in the pockets and one foot up behind, looking at the camera",
+        "outfit": {
+          "men": "a leather jacket, a white tee and jeans"
+        },
+        "scene": "A wall covered in old concert posters in a record shop"
+      }
+    },
+    {
+      "id": "record_shop_air_guitar",
+      "name": "Air Guitar",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "action",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "strum the air",
+          "anchor": "hands"
+        },
+        {
+          "text": "head back",
+          "anchor": "head"
+        },
+        {
+          "text": "knees bent",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Close your eyes",
+        "Strum an air guitar",
+        "Bend your knees and lean back"
+      ],
+      "prompt": {
+        "action": "plays air guitar in a record store aisle with the head tilted back and knees bent, eyes closed, big grin",
+        "outfit": {
+          "men": "a band tee, jeans and boots"
+        },
+        "scene": "A record store aisle with shelves and posters, warm light"
+      }
+    }
+  ]
+}

@@ -4,8 +4,7 @@ import androidx.lifecycle.viewModelScope
 import com.posely.core.analytics.Analytics
 import com.posely.core.analytics.AnalyticsEvents
 import com.posely.core.mvi.BaseViewModel
-import com.posely.data.settings.domain.model.GenderPreference
-import com.posely.data.settings.domain.repository.SettingsRepository
+import com.posely.data.templates.domain.model.forYouFeed
 import com.posely.data.templates.domain.repository.TemplateRepository
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.launch
@@ -15,7 +14,6 @@ import kotlin.random.Random
 @KoinViewModel
 class TemplatesViewModel(
     templates: TemplateRepository,
-    settings: SettingsRepository,
     private val analytics: Analytics,
 ) : BaseViewModel<TemplatesUiAction, TemplatesUiState, TemplatesUiEffect>(TemplatesUiState()) {
 
@@ -25,17 +23,10 @@ class TemplatesViewModel(
     init {
         analytics.log(AnalyticsEvents.TEMPLATES_VIEW)
         viewModelScope.launch {
-            combine(templates.catalog, templates.aiConfig, settings.getSettingsStream()) { catalog, ai, prefs ->
-                Triple(catalog, ai, prefs.genderPreference)
-            }.collect { (catalog, ai, preference) ->
-                val preferred = when (preference) {
-                    GenderPreference.Women -> "w"
-                    GenderPreference.Men -> "m"
-                    GenderPreference.Everyone -> null
-                }
-                // All templates, random, with the user's own gender first.
-                val all = catalog.categories.flatMap { it.templates }.shuffled(Random(shuffleSeed))
-                val forYou = if (preferred == null) all else all.filter { it.gender == preferred } + all.filter { it.gender != preferred }
+            combine(templates.catalog, templates.aiConfig) { catalog, ai -> catalog to ai }.collect { (catalog, ai) ->
+                // For you = the ranked list (spread, same for everyone, no gender logic), then every other template
+                // in random order. One shuffle per visit, so the grid does not jump around while it is on screen.
+                val forYou = catalog.forYouFeed(shuffleSeed)
                 updateState { copy(categories = catalog.categories, forYou = forYou, aiReady = ai.isReady) }
             }
         }

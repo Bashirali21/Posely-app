@@ -1,0 +1,505 @@
+{
+  "category": {
+    "id": "cozy_holiday",
+    "name": "Cozy Holiday",
+    "color": "#E76F51",
+    "order": 27,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, in a cozy living room at Christmas",
+    "season": null
+  },
+  "research": "Trend notes: tree-lights glow, matching pajamas, wrapping gifts, cocoa on the sofa, fireplace evenings.",
+  "poses": [
+    {
+      "id": "cozy_holiday_tree_glow",
+      "name": "Tree Glow",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "cozy",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "sit close to the tree",
+          "anchor": "legs"
+        },
+        {
+          "text": "hands round your knees",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the lights",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on the floor near the tree",
+        "Hug your knees",
+        "Look at the lights, not the camera"
+      ],
+      "prompt": {
+        "action": "sits on the floor next to a lit Christmas tree hugging the knees and looking up at the lights",
+        "outfit": {
+          "women": "red plaid pajamas and thick socks"
+        },
+        "scene": "A living room with a decorated tree, warm fairy lights, dark evening outside the window"
+      }
+    },
+    {
+      "id": "cozy_holiday_gift_wrap",
+      "name": "Gift Wrap",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold the ribbon",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the box",
+          "anchor": "head"
+        },
+        {
+          "text": "tape in the other hand",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Sit with a gift and some paper",
+        "Tie the ribbon and look at it",
+        "Smile to yourself"
+      ],
+      "prompt": {
+        "action": "sits on the floor wrapping a gift box, one hand tying a ribbon, looking down at the box with a smile",
+        "outfit": {
+          "women": "a cream oversized sweater and jeans"
+        },
+        "scene": "A living room floor with wrapping paper, ribbons and a Christmas tree behind"
+      }
+    },
+    {
+      "id": "cozy_holiday_cocoa_sofa",
+      "name": "Cocoa Sofa",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "cozy",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "hold the mug high",
+          "anchor": "hands"
+        },
+        {
+          "text": "feet up on the sofa",
+          "anchor": "feet"
+        },
+        {
+          "text": "tilt your head",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Curl up in the corner of the sofa",
+        "Hold a cocoa mug with both hands",
+        "Tilt your head and look at the camera"
+      ],
+      "prompt": {
+        "action": "curled up in the corner of a sofa under a blanket holding a mug of hot chocolate with marshmallows with both hands, head tilted",
+        "outfit": {
+          "women": "an oversized cream sweater, a wool blanket"
+        },
+        "scene": "A cozy sofa by a lit Christmas tree and a window, soft lamp light"
+      }
+    },
+    {
+      "id": "cozy_holiday_fireplace_back",
+      "name": "Fireplace Glow",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "one hand on the mantel",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look into the fire",
+          "anchor": "head"
+        },
+        {
+          "text": "one foot forward",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Stand beside the fireplace",
+        "Rest one hand on the mantel",
+        "Look into the fire"
+      ],
+      "prompt": {
+        "action": "stands beside a fireplace with one hand resting on the mantel, looking into the fire, one foot forward",
+        "outfit": {
+          "women": "a knit dress, tights and thick socks"
+        },
+        "scene": "A living room fireplace with stockings and warm firelight, dark room"
+      }
+    },
+    {
+      "id": "cozy_holiday_tree_decorate",
+      "name": "Tree Decorating",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hang the ornament",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the branch",
+          "anchor": "head"
+        },
+        {
+          "text": "other hand holds a box",
+          "anchor": "leftHand"
+        }
+      ],
+      "steps": [
+        "Hang an ornament on a branch",
+        "Look at where it goes",
+        "Hold the ornament box in your other hand"
+      ],
+      "prompt": {
+        "action": "hangs a red ornament on a Christmas tree branch with one hand, looking at the branch, a box of ornaments in the other hand",
+        "outfit": {
+          "women": "a red sweater and jeans, hair in a messy bun"
+        },
+        "scene": "A living room with a half-decorated tree and boxes on the floor, warm light"
+      }
+    },
+    {
+      "id": "cozy_holiday_pj_morning",
+      "name": "Pajama Morning",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "sit cross-legged",
+          "anchor": "legs"
+        },
+        {
+          "text": "stretch one arm up",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "sleepy smile",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit cross-legged under the tree",
+        "Stretch one arm up",
+        "Give a sleepy smile"
+      ],
+      "prompt": {
+        "action": "sits cross-legged on the floor under a Christmas tree on Christmas morning, one arm stretched up in a yawn, sleepy smile",
+        "outfit": {
+          "women": "matching red-and-white pajamas, messy hair"
+        },
+        "scene": "Christmas morning living room with presents under a tree and soft daylight from a window"
+      }
+    },
+    {
+      "id": "cozy_holiday_sofa_sprawl",
+      "name": "Sofa Sprawl",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "relaxed",
+        "cozy"
+      ],
+      "hints": [
+        {
+          "text": "arm along the back",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "legs crossed",
+          "anchor": "legs"
+        },
+        {
+          "text": "look at the tree",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit back on the sofa",
+        "Put an arm along the back",
+        "Cross your legs and look at the tree"
+      ],
+      "prompt": {
+        "action": "sits back on a sofa with one arm along the backrest and legs crossed, looking at a lit Christmas tree with a relaxed smile",
+        "outfit": {
+          "men": "a grey knit sweater and dark jeans"
+        },
+        "scene": "A living room with a decorated tree, warm lamp light, dark evening outside"
+      }
+    },
+    {
+      "id": "cozy_holiday_stocking_hang",
+      "name": "Stocking Hang",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hang the stocking",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look at the mantel",
+          "anchor": "head"
+        },
+        {
+          "text": "stretch up",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Reach up to the mantel",
+        "Hang a stocking on the hook",
+        "Look at it and smile"
+      ],
+      "prompt": {
+        "action": "reaches up to hang a red stocking on a fireplace mantel hook, looking at it with a smile",
+        "outfit": {
+          "men": "a red flannel shirt and jeans"
+        },
+        "scene": "A fireplace mantel with garland and candles in a warm living room"
+      }
+    },
+    {
+      "id": "cozy_holiday_tree_lights_untangle",
+      "name": "Light Untangle",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "hold the lights",
+          "anchor": "hands"
+        },
+        {
+          "text": "frown at the tangle",
+          "anchor": "head"
+        },
+        {
+          "text": "legs crossed",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Sit on the floor with a tangle of lights",
+        "Try to pull them apart",
+        "Look at them with a funny frown"
+      ],
+      "prompt": {
+        "action": "sits on the floor cross-legged holding a big tangle of Christmas lights with a comically puzzled frown",
+        "outfit": {
+          "men": "a grey hoodie and joggers"
+        },
+        "scene": "A living room floor with boxes of decorations and a half-decorated tree"
+      }
+    },
+    {
+      "id": "cozy_holiday_gift_shake",
+      "name": "Gift Shake",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "fun",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hold the box to your ear",
+          "anchor": "hands"
+        },
+        {
+          "text": "shake it",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "raise an eyebrow",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Pick up a wrapped gift",
+        "Hold it to your ear and shake it",
+        "Look curious"
+      ],
+      "prompt": {
+        "action": "holds a wrapped gift box up next to one ear shaking it with a curious raised eyebrow",
+        "outfit": {
+          "men": "a cable-knit sweater and jeans"
+        },
+        "scene": "A living room floor with wrapped presents under a tree, soft light"
+      }
+    },
+    {
+      "id": "cozy_holiday_cocoa_window",
+      "name": "Window Cocoa",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "mug at your chest",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the snow",
+          "anchor": "head"
+        },
+        {
+          "text": "lean on the frame",
+          "anchor": "hips"
+        }
+      ],
+      "steps": [
+        "Stand at the window with a mug",
+        "Lean on the frame",
+        "Watch the snow outside"
+      ],
+      "prompt": {
+        "action": "stands at a window leaning on the frame holding a mug at the chest, watching snow fall outside, seen in side profile",
+        "outfit": {
+          "men": "a thick wool sweater and sweatpants"
+        },
+        "scene": "A cozy living room window with snow falling outside and a tree glowing behind"
+      }
+    },
+    {
+      "id": "cozy_holiday_couch_nap",
+      "name": "Couch Nap",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "lying",
+        "candid",
+        "relaxed"
+      ],
+      "hints": [
+        {
+          "text": "lie back",
+          "anchor": "shoulders"
+        },
+        {
+          "text": "hands on your chest",
+          "anchor": "hands"
+        },
+        {
+          "text": "eyes closed",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lie back on the sofa",
+        "Rest your hands on your chest",
+        "Close your eyes with a smile"
+      ],
+      "prompt": {
+        "action": "lies back on a sofa under a blanket with hands resting on the chest and eyes closed, a small smile, a lit tree in the background",
+        "outfit": {
+          "men": "grey pajamas and thick socks"
+        },
+        "scene": "A living room on a winter evening with a lit Christmas tree"
+      }
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "category": {
+    "id": "winter_walk",
+    "name": "Winter Walk",
+    "color": "#A5D8FF",
+    "order": 29,
+    "shot": "Photo taken by a friend on an iPhone at eye level from a few steps away, on a snowy city street in daytime",
+    "season": null
+  },
+  "research": "Trend notes: long coats, snow-covered streets, breath in the cold air, looking back over the shoulder.",
+  "poses": [
+    {
+      "id": "winter_walk_snow_stroll",
+      "name": "Snow Stroll",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "walk towards the camera",
+          "anchor": "legs"
+        },
+        {
+          "text": "hands in your coat",
+          "anchor": "hands"
+        },
+        {
+          "text": "look ahead",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk slowly down the snowy street",
+        "Hands in your coat pockets",
+        "Look slightly past the camera"
+      ],
+      "prompt": {
+        "action": "walks slowly towards the camera down a snowy street with both hands in coat pockets, looking slightly past the camera",
+        "outfit": {
+          "women": "a long camel coat, a cream scarf and boots"
+        },
+        "scene": "A quiet city street covered with fresh snow, parked cars and bare trees, soft overcast daylight"
+      }
+    },
+    {
+      "id": "winter_walk_look_back_snow",
+      "name": "Look Back",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "look over your shoulder",
+          "anchor": "head"
+        },
+        {
+          "text": "step forward",
+          "anchor": "feet"
+        },
+        {
+          "text": "one hand in a pocket",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Walk away from the camera",
+        "Turn your head back over your shoulder",
+        "Keep one hand in a pocket"
+      ],
+      "prompt": {
+        "action": "walks away from the camera down a snowy street turning the head back over the shoulder with a soft smile, one hand in a pocket",
+        "outfit": {
+          "women": "a black wool coat, a red scarf, a beanie"
+        },
+        "scene": "A snowy city street with lamp posts and falling snow, soft daylight"
+      }
+    },
+    {
+      "id": "winter_walk_snowflake_catch",
+      "name": "Snowflake Catch",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "candid",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "palm out to the snow",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "look up",
+          "anchor": "head"
+        },
+        {
+          "text": "eyes soft",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Hold one palm out",
+        "Look up at the snow",
+        "Smile with your eyes"
+      ],
+      "prompt": {
+        "action": "stands with one palm held out to catch falling snowflakes, looking up with a soft smile",
+        "outfit": {
+          "women": "a white puffer jacket and a pom-pom beanie"
+        },
+        "scene": "A snowy park with light snow falling and blurred trees behind"
+      }
+    },
+    {
+      "id": "winter_walk_bench_blanket",
+      "name": "Bench Break",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "cozy",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "sit on the back of the bench",
+          "anchor": "hips"
+        },
+        {
+          "text": "feet on the seat",
+          "anchor": "feet"
+        },
+        {
+          "text": "mug in both hands",
+          "anchor": "hands"
+        }
+      ],
+      "steps": [
+        "Sit on the back of a park bench",
+        "Put your feet on the seat",
+        "Hold a warm drink"
+      ],
+      "prompt": {
+        "action": "sits on the backrest of a snowy park bench with feet on the seat holding a takeaway coffee cup in both hands, looking at the camera",
+        "outfit": {
+          "women": "a long coat, a chunky scarf and boots"
+        },
+        "scene": "A snowy park bench under bare trees with soft overcast daylight"
+      }
+    },
+    {
+      "id": "winter_walk_snow_lay",
+      "name": "Snow Angel",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "lying",
+        "fun",
+        "action"
+      ],
+      "hints": [
+        {
+          "text": "arms wide",
+          "anchor": "hands"
+        },
+        {
+          "text": "legs out",
+          "anchor": "legs"
+        },
+        {
+          "text": "look up",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lie back in the snow",
+        "Spread your arms and legs wide",
+        "Look up and smile"
+      ],
+      "prompt": {
+        "action": "lies on their back in fresh snow with arms and legs spread wide making a snow angel, smiling up at the sky, shot from above",
+        "outfit": {
+          "women": "a bright red puffer jacket and a white beanie"
+        },
+        "scene": "A field of fresh white snow, shot from above, bright daylight"
+      }
+    },
+    {
+      "id": "winter_walk_crosswalk_pose",
+      "name": "Crosswalk",
+      "genders": [
+        "women"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "mid stride",
+          "anchor": "legs"
+        },
+        {
+          "text": "swing your arms",
+          "anchor": "hands"
+        },
+        {
+          "text": "chin up",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Walk across the crosswalk mid-stride",
+        "Swing your arms naturally",
+        "Chin up"
+      ],
+      "prompt": {
+        "action": "walks mid-stride across a snowy crosswalk with arms swinging naturally and chin up, a cold breath cloud visible",
+        "outfit": {
+          "women": "a long black puffer coat, white sneakers"
+        },
+        "scene": "A snowy city crosswalk with cars waiting and tall buildings, grey winter daylight"
+      }
+    },
+    {
+      "id": "winter_walk_hood_up",
+      "name": "Hood Up",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "walking",
+        "candid",
+        "full"
+      ],
+      "hints": [
+        {
+          "text": "hands in pockets",
+          "anchor": "hands"
+        },
+        {
+          "text": "head slightly down",
+          "anchor": "head"
+        },
+        {
+          "text": "steady stride",
+          "anchor": "legs"
+        }
+      ],
+      "steps": [
+        "Pull your hood up",
+        "Hands deep in your pockets",
+        "Walk with a steady stride"
+      ],
+      "prompt": {
+        "action": "walks along a snowy street with the hood up and hands deep in the jacket pockets, head slightly down",
+        "outfit": {
+          "men": "a black puffer jacket, a beanie and boots"
+        },
+        "scene": "A snowy city street with parked cars and bare trees, grey winter daylight"
+      }
+    },
+    {
+      "id": "winter_walk_snowball_ready",
+      "name": "Snowball Ready",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "medium",
+      "tags": [
+        "standing",
+        "action",
+        "fun"
+      ],
+      "hints": [
+        {
+          "text": "draw the arm back",
+          "anchor": "rightHand"
+        },
+        {
+          "text": "eyes on the target",
+          "anchor": "head"
+        },
+        {
+          "text": "step forward",
+          "anchor": "feet"
+        }
+      ],
+      "steps": [
+        "Pack a snowball in your hand",
+        "Draw your arm back",
+        "Look at the camera as if it's the target"
+      ],
+      "prompt": {
+        "action": "draws an arm back about to throw a snowball at the camera, a mischievous grin, one foot forward",
+        "outfit": {
+          "men": "a navy winter jacket and a wool hat"
+        },
+        "scene": "A snowy park with trees and fresh snow, bright overcast daylight"
+      }
+    },
+    {
+      "id": "winter_walk_breath_cloud",
+      "name": "Cold Breath",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "half",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "face",
+        "classic"
+      ],
+      "hints": [
+        {
+          "text": "rub your hands",
+          "anchor": "hands"
+        },
+        {
+          "text": "breathe out",
+          "anchor": "head"
+        },
+        {
+          "text": "shoulders up",
+          "anchor": "shoulders"
+        }
+      ],
+      "steps": [
+        "Rub your hands together",
+        "Breathe out a cloud",
+        "Pull your shoulders up against the cold"
+      ],
+      "prompt": {
+        "action": "rubs both hands together and breathes out a visible cloud, shoulders pulled up against the cold, looking at the camera",
+        "outfit": {
+          "men": "a grey parka and a beanie"
+        },
+        "scene": "A snowy city street in cold daylight"
+      }
+    },
+    {
+      "id": "winter_walk_gate_lean",
+      "name": "Gate Lean",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "standing",
+        "classic",
+        "face"
+      ],
+      "hints": [
+        {
+          "text": "lean on the gate",
+          "anchor": "hips"
+        },
+        {
+          "text": "arms crossed",
+          "anchor": "hands"
+        },
+        {
+          "text": "look at the camera",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Lean on an iron park gate",
+        "Cross your arms",
+        "Look at the camera"
+      ],
+      "prompt": {
+        "action": "leans on an iron park gate with arms crossed and ankles crossed, looking at the camera, snow on the ground",
+        "outfit": {
+          "men": "a long wool coat and a scarf"
+        },
+        "scene": "A snowy park entrance with an iron gate and bare trees"
+      }
+    },
+    {
+      "id": "winter_walk_sled_sit",
+      "name": "Sled Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "fun",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "hold the rope",
+          "anchor": "hands"
+        },
+        {
+          "text": "legs on the sled",
+          "anchor": "legs"
+        },
+        {
+          "text": "big smile",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on a wooden sled",
+        "Hold the rope with both hands",
+        "Smile big"
+      ],
+      "prompt": {
+        "action": "sits on a wooden sled holding its rope with both hands, feet up on the front, big smile, snowy hill behind",
+        "outfit": {
+          "men": "a puffer jacket, a beanie and mittens"
+        },
+        "scene": "A snowy hill with trees and sledding tracks under a blue-grey sky"
+      }
+    },
+    {
+      "id": "winter_walk_steps_sit",
+      "name": "Steps Sit",
+      "genders": [
+        "men"
+      ],
+      "type": "solo",
+      "framing": "full",
+      "difficulty": "easy",
+      "tags": [
+        "sitting",
+        "relaxed",
+        "candid"
+      ],
+      "hints": [
+        {
+          "text": "elbows on knees",
+          "anchor": "legs"
+        },
+        {
+          "text": "hands clasped",
+          "anchor": "hands"
+        },
+        {
+          "text": "look ahead",
+          "anchor": "head"
+        }
+      ],
+      "steps": [
+        "Sit on a snowy set of steps",
+        "Rest your elbows on your knees",
+        "Look ahead calmly"
+      ],
+      "prompt": {
+        "action": "sits on a snowy stone staircase with elbows on knees and hands clasped, looking ahead calmly",
+        "outfit": {
+          "men": "a dark parka and boots"
+        },
+        "scene": "Stone steps dusted with snow beside an old city building, grey daylight"
+      }
+    }
+  ]
+}

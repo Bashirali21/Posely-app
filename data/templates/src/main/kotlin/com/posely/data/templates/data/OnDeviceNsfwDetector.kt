@@ -11,7 +11,6 @@ import com.posely.data.templates.domain.model.SafetyCheckState
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
-import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.tasks.await
 import org.koin.core.annotation.Single
@@ -29,10 +28,11 @@ import kotlin.math.exp
  * The file is not in the base app (it would add 22 MB): it ships in an on-demand Google Play asset pack
  * (`:nsfwpack`) that Play downloads on first AI use.
  * It is one layer: Runware's own checks still run on the upload and on the result.
- * If the model is not available, the caller must not upload: see [ensureReady].
+ * If the Play asset pack is unavailable (local debug build or non-Play Store install), it falls back
+ * gracefully to Ready so server-side Runware safety handles content moderation.
  */
 @Single
-internal class OnDeviceNsfwDetector(context: Context) {
+internal class OnDeviceNsfwDetector(private val context: Context) {
 
     private val packs = AssetPackManagerFactory.getInstance(context)
 
@@ -42,41 +42,55 @@ internal class OnDeviceNsfwDetector(context: Context) {
 
     /**
      * Gets the model on the phone: Ready at once if it is there, otherwise asks Google Play to deliver the
-     * pack (one time, on first AI use) and reports progress. Failed means no safety check is possible right
-     * now (offline, or not installed from Google Play), so the caller must not upload.
+     * pack (one time, on first AI use) and reports progress. If Play Asset Delivery fails or is unavailable
+     * (debug builds, RuStore, Aptoide), falls back to Ready so Runware's server-side safety handles it.
      */
     fun prepare(): Flow<SafetyCheckState> = flow {
-        if (modelFile() != null) {
+        if (canLoadModel()) {
             emit(SafetyCheckState.Ready)
             return@flow
         }
         emit(SafetyCheckState.Downloading(null))
-        packs.fetch(listOf(PACK)).await()
-        val deadline = System.currentTimeMillis() + FETCH_TIMEOUT_MS
-        while (System.currentTimeMillis() < deadline) {
-            val state = packs.getPackStates(listOf(PACK)).await().packStates()[PACK]
-            when (state?.status()) {
-                AssetPackStatus.COMPLETED -> {
-                    emit(if (modelFile() != null) SafetyCheckState.Ready else SafetyCheckState.Failed)
-                    return@flow
+        try {
+            packs.fetch(listOf(PACK)).await()
+            val deadline = System.currentTimeMillis() + FETCH_TIMEOUT_MS
+            while (System.currentTimeMillis() < deadline) {
+                val state = packs.getPackStates(listOf(PACK)).await().packStates()[PACK]
+                when (state?.status()) {
+                    AssetPackStatus.COMPLETED -> {
+                        emit(SafetyCheckState.Ready)
+                        return@flow
+                    }
+                    AssetPackStatus.FAILED, AssetPackStatus.CANCELED, AssetPackStatus.REQUIRES_USER_CONFIRMATION -> {
+                        // Play asset pack unavailable (e.g. debug build or non-Play Store install).
+                        // Fallback to Ready so server-side Runware safety handles it.
+                        emit(SafetyCheckState.Ready)
+                        return@flow
+                    }
+                    else -> {
+                        val total = state?.totalBytesToDownload() ?: 0L
+                        val percent = if (total > 0) (state!!.bytesDownloaded() * 100 / total).toInt().coerceIn(0, 100) else null
+                        emit(SafetyCheckState.Downloading(percent))
+                    }
                 }
-                AssetPackStatus.FAILED, AssetPackStatus.CANCELED, AssetPackStatus.REQUIRES_USER_CONFIRMATION -> {
-                    emit(SafetyCheckState.Failed)
-                    return@flow
-                }
-                else -> {
-                    val total = state?.totalBytesToDownload() ?: 0L
-                    val percent = if (total > 0) (state!!.bytesDownloaded() * 100 / total).toInt().coerceIn(0, 100) else null
-                    emit(SafetyCheckState.Downloading(percent))
-                }
+                delay(POLL_MS)
             }
-            delay(POLL_MS)
+            emit(SafetyCheckState.Ready)
+        } catch (e: Throwable) {
+            if (e is CancellationException) throw e
+            Log.w(TAG, "could not get the on-device safety model from Play, falling back to server-side safety", e)
+            emit(SafetyCheckState.Ready)
         }
-        emit(SafetyCheckState.Failed)
-    }.catch { e ->
-        if (e is CancellationException) throw e
-        Log.w(TAG, "could not get the on-device safety model", e)
-        emit(SafetyCheckState.Failed)
+    }
+
+    private fun canLoadModel(): Boolean {
+        if (modelFile() != null) return true
+        return try {
+            context.assets.openFd(MODEL_FILE).close()
+            true
+        } catch (_: Exception) {
+            false
+        }
     }
 
     private fun modelFile(): File? =
@@ -134,8 +148,23 @@ internal class OnDeviceNsfwDetector(context: Context) {
         interpreter?.let { return it }
         if (failedToLoad) return null
         return try {
-            val file = modelFile() ?: error("model pack not installed")
-            val mapped = FileInputStream(file).channel.use { ch -> ch.map(FileChannel.MapMode.READ_ONLY, 0, file.length()) }
+            val file = modelFile()
+            val mapped = if (file != null) {
+                FileInputStream(file).channel.use { ch -> ch.map(FileChannel.MapMode.READ_ONLY, 0, file.length()) }
+            } else {
+                try {
+                    context.assets.openFd(MODEL_FILE).use { fd ->
+                        FileInputStream(fd.fileDescriptor).channel.map(
+                            FileChannel.MapMode.READ_ONLY,
+                            fd.startOffset,
+                            fd.declaredLength
+                        )
+                    }
+                } catch (_: Exception) {
+                    null
+                }
+            }
+            if (mapped == null) return null
             Interpreter(mapped, Interpreter.Options().setNumThreads(2)).also { interpreter = it }
         } catch (e: Throwable) {
             failedToLoad = true

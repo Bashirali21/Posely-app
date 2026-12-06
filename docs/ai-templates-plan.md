@@ -85,3 +85,14 @@ App  ->  Cloudflare Worker  ->  Runware API  ->  Worker  ->  App
 - Runware API key (store in the Worker secrets, never in git or chat).
 - Subscription product IDs for Pro.
 - Which second moderation service to use for the server-side check.
+
+## Why results were wrong, and the fix (2026-12-07)
+Symptom: the output was the template picture, or the user's own photo unchanged.
+Test (same photo, same model family, only the references changed):
+- user photo + template picture as two references: the model returns the template's person (long or short prompt);
+- user photo as the ONLY reference, the look described fully in words: the output is the user in the new scene.
+Fix: a template that has `guidance` sends only the user's photo; the template picture is for display only.
+The guidance is written without "Image 1 / Image 2" talk. An output that is nearly identical to the input
+(`ImageDiff`, mean colour difference under 6) counts as a failed attempt and the next model is tried.
+Older templates without guidance still send the scene picture, because nothing else describes their look.
+Needs an app update: the two-reference behaviour is in the app, not in Remote Config.

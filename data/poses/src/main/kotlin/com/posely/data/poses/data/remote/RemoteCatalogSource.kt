@@ -21,14 +21,19 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.tasks.await
 import kotlinx.coroutines.withTimeoutOrNull
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.jsonArray
 import org.koin.core.annotation.Single
+import java.io.File
+import java.io.IOException
 
 /**
  * The full pose catalog JSON from the Remote Config parameter [KEY] (a JSON value
  * template in remote_config/poses.json, made by tools/pose_pipeline/export_remote.py).
  *
- * - The last activated value is kept on the phone by Firebase, so a catalog
- *   downloaded once is available on the next launch even offline.
+ * - The last good catalog is also saved in a file of our own and read at once on the next launch
+ *   (even offline), because Firebase returns its stored copy slowly after a cold start.
  * - A fresh fetch runs at launch. If it fails (no internet), the source waits
  *   for a working connection and fetches again, once.
  * - [state] is [RemoteCatalogState.Loading] only on a first launch while that fetch
@@ -45,12 +50,16 @@ internal class RemoteCatalogSource(private val context: Context) {
 
     private var networkCallback: ConnectivityManager.NetworkCallback? = null
 
+    /** The last good catalog, saved by us: Firebase hands its own stored copy back slowly after a cold start. */
+    private val cacheFile = File(context.filesDir, CACHE_FILE)
+
     init {
         if (FirebaseApp.getApps(context).isNotEmpty()) {
-            _state.value = RemoteCatalogState.Loading
+            // A catalog saved by an earlier launch shows at once, so the loading screen only ever appears on the very
+            // first launch. The fetch (at most once an hour, set below) then updates it quietly in the background.
+            _state.value = readCache()?.let(RemoteCatalogState::Loaded) ?: RemoteCatalogState.Loading
             scope.launch {
-                // A catalog from an earlier launch shows at once; the fetch then updates it quietly.
-                current()?.let { _state.value = RemoteCatalogState.Loaded(it) }
+                current()?.let { publish(it) }
                 if (!refresh()) {
                     if (_state.value == RemoteCatalogState.Loading) _state.value = RemoteCatalogState.Unavailable
                     waitForInternetThenRefresh()
@@ -72,11 +81,45 @@ internal class RemoteCatalogSource(private val context: Context) {
                 ).await()
                 Firebase.remoteConfig.fetchAndActivate().await()
             } != null
-            if (fetched) _state.value = current()?.let(RemoteCatalogState::Loaded) ?: RemoteCatalogState.Unavailable
+            if (fetched) {
+                val json = current()
+                if (json != null) publish(json) else if (_state.value !is RemoteCatalogState.Loaded) _state.value = RemoteCatalogState.Unavailable
+            }
             fetched
         } catch (_: FirebaseRemoteConfigException) {
             false
         }
+    }
+
+    /** Shows [json] and keeps a copy on disk for the next launch. Nothing changes when it is the same as before. */
+    private fun publish(json: String) {
+        // A wrong value in Remote Config (another parameter's JSON pasted by mistake) must never replace a good catalog or be saved.
+        if (!looksLikeCatalog(json)) {
+            if (_state.value !is RemoteCatalogState.Loaded) _state.value = RemoteCatalogState.Unavailable
+            return
+        }
+        if ((_state.value as? RemoteCatalogState.Loaded)?.json == json) return
+        _state.value = RemoteCatalogState.Loaded(json)
+        try {
+            val temp = File(cacheFile.parentFile, "$CACHE_FILE.tmp")
+            temp.writeText(json)
+            temp.renameTo(cacheFile)
+        } catch (_: IOException) {
+            // No room to save: the app still works, it just waits for Firebase next time.
+        }
+    }
+
+    /** True when [json] is an object with a non-empty "poses" array: the shape of remote_config/poses.json. */
+    private fun looksLikeCatalog(json: String): Boolean = try {
+        (Json.parseToJsonElement(json) as? JsonObject)?.get("poses")?.jsonArray?.isNotEmpty() == true
+    } catch (_: IllegalArgumentException) {
+        false
+    }
+
+    private fun readCache(): String? = try {
+        cacheFile.takeIf { it.exists() }?.readText()?.takeIf { it.isNotBlank() && looksLikeCatalog(it) }
+    } catch (_: IOException) {
+        null
     }
 
     private fun current(): String? = Firebase.remoteConfig.getString(KEY).takeIf { it.isNotBlank() }
@@ -104,6 +147,7 @@ internal class RemoteCatalogSource(private val context: Context) {
     private companion object {
         /** Remote Config parameter holding the catalog JSON. */
         const val KEY = "poses"
+        const val CACHE_FILE = "poses_catalog_cache.json"
 
         /** A slow first fetch gives up after this and the offline poses show instead. */
         const val FETCH_TIMEOUT_MS = 10_000L
