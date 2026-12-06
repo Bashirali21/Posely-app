@@ -12,8 +12,6 @@ data class TemplatesUiState(
     val forYou: List<Template> = emptyList(),
     /** null = the For you view. */
     val selectedCategoryId: String? = null,
-    /** False until a Runware key is published: the tab shows a "coming soon" note. */
-    val aiReady: Boolean = false,
 ) : UiState {
     /** What the grid shows: For you, or every template of the chosen category. */
     val visibleTemplates: List<Template>

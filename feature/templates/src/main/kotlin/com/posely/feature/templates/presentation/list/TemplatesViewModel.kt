@@ -6,7 +6,6 @@ import com.posely.core.analytics.AnalyticsEvents
 import com.posely.core.mvi.BaseViewModel
 import com.posely.data.templates.domain.model.forYouFeed
 import com.posely.data.templates.domain.repository.TemplateRepository
-import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.launch
 import org.koin.core.annotation.KoinViewModel
 import kotlin.random.Random
@@ -23,11 +22,11 @@ class TemplatesViewModel(
     init {
         analytics.log(AnalyticsEvents.TEMPLATES_VIEW)
         viewModelScope.launch {
-            combine(templates.catalog, templates.aiConfig) { catalog, ai -> catalog to ai }.collect { (catalog, ai) ->
+            templates.catalog.collect { catalog ->
                 // For you = the ranked list (spread, same for everyone, no gender logic), then every other template
                 // in random order. One shuffle per visit, so the grid does not jump around while it is on screen.
                 val forYou = catalog.forYouFeed(shuffleSeed)
-                updateState { copy(categories = catalog.categories, forYou = forYou, aiReady = ai.isReady) }
+                updateState { copy(categories = catalog.categories, forYou = forYou) }
             }
         }
     }

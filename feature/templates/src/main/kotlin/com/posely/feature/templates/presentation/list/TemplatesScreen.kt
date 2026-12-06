@@ -17,7 +17,6 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.staggeredgrid.LazyVerticalStaggeredGrid
 import androidx.compose.foundation.lazy.staggeredgrid.StaggeredGridCells
-import androidx.compose.foundation.lazy.staggeredgrid.StaggeredGridItemSpan
 import androidx.compose.foundation.lazy.staggeredgrid.items
 import androidx.compose.foundation.lazy.staggeredgrid.rememberLazyStaggeredGridState
 import androidx.compose.runtime.LaunchedEffect
@@ -47,7 +46,6 @@ import com.posely.data.templates.domain.model.Template
 import com.posely.data.templates.domain.model.TemplateCategory
 import com.posely.designsystem.R
 import com.posely.designsystem.component.PillChip
-import com.posely.designsystem.component.StickerCard
 import com.posely.designsystem.theme.Posely
 import com.posely.designsystem.theme.PoselyTheme
 import com.posely.feature.templates.presentation.list.components.TemplateTile
@@ -92,13 +90,6 @@ fun TemplatesScreen(state: TemplatesUiState, onAction: (TemplatesUiAction) -> Un
             // The first row starts below the header, with a gap so the chips never touch the pictures.
             contentPadding = PaddingValues(top = with(density) { headerHeightPx.toDp() } + HEADER_GAP, bottom = 100.dp),
         ) {
-            if (!state.aiReady) {
-                item(span = StaggeredGridItemSpan.FullLine) {
-                    StickerCard(modifier = Modifier.fillMaxWidth().padding(start = 18.dp, end = 18.dp, bottom = 12.dp), color = colors.yellow) {
-                        Text(stringResource(R.string.templates_coming_soon), style = Posely.type.label, color = colors.onSticker)
-                    }
-                }
-            }
             if (state.visibleTemplates.isEmpty()) {
                 // Nothing yet (the catalog is still being read): pulsing blank tiles in the same staggered shape.
                 items(LOADING_TILES, key = { "loading_$it" }) { index ->

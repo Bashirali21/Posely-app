@@ -62,7 +62,7 @@ data class ModelSpec(
 
 /**
  * The AI settings from the "ai" section of the Remote Config app plan.
- * Until a [runwareKey] is published, [isReady] is false and the app shows "coming soon".
+ * Until a [runwareKey] is published, [isReady] is false and generating fails with a "not configured" message.
  * [models] holds every model the app can call; [model] is the one model that is called (no fallback, one request).
  */
 data class AiConfig(
