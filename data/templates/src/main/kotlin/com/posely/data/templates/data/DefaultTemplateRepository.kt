@@ -21,9 +21,11 @@ import org.koin.core.annotation.Single
 
 /**
  * Template catalog from the Remote Config parameter "templates" and AI settings from the "ai"
- * section of "app_plan". The 50 launch templates ship inside the app (assets/templates.json), so
- * the Templates tab is never empty; a fresh fetch replaces them quietly. A bad console paste keeps
- * whatever was working. Without google-services.json the bundled values stay.
+ * section of "app_plan". The launch templates ship inside the app (assets/templates.json) only as a last
+ * resort: the catalog stays EMPTY (the screen shows its loading layout) until the remote catalog, or the copy
+ * saved from an earlier launch, is available. Only when the first fetch has failed (no internet) are the
+ * bundled templates shown, and a later successful fetch replaces them. A bad console paste keeps whatever was
+ * working. Without google-services.json the bundled values show at once.
  */
 @Single(binds = [TemplateRepository::class])
 internal class DefaultTemplateRepository(private val context: Context, private val sync: RemoteConfigSync) : TemplateRepository {
@@ -33,7 +35,9 @@ internal class DefaultTemplateRepository(private val context: Context, private v
     private var base = loadBundled()
     private val legacy = loadLegacy()
     private var forYou = ForYouDto()
-    private val _catalog = MutableStateFlow(base.withLegacyGuidance(legacy))
+    /** Empty until remote data (or its saved copy) arrives, or the first fetch has failed. */
+    private val _catalog = MutableStateFlow(TemplateCatalog())
+    private var settled = false
     private val _ai = MutableStateFlow(AiConfig())
 
     override val catalog: StateFlow<TemplateCatalog> = _catalog.asStateFlow()
@@ -47,7 +51,18 @@ internal class DefaultTemplateRepository(private val context: Context, private v
             readCache()?.let { publish(it.catalog, it.plan, it.forYou) }
             // Again after every fetch the shared sync finishes: at launch, and when the network comes back after a failure.
             scope.launch { sync.fetches.collect { onSynced(it) } }
+            // The first fetch failed and nothing remote is known yet: only now show the bundled templates.
+            scope.launch { sync.status.collect { if (it == RemoteConfigSync.Status.Failed) showBundledIfNothingRemote() } }
+        } else {
+            showBundledIfNothingRemote()
         }
+    }
+
+    @Synchronized
+    private fun showBundledIfNothingRemote() {
+        if (settled) return
+        settled = true
+        _catalog.value = base.withLegacyGuidance(legacy).withForYou(forYou)
     }
 
     @kotlinx.serialization.Serializable
@@ -80,14 +95,17 @@ internal class DefaultTemplateRepository(private val context: Context, private v
         if (fetchCount > 0) saveCache(catalogJson, planJson, forYouJson)
     }
 
+    @Synchronized
     private fun publish(catalogJson: String, planJson: String, forYouJson: String) {
+        var gotRemote = false
         if (catalogJson.isNotBlank()) {
-            decode<CatalogDto>(catalogJson)?.toDomain()?.takeIf { it.categories.isNotEmpty() }?.let { base = it }
+            decode<CatalogDto>(catalogJson)?.toDomain()?.takeIf { it.categories.isNotEmpty() }?.let { base = it; gotRemote = true }
         }
         if (forYouJson.isNotBlank()) {
-            decode<ForYouDto>(forYouJson)?.let { forYou = it }
+            decode<ForYouDto>(forYouJson)?.let { forYou = it; gotRemote = true }
         }
-        _catalog.value = base.withLegacyGuidance(legacy).withForYou(forYou)
+        if (gotRemote) settled = true
+        if (settled) _catalog.value = base.withLegacyGuidance(legacy).withForYou(forYou)
         if (planJson.isNotBlank()) {
             decode<AiPlanDto>(planJson)?.let { _ai.value = it.ai.toDomain() }
         }
