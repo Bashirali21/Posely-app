@@ -63,24 +63,24 @@ data class ModelSpec(
 /**
  * The AI settings from the "ai" section of the Remote Config app plan.
  * Until a [runwareKey] is published, [isReady] is false and the app shows "coming soon".
- * [models] holds every model the app can call; [model] is the default and [fallback] is tried in order.
+ * [models] holds every model the app can call; [model] is the one model that is called (no fallback, one request).
  */
 data class AiConfig(
     val enabled: Boolean = true,
     val runwareKey: String = "",
     val model: String = DEFAULT_MODEL,
-    val fallback: List<String> = listOf("seedream-5.5", "nano-banana-2.1"),
+    val fallback: List<String> = emptyList(),
     val models: Map<String, ModelSpec> = BUILT_IN_MODELS,
     val dailyFreeTries: Int = 5,
     val disabledTemplates: Set<String> = emptySet(),
 ) {
     val isReady: Boolean get() = enabled && runwareKey.isNotBlank() && models.containsKey(model)
 
-    /** Models to try, in order: the default, then the fallbacks that exist. */
-    val modelOrder: List<String> get() = (listOf(model) + fallback).filter { models.containsKey(it) }.distinct()
+    /** One model only: the default. No fallback models and no second request (each extra call costs money). */
+    val modelOrder: List<String> get() = listOf(model).filter { models.containsKey(it) }
 
     companion object {
-        const val DEFAULT_MODEL = "flux3-klein"
+        const val DEFAULT_MODEL = "flux2-klein-4b"
 
         /** Known models. Remote Config can add or change entries in its "models" object. */
         val BUILT_IN_MODELS: Map<String, ModelSpec> = mapOf(

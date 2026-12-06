@@ -63,7 +63,7 @@ up changes within about an hour.
 | `enabled` | `true` | Master switch for AI templates |
 | `runware_key` | empty | Runware API key. Empty = the Templates tab shows "coming soon". **Visible to anyone who inspects the app**, so use a key with a small prepaid balance and rotate it here if it leaks |
 | `model` | `flux3-klein` | Default model key |
-| `fallback` | `["seedream-5.5","nano-banana-2.1"]` | Tried in order if the default fails |
+| `fallback` | `[]` | Not used: one model, one request per generation |
 | `models` | built in | Optional extra or changed models: `{"name": {"air": "...", "width": 768, "height": 1024}}` or `"resolution": "1K"`. Built in: `flux3-klein`, `flux2-klein-4b`, `nano-banana-2.1`, `seedream-5.5` |
 | `daily_free_tries` | `5` | Free tries per day, counted on the phone (a reinstall resets it) |
 | `disabled_templates` | `[]` | Template ids to hide from generation |

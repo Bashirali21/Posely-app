@@ -1,19 +1,16 @@
 {
-  "pro_pose_ids": [],
-  "free_per_category": 4,
-  "reward_unlock_hours": 24,
-  "ads_enabled": true,
-  "subscription_product_id": "posely_pro",
-  "rewarded_ad_unit_id": "ca-app-pub-3940256099942544/5224354917",
-  "ai": {
-    "enabled": true,
-    "runware_key": "",
-    "model": "flux3-klein",
-    "fallback": [
-      "seedream-5.5",
-      "nano-banana-2.1"
-    ],
-    "daily_free_tries": 5,
-    "disabled_templates": []
-  }
+ "pro_pose_ids": [],
+ "free_per_category": 4,
+ "reward_unlock_hours": 24,
+ "ads_enabled": true,
+ "subscription_product_id": "posely_pro",
+ "rewarded_ad_unit_id": "ca-app-pub-3940256099942544/5224354917",
+ "ai": {
+  "enabled": true,
+  "runware_key": "",
+  "model": "flux2-klein-4b",
+  "fallback": [],
+  "daily_free_tries": 5,
+  "disabled_templates": []
+ }
 }

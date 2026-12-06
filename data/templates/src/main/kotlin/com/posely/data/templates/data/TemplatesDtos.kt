@@ -94,7 +94,7 @@ internal data class AiDto(
     val enabled: Boolean = true,
     @SerialName("runware_key") val runwareKey: String = "",
     val model: String = AiConfig.DEFAULT_MODEL,
-    val fallback: List<String> = listOf("seedream-5.5", "nano-banana-2.1"),
+    val fallback: List<String> = emptyList(),
     /** Extra or changed models, keyed by a name of your choice. */
     val models: Map<String, ModelDto> = emptyMap(),
     @SerialName("daily_free_tries") val dailyFreeTries: Int = 5,

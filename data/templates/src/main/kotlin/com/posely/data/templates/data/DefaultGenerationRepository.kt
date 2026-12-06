@@ -131,8 +131,7 @@ internal class DefaultGenerationRepository(
                 }
             })
         }
-        var response = client.post(config.runwareKey, body.toString())
-        if (response.code == 503) response = client.post(config.runwareKey, body.toString()) // one retry
+        val response = client.post(config.runwareKey, body.toString()) // exactly one request, never a retry
         val root = try {
             json.parseToJsonElement(response.body) as? JsonObject
         } catch (_: Exception) {
