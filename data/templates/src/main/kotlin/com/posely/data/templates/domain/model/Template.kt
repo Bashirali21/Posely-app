@@ -22,6 +22,8 @@ data class Template(
     val mode: String? = null,
     /** The look family (black-and-white, red, drawn, cinematic...). The feed avoids two of one family back to back. */
     val groupId: String? = null,
+    /** For you only: 1, 2, 3... places the template at exactly that spot at the top of the feed, before the spread order. */
+    val pin: Int? = null,
 )
 
 /** The one text field of a template that needs text. [kind] is "year" (digits only) or "name" (letters only). */

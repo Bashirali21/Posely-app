@@ -63,6 +63,8 @@ internal data class ForYouItemDto(
     val style: String = "",
     /** The pose or angle of this version; appended to the guidance. */
     val variant: String = "",
+    /** 1, 2, 3...: shown first, in exactly this order. Everything else follows in the spread order. */
+    val pin: Int? = null,
 )
 
 @Serializable
@@ -161,6 +163,7 @@ internal fun TemplateCatalog.withForYou(forYou: ForYouDto): TemplateCatalog {
             styleId = item.style,
             mode = style.mode,
             groupId = style.group.ifBlank { null },
+            pin = item.pin,
             textInput = style.textInput?.let { TextInput(it.kind, it.label, it.hint, it.maxLength.coerceIn(1, 40)) },
         )
     }

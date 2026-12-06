@@ -89,7 +89,16 @@ private const val MIN_STYLE_GAP = 6
  * simply every template shuffled.
  */
 fun TemplateCatalog.forYouFeed(seed: Long): List<Template> {
-    val ranked = forYouTemplates().spreadStyles()
+    // Hand-picked templates (pin = 1, 2, 3...) lead in exactly that order; the rest follow in the spread order.
+    val (pinnedAll, others) = forYouTemplates().partition { it.pin != null }
+    val pinned = pinnedAll.sortedBy { it.pin }
+    val spread = others.spreadStyles().toMutableList()
+    val lastStyle = pinned.lastOrNull()?.let { it.styleId ?: it.id }
+    if (lastStyle != null && spread.isNotEmpty() && (spread[0].styleId ?: spread[0].id) == lastStyle) {
+        val swapAt = spread.indexOfFirst { (it.styleId ?: it.id) != lastStyle }
+        if (swapAt > 0) spread.add(0, spread.removeAt(swapAt))
+    }
+    val ranked = pinned + spread
     val taken = ranked.mapTo(HashSet()) { it.id }
     val rest = categories.flatMap { it.templates }.filter { taken.add(it.id) }
     return ranked + rest.shuffled(kotlin.random.Random(seed))

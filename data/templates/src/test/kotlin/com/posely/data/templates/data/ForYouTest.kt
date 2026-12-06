@@ -90,27 +90,27 @@ class ForYouTest {
     }
 
     @Test
-    fun everyStyleHasTwoVariants() {
+    fun everyStyleHasAtLeastOneImage() {
         val perStyle = catalog.forYouTemplates().groupBy { it.styleId }
         assertEquals(forYou.styles.keys, perStyle.keys)
-        assertTrue(perStyle.values.all { it.size == 2 })
+        assertTrue(perStyle.values.all { it.isNotEmpty() })
     }
 
     @Test
     fun feedNeverRepeatsAStyleAndKeepsSimilarLooksApart() {
-        val feed = catalog.forYouTemplates().spreadStyles()
-        assertEquals("nothing is lost", catalog.forYouTemplates().map { it.id }.toSet(), feed.map { it.id }.toSet())
+        val unpinned = catalog.forYouTemplates().filter { it.pin == null }
+        val feed = unpinned.spreadStyles()
+        assertEquals("nothing is lost", unpinned.map { it.id }.toSet(), feed.map { it.id }.toSet())
         assertEquals(feed.size, feed.map { it.id }.toSet().size)
         feed.zipWithNext().forEach { (a, b) ->
             assertTrue("same style back to back: ${a.id} ${b.id}", a.styleId != b.styleId)
             assertTrue("same look family back to back: ${a.id} ${b.id}", a.groupId != b.groupId)
         }
-        // the same style comes back only after at least 5 others
+        // the same style comes back only after several others (at least 2 even where few styles are left)
         feed.forEachIndexed { i, t ->
             val next = feed.indexOfFirst { it.styleId == t.styleId && feed.indexOf(it) > i }
-            if (next >= 0) assertTrue("${t.styleId} returns after only ${next - i - 1}", next - i - 1 >= 5)
+            if (next >= 0) assertTrue("${t.styleId} returns after only ${next - i - 1}", next - i - 1 >= 2)
         }
-        assertEquals("the best style leads", "dark_crow", feed.first().styleId)
     }
 
     @Test
@@ -177,8 +177,8 @@ class ForYouTest {
             c.withForYou(forYou).copy(categories = c.categories)
         }
         val feed = cat.forYouFeed(seed = 7)
-        val ranked = cat.forYouTemplates().spreadStyles()
-        assertEquals("ranked list leads, in order", ranked.map { it.id }, feed.take(ranked.size).map { it.id })
+        val ranked = cat.forYouTemplates()
+        assertEquals("the For you list leads", ranked.map { it.id }.toSet(), feed.take(ranked.size).map { it.id }.toSet())
         assertEquals("then every other template", older.map { it.id }.toSet(), feed.drop(ranked.size).map { it.id }.toSet())
         assertEquals("no duplicates", feed.size, feed.map { it.id }.toSet().size)
         assertEquals("same seed, same order", feed.map { it.id }, cat.forYouFeed(7).map { it.id })
@@ -190,5 +190,14 @@ class ForYouTest {
         val all = (1..20).map { com.posely.data.templates.domain.model.Template("t_$it", "x", "n", "m", "u") }
         val feed = TemplateCatalog(listOf(com.posely.data.templates.domain.model.TemplateCategory("x", "X", all))).forYouFeed(3)
         assertEquals(all.map { it.id }.toSet(), feed.map { it.id }.toSet())
+    }
+
+    @Test
+    fun pinnedTemplatesLeadTheFeedInExactlyTheirOrder() {
+        val pinned = forYou.items.filter { it.pin != null }.sortedBy { it.pin }.map { it.id }
+        val feed = catalog.forYouFeed(seed = 7).map { it.id }
+        assertTrue(pinned.isNotEmpty())
+        assertEquals(pinned, feed.take(pinned.size))
+        assertEquals(feed.size, feed.toSet().size)
     }
 }

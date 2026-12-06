@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "note": "Self-contained For you list (no other parameter needed). Ranked by the real likes of the public posts each style came from (score). Final prompt for the image-to-image model = rules[styles[style].mode] + styles[style].guidance + ' Pose and framing for this version: ' + variant. text_input exists ONLY for styles that print the user's own text (birth year, name): the app shows a text box only for those, and {text} in the guidance is replaced by what the user typed.",
  "rules": {
   "swap": "Use the reference photo ONLY for the person's identity. Keep the exact face: face shape, eyes, nose, mouth, skin tone, age, hair color and length, facial hair and glasses only if they wear them; do not add glasses, sunglasses, hats or jewelry they are not wearing; do not beautify, slim, or change age or ethnicity. Create a completely new photograph of this person in the scene described below; do not reuse the reference photo's background, clothes or pose. One person only, one single full-frame image, no collage, no split panels, no borders (unless the scene description itself asks for frames or a grid), no watermark.",
@@ -15,11 +15,6 @@
    "mode": "swap",
    "group": "warm",
    "guidance": "Cinematic fashion photo: the person in a long camel overcoat in a field of tall golden grass at sunset, amber grass glowing as soft foreground blur, warm backlit rim light, grainy 35mm film, quiet powerful mood."
-  },
-  "angel_wings": {
-   "mode": "swap",
-   "group": "bw",
-   "guidance": "Black-and-white fine-art portrait: the person with head bowed and eyes lowered, a huge glowing white feathered wing behind them, soft rim light on a deep black background."
   },
   "beach_bw": {
    "mode": "swap",
@@ -87,11 +82,6 @@
    "group": "drawn",
    "guidance": "Redraw this photo as a vintage engraved ink illustration poster: fine crosshatching and woodcut linework in black and rust red on cream paper with a decorative frame, same pose, clothes and face likeness; no text."
   },
-  "ethereal_smoke": {
-   "mode": "swap",
-   "group": "cinema",
-   "guidance": "Ethereal fine-art portrait: the person in a black hoodie and loose trousers on a pale grey background, the body dissolving into flowing translucent smoke trails and long-exposure ghosting, minimal and soft; one figure only."
-  },
   "flash_street": {
    "mode": "swap",
    "group": "flash",
@@ -127,11 +117,6 @@
     "hint": "e.g. 2003",
     "max_length": 4
    }
-  },
-  "ghost_motion": {
-   "mode": "swap",
-   "group": "bw",
-   "guidance": "High-fashion studio photo on a pale grey background: the person caught mid-stride, body dissolving into long white-and-black motion-blur streaks with sheer oversized translucent layers flowing around, only the face sharp, minimal and editorial."
   },
   "giant_head": {
    "mode": "swap",
@@ -246,6 +231,136 @@
  },
  "items": [
   {
+   "id": "fy_color_pop_crowd_1_w",
+   "name": "Color pop in the crowd",
+   "gender": "w",
+   "style": "color_pop_crowd",
+   "score": 4100,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_color_pop_crowd_1_w.jpg",
+   "variant": "acid-green coat and black sunglasses, looking at the camera",
+   "pin": 1
+  },
+  {
+   "id": "fy_watercolor_half_1_w",
+   "name": "Watercolor painting",
+   "gender": "w",
+   "style": "watercolor_half",
+   "score": 3300,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_watercolor_half_1_w.jpg",
+   "variant": "sitting on the car hood, laughing",
+   "pin": 2
+  },
+  {
+   "id": "fy_beach_bw_1_m",
+   "name": "Moody shore",
+   "gender": "m",
+   "style": "beach_bw",
+   "score": 2304,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_beach_bw_1_m.jpg",
+   "variant": "walking through shallow surf seen from the side",
+   "pin": 3
+  },
+  {
+   "id": "fy_amber_field_3_w",
+   "name": "Amber field",
+   "gender": "w",
+   "style": "amber_field",
+   "score": 2600,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_amber_field_3_w.jpg",
+   "variant": "standing still, face turned toward the camera, backlit hair",
+   "pin": 4
+  },
+  {
+   "id": "fy_beach_bw_2_w",
+   "name": "Moody shore",
+   "gender": "w",
+   "style": "beach_bw",
+   "score": 2304,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_beach_bw_2_w.jpg",
+   "variant": "sitting on wet sand with the reflection and dramatic clouds",
+   "pin": 5
+  },
+  {
+   "id": "fy_red_thread_2_w",
+   "name": "Red thread art",
+   "gender": "w",
+   "style": "red_thread",
+   "score": 604,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_red_thread_2_w.jpg",
+   "variant": "looking back over the shoulder, earrings",
+   "pin": 6
+  },
+  {
+   "id": "fy_gta_art_2_m",
+   "name": "Game poster art",
+   "gender": "m",
+   "style": "gta_art",
+   "score": 547,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_gta_art_2_m.jpg",
+   "variant": "sitting on the edge of a sports car at the sea at sunset",
+   "pin": 7
+  },
+  {
+   "id": "fy_night_streetwear_1_m",
+   "name": "Night streetwear",
+   "gender": "m",
+   "style": "night_streetwear",
+   "score": 323,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_night_streetwear_1_m.jpg",
+   "variant": "standing next to an open black car door at night, hands in the jacket pockets, looking down at the camera",
+   "pin": 8
+  },
+  {
+   "id": "fy_pool_hall_1_w",
+   "name": "Billiards night",
+   "gender": "w",
+   "style": "pool_hall",
+   "score": 314,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_pool_hall_1_w.jpg",
+   "variant": "lining up a shot, eyes to the camera",
+   "pin": 9
+  },
+  {
+   "id": "fy_flash_street_5_w",
+   "name": "Flash street",
+   "gender": "w",
+   "style": "flash_street",
+   "score": 273,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_flash_street_5_w.jpg",
+   "variant": "sitting on a concrete curb with elbows on the knees, looking up at the camera",
+   "pin": 10
+  },
+  {
+   "id": "fy_afterparty_flash_5_m",
+   "name": "After-party flash",
+   "gender": "m",
+   "style": "afterparty_flash",
+   "score": 264,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_afterparty_flash_5_m.jpg",
+   "variant": "sitting in a deep green marble bathtub in a leather jacket and a loose tie, head resting on one hand, a glass bottle in the other hand",
+   "pin": 11
+  },
+  {
+   "id": "fy_pool_hall_2_m",
+   "name": "Billiards night",
+   "gender": "m",
+   "style": "pool_hall",
+   "score": 314,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_pool_hall_2_m.jpg",
+   "variant": "standing tall holding the cue, wood-paneled room behind",
+   "pin": 12
+  },
+  {
+   "id": "fy_afterparty_flash_2_w",
+   "name": "After-party flash",
+   "gender": "w",
+   "style": "afterparty_flash",
+   "score": 264,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_afterparty_flash_2_w.jpg",
+   "variant": "sitting on the floor of an old brass elevator with the doors open, leg up, a small note on the floor",
+   "pin": 13
+  },
+  {
    "id": "fy_dark_crow_3_w",
    "name": "Dark crows",
    "gender": "w",
@@ -354,67 +469,22 @@
    "variant": "chin on hand on stone steps, tote bag"
   },
   {
-   "id": "fy_crowd_blur_3_w",
+   "id": "fy_crowd_blur_1z_w",
    "name": "Still in the crowd",
    "gender": "w",
    "style": "crowd_blur",
    "score": 47000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_crowd_blur_3_w.jpg",
-   "variant": "hands in pockets, crowd rushing past"
-  },
-  {
-   "id": "fy_crowd_blur_4_m",
-   "name": "Still in the crowd",
-   "gender": "m",
-   "style": "crowd_blur",
-   "score": 47000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_crowd_blur_4_m.jpg",
-   "variant": "red beanie and scarf in the blurred crowd"
-  },
-  {
-   "id": "fy_crowd_blur_1_w",
-   "name": "Still in the crowd",
-   "gender": "w",
-   "style": "crowd_blur",
-   "score": 47000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_crowd_blur_1_w.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_crowd_blur_1z_w.jpg",
    "variant": "looking up with a small smile"
   },
   {
-   "id": "fy_crowd_blur_2_m",
+   "id": "fy_crowd_blur_2z_m",
    "name": "Still in the crowd",
    "gender": "m",
    "style": "crowd_blur",
    "score": 47000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_crowd_blur_2_m.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_crowd_blur_2z_m.jpg",
    "variant": "looking to the side, serious"
-  },
-  {
-   "id": "fy_crowd_blur_5_w",
-   "name": "Still in the crowd",
-   "gender": "w",
-   "style": "crowd_blur",
-   "score": 47000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_crowd_blur_5_w.jpg",
-   "variant": "looking up with a small smile"
-  },
-  {
-   "id": "fy_crowd_blur_6_m",
-   "name": "Still in the crowd",
-   "gender": "m",
-   "style": "crowd_blur",
-   "score": 47000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_crowd_blur_6_m.jpg",
-   "variant": "looking to the side, serious"
-  },
-  {
-   "id": "fy_shadow_self_4_m",
-   "name": "Shadow self",
-   "gender": "m",
-   "style": "shadow_self",
-   "score": 5000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_shadow_self_4_m.jpg",
-   "variant": "the shadow is a towering warrior in armor holding a sword"
   },
   {
    "id": "fy_shadow_self_3_w",
@@ -424,24 +494,6 @@
    "score": 5000,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_shadow_self_3_w.jpg",
    "variant": "the shadow is a giant wolf standing tall on its hind legs behind them"
-  },
-  {
-   "id": "fy_shadow_self_2_m",
-   "name": "Shadow self",
-   "gender": "m",
-   "style": "shadow_self",
-   "score": 5000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_shadow_self_2_m.jpg",
-   "variant": "the shadow wears a tall crown and a long flowing royal cape"
-  },
-  {
-   "id": "fy_shadow_self_1_w",
-   "name": "Shadow self",
-   "gender": "w",
-   "style": "shadow_self",
-   "score": 5000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_shadow_self_1_w.jpg",
-   "variant": "the shadow on the wall has two enormous feathered angel wings spread wide"
   },
   {
    "id": "fy_low_key_shadow_3_w",
@@ -480,51 +532,6 @@
    "variant": "looking down at the camera from above, hair over the brow"
   },
   {
-   "id": "fy_color_pop_crowd_3_w",
-   "name": "Color pop in the crowd",
-   "gender": "w",
-   "style": "color_pop_crowd",
-   "score": 4100,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_color_pop_crowd_3_w.jpg",
-   "variant": "red trench coat, walking toward the camera"
-  },
-  {
-   "id": "fy_color_pop_crowd_2_m",
-   "name": "Color pop in the crowd",
-   "gender": "m",
-   "style": "color_pop_crowd",
-   "score": 4100,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_color_pop_crowd_2_m.jpg",
-   "variant": "tangerine-orange jacket, looking off to the side"
-  },
-  {
-   "id": "fy_color_pop_crowd_4_m",
-   "name": "Color pop in the crowd",
-   "gender": "m",
-   "style": "color_pop_crowd",
-   "score": 4100,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_color_pop_crowd_4_m.jpg",
-   "variant": "cobalt-blue puffer jacket, hands in pockets, standing still"
-  },
-  {
-   "id": "fy_color_pop_crowd_1_w",
-   "name": "Color pop in the crowd",
-   "gender": "w",
-   "style": "color_pop_crowd",
-   "score": 4100,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_color_pop_crowd_1_w.jpg",
-   "variant": "acid-green coat and black sunglasses, looking at the camera"
-  },
-  {
-   "id": "fy_watercolor_half_1_w",
-   "name": "Watercolor painting",
-   "gender": "w",
-   "style": "watercolor_half",
-   "score": 3300,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_watercolor_half_1_w.jpg",
-   "variant": "sitting on the car hood, laughing"
-  },
-  {
    "id": "fy_watercolor_half_2_m",
    "name": "Watercolor painting",
    "gender": "m",
@@ -561,33 +568,6 @@
    "variant": "profile view looking into the sun, grass blurred in front"
   },
   {
-   "id": "fy_amber_field_2_m",
-   "name": "Amber field",
-   "gender": "m",
-   "style": "amber_field",
-   "score": 2600,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_amber_field_2_m.jpg",
-   "variant": "walking through the field in a blurred streak, coat flowing"
-  },
-  {
-   "id": "fy_amber_field_3_w",
-   "name": "Amber field",
-   "gender": "w",
-   "style": "amber_field",
-   "score": 2600,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_amber_field_3_w.jpg",
-   "variant": "standing still, face turned toward the camera, backlit hair"
-  },
-  {
-   "id": "fy_beach_bw_2_w",
-   "name": "Moody shore",
-   "gender": "w",
-   "style": "beach_bw",
-   "score": 2304,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_beach_bw_2_w.jpg",
-   "variant": "sitting on wet sand with the reflection and dramatic clouds"
-  },
-  {
    "id": "fy_beach_bw_3_m",
    "name": "Moody shore",
    "gender": "m",
@@ -595,15 +575,6 @@
    "score": 2304,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_beach_bw_3_m.jpg",
    "variant": "standing, shirt open and blowing, hand on neck"
-  },
-  {
-   "id": "fy_beach_bw_1_m",
-   "name": "Moody shore",
-   "gender": "m",
-   "style": "beach_bw",
-   "score": 2304,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_beach_bw_1_m.jpg",
-   "variant": "walking through shallow surf seen from the side"
   },
   {
    "id": "fy_beach_bw_4_w",
@@ -624,51 +595,6 @@
    "variant": "sitting on wet sand with the reflection and dramatic clouds"
   },
   {
-   "id": "fy_angel_wings_5_w",
-   "name": "Angel wings",
-   "gender": "w",
-   "style": "angel_wings",
-   "score": 2114,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_angel_wings_5_w.jpg",
-   "variant": "face turned down into the wing, strong rim light"
-  },
-  {
-   "id": "fy_angel_wings_2_m",
-   "name": "Angel wings",
-   "gender": "m",
-   "style": "angel_wings",
-   "score": 2114,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_angel_wings_2_m.jpg",
-   "variant": "face turned down into the wing, strong rim light"
-  },
-  {
-   "id": "fy_angel_wings_1_w",
-   "name": "Angel wings",
-   "gender": "w",
-   "style": "angel_wings",
-   "score": 2114,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_angel_wings_1_w.jpg",
-   "variant": "head bowed, one big wing behind"
-  },
-  {
-   "id": "fy_angel_wings_4_m",
-   "name": "Angel wings",
-   "gender": "m",
-   "style": "angel_wings",
-   "score": 2114,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_angel_wings_4_m.jpg",
-   "variant": "head bowed, one big wing behind"
-  },
-  {
-   "id": "fy_angel_wings_3_w",
-   "name": "Angel wings",
-   "gender": "w",
-   "style": "angel_wings",
-   "score": 2114,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_angel_wings_3_w.jpg",
-   "variant": "both wings, looking down, dark background"
-  },
-  {
    "id": "fy_bw_poster_2_w",
    "name": "Black & white poster",
    "gender": "w",
@@ -678,15 +604,6 @@
    "variant": "long dark hair, face half in shadow"
   },
   {
-   "id": "fy_bw_poster_3_m",
-   "name": "Black & white poster",
-   "gender": "m",
-   "style": "bw_poster",
-   "score": 2093,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_bw_poster_3_m.jpg",
-   "variant": "side profile, sharp rim light"
-  },
-  {
    "id": "fy_bw_poster_1_m",
    "name": "Black & white poster",
    "gender": "m",
@@ -694,24 +611,6 @@
    "score": 2093,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_bw_poster_1_m.jpg",
    "variant": "face on the right, looking down, space on the left"
-  },
-  {
-   "id": "fy_bw_poster_4_w",
-   "name": "Black & white poster",
-   "gender": "w",
-   "style": "bw_poster",
-   "score": 2093,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_bw_poster_4_w.jpg",
-   "variant": "face on the right, looking down, space on the left"
-  },
-  {
-   "id": "fy_bw_poster_5_m",
-   "name": "Black & white poster",
-   "gender": "m",
-   "style": "bw_poster",
-   "score": 2093,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_bw_poster_5_m.jpg",
-   "variant": "long dark hair, face half in shadow"
   },
   {
    "id": "fy_engraved_poster_8_w",
@@ -777,76 +676,67 @@
    "variant": "leaning on a classic car on a city street"
   },
   {
-   "id": "fy_engraved_poster_7_w",
+   "id": "fy_engraved_poster_7z_w",
    "name": "Vintage engraved poster",
    "gender": "w",
    "style": "engraved_poster",
    "score": 1178,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_engraved_poster_7_w.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_engraved_poster_7z_w.jpg",
    "variant": "standing on an old stone bridge looking over her shoulder"
   },
   {
-   "id": "fy_clay_model_1_w",
+   "id": "fy_clay_model_1z_w",
    "name": "Clay me",
    "gender": "w",
    "style": "clay_model",
    "score": 2000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_clay_model_1_w.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_clay_model_1z_w.jpg",
    "variant": "sitting on the floor with one knee up, leaning back on one arm"
   },
   {
-   "id": "fy_clay_model_4_m",
+   "id": "fy_clay_model_4z_m",
    "name": "Clay me",
    "gender": "m",
    "style": "clay_model",
    "score": 2000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_clay_model_4_m.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_clay_model_4z_m.jpg",
    "variant": "leaning on one hand, legs crossed"
   },
   {
-   "id": "fy_clay_model_2_m",
+   "id": "fy_clay_model_2z_m",
    "name": "Clay me",
    "gender": "m",
    "style": "clay_model",
    "score": 2000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_clay_model_2_m.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_clay_model_2z_m.jpg",
    "variant": "sitting close, arm over the knee, relaxed"
   },
   {
-   "id": "fy_clay_model_3_w",
+   "id": "fy_clay_model_3z_w",
    "name": "Clay me",
    "gender": "w",
    "style": "clay_model",
    "score": 2000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_clay_model_3_w.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_clay_model_3z_w.jpg",
    "variant": "standing with hands in pockets, head tilted"
   },
   {
-   "id": "fy_clay_model_5_w",
+   "id": "fy_clay_model_5z_w",
    "name": "Clay me",
    "gender": "w",
    "style": "clay_model",
    "score": 2000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_clay_model_5_w.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_clay_model_5z_w.jpg",
    "variant": "sitting on the floor with one knee up, leaning back on one arm"
   },
   {
-   "id": "fy_studio_noir_4_m",
+   "id": "fy_studio_noir_4z_m",
    "name": "Studio noir",
    "gender": "m",
    "style": "studio_noir",
    "score": 1947,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_studio_noir_4_m.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_studio_noir_4z_m.jpg",
    "variant": "head tilted back, chin up, black oversized sweatshirt, arms behind"
-  },
-  {
-   "id": "fy_studio_noir_3_w",
-   "name": "Studio noir",
-   "gender": "w",
-   "style": "studio_noir",
-   "score": 1947,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_studio_noir_3_w.jpg",
-   "variant": "dark coat collar pulled up over the lower face with a beam of light across"
   },
   {
    "id": "fy_studio_noir_1_w",
@@ -948,30 +838,21 @@
    "variant": "face front, magenta left, blue right"
   },
   {
-   "id": "fy_golden_travel_2_w",
+   "id": "fy_golden_travel_2z_w",
    "name": "Golden travel",
    "gender": "w",
    "style": "golden_travel",
    "score": 1437,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_golden_travel_2_w.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_golden_travel_2z_w.jpg",
    "variant": "sitting on the roof of a car in the mountains with small hand-drawn doodles (sun, clouds, hearts) over the sky"
   },
   {
-   "id": "fy_golden_travel_1_m",
+   "id": "fy_golden_travel_3z_m",
    "name": "Golden travel",
    "gender": "m",
    "style": "golden_travel",
    "score": 1437,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_golden_travel_1_m.jpg",
-   "variant": "heart gesture with the hands against a blue sky with clouds"
-  },
-  {
-   "id": "fy_golden_travel_3_m",
-   "name": "Golden travel",
-   "gender": "m",
-   "style": "golden_travel",
-   "score": 1437,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_golden_travel_3_m.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_golden_travel_3z_m.jpg",
    "variant": "lying in a meadow of wildflowers shot from above, vintage camera and a book beside"
   },
   {
@@ -984,15 +865,6 @@
    "variant": "heart gesture with the hands against a blue sky with clouds"
   },
   {
-   "id": "fy_golden_travel_5_m",
-   "name": "Golden travel",
-   "gender": "m",
-   "style": "golden_travel",
-   "score": 1437,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_golden_travel_5_m.jpg",
-   "variant": "sitting on the roof of a car in the mountains with small hand-drawn doodles (sun, clouds, hearts) over the sky"
-  },
-  {
    "id": "fy_neon_smear_5_w",
    "name": "Neon smear",
    "gender": "w",
@@ -1000,24 +872,6 @@
    "score": 1307,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_neon_smear_5_w.jpg",
    "variant": "teal background with a red streak through the eyes"
-  },
-  {
-   "id": "fy_neon_smear_4_m",
-   "name": "Neon smear",
-   "gender": "m",
-   "style": "neon_smear",
-   "score": 1307,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_neon_smear_4_m.jpg",
-   "variant": "orange glow on the left, teal on the right, face smeared to the left"
-  },
-  {
-   "id": "fy_neon_smear_3_w",
-   "name": "Neon smear",
-   "gender": "w",
-   "style": "neon_smear",
-   "score": 1307,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_neon_smear_3_w.jpg",
-   "variant": "heavy orange smear over half of the face"
   },
   {
    "id": "fy_neon_smear_2_m",
@@ -1047,39 +901,30 @@
    "variant": "the lips and chin, glossy and natural"
   },
   {
-   "id": "fy_macro_realism_1_m",
+   "id": "fy_macro_realism_1z_m",
    "name": "Macro realism",
    "gender": "m",
    "style": "macro_realism",
    "score": 1266,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_macro_realism_1_m.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_macro_realism_1z_m.jpg",
    "variant": "the eye and eyebrow with sharp lashes"
   },
   {
-   "id": "fy_macro_realism_3_m",
-   "name": "Macro realism",
-   "gender": "m",
-   "style": "macro_realism",
-   "score": 1266,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_macro_realism_3_m.jpg",
-   "variant": "profile close-up of the nose and cheek with freckles"
-  },
-  {
-   "id": "fy_macro_realism_4_w",
+   "id": "fy_macro_realism_4z_w",
    "name": "Macro realism",
    "gender": "w",
    "style": "macro_realism",
    "score": 1266,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_macro_realism_4_w.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_macro_realism_4z_w.jpg",
    "variant": "low golden sun on the face with hair strands across the eye, long lashes"
   },
   {
-   "id": "fy_macro_realism_5_m",
+   "id": "fy_macro_realism_5z_m",
    "name": "Macro realism",
    "gender": "m",
    "style": "macro_realism",
    "score": 1266,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_macro_realism_5_m.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_macro_realism_5z_m.jpg",
    "variant": "half the face in warm shadow, a hand resting on the cheek, cream knit sweater"
   },
   {
@@ -1099,51 +944,6 @@
    "score": 1225,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_decades_grid_2_w.jpg",
    "variant": "women's eras (high collar, flapper waves, 50s dress, 70s curls, 90s grunge)"
-  },
-  {
-   "id": "fy_ethereal_smoke_1_w",
-   "name": "Ghost smoke",
-   "gender": "w",
-   "style": "ethereal_smoke",
-   "score": 1110,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_ethereal_smoke_1_w.jpg",
-   "variant": "crouching, head bowed"
-  },
-  {
-   "id": "fy_ethereal_smoke_4_m",
-   "name": "Ghost smoke",
-   "gender": "m",
-   "style": "ethereal_smoke",
-   "score": 1110,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_ethereal_smoke_4_m.jpg",
-   "variant": "crouching, head bowed"
-  },
-  {
-   "id": "fy_ethereal_smoke_2_m",
-   "name": "Ghost smoke",
-   "gender": "m",
-   "style": "ethereal_smoke",
-   "score": 1110,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_ethereal_smoke_2_m.jpg",
-   "variant": "standing, smoke trailing from the arms"
-  },
-  {
-   "id": "fy_ethereal_smoke_3_w",
-   "name": "Ghost smoke",
-   "gender": "w",
-   "style": "ethereal_smoke",
-   "score": 1110,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_ethereal_smoke_3_w.jpg",
-   "variant": "sitting with the knees up, smoke around the legs"
-  },
-  {
-   "id": "fy_ethereal_smoke_5_w",
-   "name": "Ghost smoke",
-   "gender": "w",
-   "style": "ethereal_smoke",
-   "score": 1110,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_ethereal_smoke_5_w.jpg",
-   "variant": "standing, smoke trailing from the arms"
   },
   {
    "id": "fy_chibi_doodle_4_w",
@@ -1191,69 +991,6 @@
    "variant": "tongue out, silly face"
   },
   {
-   "id": "fy_ghost_motion_1_w",
-   "name": "Ghost in motion",
-   "gender": "w",
-   "style": "ghost_motion",
-   "score": 1100,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_ghost_motion_1_w.jpg",
-   "variant": "running left to right, sheer jacket flying"
-  },
-  {
-   "id": "fy_ghost_motion_2_m",
-   "name": "Ghost in motion",
-   "gender": "m",
-   "style": "ghost_motion",
-   "score": 1100,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_ghost_motion_2_m.jpg",
-   "variant": "spinning, a huge translucent skirt of fabric swirling"
-  },
-  {
-   "id": "fy_ghost_motion_3_w",
-   "name": "Ghost in motion",
-   "gender": "w",
-   "style": "ghost_motion",
-   "score": 1100,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_ghost_motion_3_w.jpg",
-   "variant": "jumping, fabric trailing behind in the air"
-  },
-  {
-   "id": "fy_ghost_motion_4_m",
-   "name": "Ghost in motion",
-   "gender": "m",
-   "style": "ghost_motion",
-   "score": 1100,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_ghost_motion_4_m.jpg",
-   "variant": "walking fast toward the camera, coat billowing, blurred"
-  },
-  {
-   "id": "fy_floating_spotlight_5_w",
-   "name": "Floating in light",
-   "gender": "w",
-   "style": "floating_spotlight",
-   "score": 1025,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_floating_spotlight_5_w.jpg",
-   "variant": "tilted back, one arm out"
-  },
-  {
-   "id": "fy_floating_spotlight_4_m",
-   "name": "Floating in light",
-   "gender": "m",
-   "style": "floating_spotlight",
-   "score": 1025,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_floating_spotlight_4_m.jpg",
-   "variant": "floating upright, face lit, arms loose"
-  },
-  {
-   "id": "fy_floating_spotlight_3_w",
-   "name": "Floating in light",
-   "gender": "w",
-   "style": "floating_spotlight",
-   "score": 1025,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_floating_spotlight_3_w.jpg",
-   "variant": "horizontal, sneakers visible, looking up"
-  },
-  {
    "id": "fy_floating_spotlight_2_m",
    "name": "Floating in light",
    "gender": "m",
@@ -1281,33 +1018,6 @@
    "variant": "face in profile, one hand resting on the window frame"
   },
   {
-   "id": "fy_jali_shadow_3_m",
-   "name": "Window lattice",
-   "gender": "m",
-   "style": "jali_shadow",
-   "score": 1000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_jali_shadow_3_m.jpg",
-   "variant": "leaning on the wall, light pattern across the shoulder"
-  },
-  {
-   "id": "fy_jali_shadow_1_m",
-   "name": "Window lattice",
-   "gender": "m",
-   "style": "jali_shadow",
-   "score": 1000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_jali_shadow_1_m.jpg",
-   "variant": "standing three quarters, looking out of the window, hands clasped"
-  },
-  {
-   "id": "fy_jali_shadow_4_w",
-   "name": "Window lattice",
-   "gender": "w",
-   "style": "jali_shadow",
-   "score": 1000,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_jali_shadow_4_w.jpg",
-   "variant": "looking over the shoulder at the camera"
-  },
-  {
    "id": "fy_jali_shadow_5_m",
    "name": "Window lattice",
    "gender": "m",
@@ -1317,15 +1027,6 @@
    "variant": "standing three quarters, looking out of the window, hands clasped"
   },
   {
-   "id": "fy_golden_window_4_m",
-   "name": "Golden window light",
-   "gender": "m",
-   "style": "golden_window",
-   "score": 941,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_golden_window_4_m.jpg",
-   "variant": "resting the cheek on a hand, window light on the eyes"
-  },
-  {
    "id": "fy_golden_window_1_w",
    "name": "Golden window light",
    "gender": "w",
@@ -1333,15 +1034,6 @@
    "score": 941,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_golden_window_1_w.jpg",
    "variant": "peeking from behind a cream drape, one hand near the cheek"
-  },
-  {
-   "id": "fy_golden_window_2_m",
-   "name": "Golden window light",
-   "gender": "m",
-   "style": "golden_window",
-   "score": 941,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_golden_window_2_m.jpg",
-   "variant": "looking over the drape at the camera, side light"
   },
   {
    "id": "fy_golden_window_3_w",
@@ -1362,42 +1054,6 @@
    "variant": "slight head tilt, red glow on the wall"
   },
   {
-   "id": "fy_red_laser_3_m",
-   "name": "Laser eyes",
-   "gender": "m",
-   "style": "red_laser",
-   "score": 746,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_red_laser_3_m.jpg",
-   "variant": "hair falling over the forehead, laser line"
-  },
-  {
-   "id": "fy_red_laser_1_m",
-   "name": "Laser eyes",
-   "gender": "m",
-   "style": "red_laser",
-   "score": 746,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_red_laser_1_m.jpg",
-   "variant": "head straight, laser across both eyes"
-  },
-  {
-   "id": "fy_red_laser_4_w",
-   "name": "Laser eyes",
-   "gender": "w",
-   "style": "red_laser",
-   "score": 746,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_red_laser_4_w.jpg",
-   "variant": "head straight, laser across both eyes"
-  },
-  {
-   "id": "fy_red_laser_5_m",
-   "name": "Laser eyes",
-   "gender": "m",
-   "style": "red_laser",
-   "score": 746,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_red_laser_5_m.jpg",
-   "variant": "slight head tilt, red glow on the wall"
-  },
-  {
    "id": "fy_light_leak_city_5_w",
    "name": "Golden light leak",
    "gender": "w",
@@ -1405,42 +1061,6 @@
    "score": 738,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_light_leak_city_5_w.jpg",
    "variant": "walking on a rainy street at dusk with warm bokeh lights"
-  },
-  {
-   "id": "fy_light_leak_city_3_w",
-   "name": "Golden light leak",
-   "gender": "w",
-   "style": "light_leak_city",
-   "score": 738,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_light_leak_city_3_w.jpg",
-   "variant": "by a window with a warm orange leak on the left"
-  },
-  {
-   "id": "fy_light_leak_city_2_m",
-   "name": "Golden light leak",
-   "gender": "m",
-   "style": "light_leak_city",
-   "score": 738,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_light_leak_city_2_m.jpg",
-   "variant": "walking on a rainy street at dusk with warm bokeh lights"
-  },
-  {
-   "id": "fy_light_leak_city_4_m",
-   "name": "Golden light leak",
-   "gender": "m",
-   "style": "light_leak_city",
-   "score": 738,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_light_leak_city_4_m.jpg",
-   "variant": "looking up at the sky by a glass facade"
-  },
-  {
-   "id": "fy_light_leak_city_1_w",
-   "name": "Golden light leak",
-   "gender": "w",
-   "style": "light_leak_city",
-   "score": 738,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_light_leak_city_1_w.jpg",
-   "variant": "looking up at the sky by a glass facade"
   },
   {
    "id": "fy_giant_head_1_w",
@@ -1461,24 +1081,6 @@
    "variant": "leaning back on one hand, ankles crossed"
   },
   {
-   "id": "fy_giant_head_3_w",
-   "name": "Sitting on my giant head",
-   "gender": "w",
-   "style": "giant_head",
-   "score": 707,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_giant_head_3_w.jpg",
-   "variant": "sitting cross-legged on top, chin on hand"
-  },
-  {
-   "id": "fy_giant_head_4_m",
-   "name": "Sitting on my giant head",
-   "gender": "m",
-   "style": "giant_head",
-   "score": 707,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_giant_head_4_m.jpg",
-   "variant": "standing with one foot on the giant cheek, hand on hip"
-  },
-  {
    "id": "fy_light_beam_5_w",
    "name": "Light beam",
    "gender": "w",
@@ -1486,15 +1088,6 @@
    "score": 691,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_light_beam_5_w.jpg",
    "variant": "looking over the shoulder, light across the eyes"
-  },
-  {
-   "id": "fy_light_beam_4_m",
-   "name": "Light beam",
-   "gender": "m",
-   "style": "light_beam",
-   "score": 691,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_light_beam_4_m.jpg",
-   "variant": "looking down at the camera, light across the eyes"
   },
   {
    "id": "fy_light_beam_1_w",
@@ -1513,15 +1106,6 @@
    "score": 691,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_light_beam_2_m.jpg",
    "variant": "head in profile, light across the cheekbone and eye"
-  },
-  {
-   "id": "fy_light_beam_3_w",
-   "name": "Light beam",
-   "gender": "w",
-   "style": "light_beam",
-   "score": 691,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_light_beam_3_w.jpg",
-   "variant": "face turned three quarters, one hand near the chin"
   },
   {
    "id": "fy_triptych_1_w",
@@ -1560,31 +1144,13 @@
    "variant": "a long coat, looking away, orange rim light"
   },
   {
-   "id": "fy_rush_hour_5_m",
+   "id": "fy_rush_hour_5z_m",
    "name": "Rush hour",
    "gender": "m",
    "style": "rush_hour",
    "score": 609,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_rush_hour_5_m.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_rush_hour_5z_m.jpg",
    "variant": "standing at a snowy city crossing in a thick cream scarf and puffer coat, soft snowfall, blurred crowd and glowing car lights"
-  },
-  {
-   "id": "fy_rush_hour_4_w",
-   "name": "Rush hour",
-   "gender": "w",
-   "style": "rush_hour",
-   "score": 609,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_rush_hour_4_w.jpg",
-   "variant": "crouching on a tiled subway platform in an oversized grey wool coat, a yellow train blurred behind"
-  },
-  {
-   "id": "fy_rush_hour_3_m",
-   "name": "Rush hour",
-   "gender": "m",
-   "style": "rush_hour",
-   "score": 609,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_rush_hour_3_m.jpg",
-   "variant": "leaning back on a white tiled metro wall with eyes closed in a navy jacket, a blurred crowd streaming past"
   },
   {
    "id": "fy_rush_hour_1_m",
@@ -1605,24 +1171,6 @@
    "variant": "standing at a snowy city crossing in a thick cream scarf and puffer coat, soft snowfall, blurred crowd and glowing car lights"
   },
   {
-   "id": "fy_red_thread_2_w",
-   "name": "Red thread art",
-   "gender": "w",
-   "style": "red_thread",
-   "score": 604,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_red_thread_2_w.jpg",
-   "variant": "looking back over the shoulder, earrings"
-  },
-  {
-   "id": "fy_red_thread_3_m",
-   "name": "Red thread art",
-   "gender": "m",
-   "style": "red_thread",
-   "score": 604,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_red_thread_3_m.jpg",
-   "variant": "side profile, thread flowing off the shoulder"
-  },
-  {
    "id": "fy_red_thread_1_m",
    "name": "Red thread art",
    "gender": "m",
@@ -1632,24 +1180,6 @@
    "variant": "chin on hand, knit sweater"
   },
   {
-   "id": "fy_red_thread_4_w",
-   "name": "Red thread art",
-   "gender": "w",
-   "style": "red_thread",
-   "score": 604,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_red_thread_4_w.jpg",
-   "variant": "chin on hand, knit sweater"
-  },
-  {
-   "id": "fy_red_thread_5_m",
-   "name": "Red thread art",
-   "gender": "m",
-   "style": "red_thread",
-   "score": 604,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_red_thread_5_m.jpg",
-   "variant": "looking back over the shoulder, earrings"
-  },
-  {
    "id": "fy_crayon_sketch_3_w",
    "name": "Crayon sketch duo",
    "gender": "w",
@@ -1657,15 +1187,6 @@
    "score": 589,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_crayon_sketch_3_w.jpg",
    "variant": "laughing, looking at the phone in a puffer jacket"
-  },
-  {
-   "id": "fy_crayon_sketch_2_m",
-   "name": "Crayon sketch duo",
-   "gender": "m",
-   "style": "crayon_sketch",
-   "score": 589,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_crayon_sketch_2_m.jpg",
-   "variant": "leaning against the lift wall, holding a coffee"
   },
   {
    "id": "fy_crayon_sketch_4_m",
@@ -1695,15 +1216,6 @@
    "variant": "standing with arms relaxed, in front of the Ferris wheel"
   },
   {
-   "id": "fy_gta_art_2_m",
-   "name": "Game poster art",
-   "gender": "m",
-   "style": "gta_art",
-   "score": 547,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_gta_art_2_m.jpg",
-   "variant": "sitting on the edge of a sports car at the sea at sunset"
-  },
-  {
    "id": "fy_gta_art_3_w",
    "name": "Game poster art",
    "gender": "w",
@@ -1731,15 +1243,6 @@
    "variant": "face turned to the side, collar up"
   },
   {
-   "id": "fy_red_studio_4_m",
-   "name": "Red studio",
-   "gender": "m",
-   "style": "red_studio",
-   "score": 454,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_red_studio_4_m.jpg",
-   "variant": "looking over the shoulder"
-  },
-  {
    "id": "fy_red_studio_1_w",
    "name": "Red studio",
    "gender": "w",
@@ -1756,15 +1259,6 @@
    "score": 454,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_red_studio_2_m.jpg",
    "variant": "face turned to the side, collar up"
-  },
-  {
-   "id": "fy_red_studio_3_w",
-   "name": "Red studio",
-   "gender": "w",
-   "style": "red_studio",
-   "score": 454,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_red_studio_3_w.jpg",
-   "variant": "tousled hair, small gold earring"
   },
   {
    "id": "fy_photobooth_grid_1_w",
@@ -1785,24 +1279,6 @@
    "variant": "with a beanie, funny faces, tongue out"
   },
   {
-   "id": "fy_photobooth_grid_3_w",
-   "name": "Photo booth grid",
-   "gender": "w",
-   "style": "photobooth_grid",
-   "score": 398,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_photobooth_grid_3_w.jpg",
-   "variant": "finger on the lips and a kiss, hair over the eyes"
-  },
-  {
-   "id": "fy_photobooth_grid_4_m",
-   "name": "Photo booth grid",
-   "gender": "m",
-   "style": "photobooth_grid",
-   "score": 398,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_photobooth_grid_4_m.jpg",
-   "variant": "laughing, hands framing the face, looking sideways"
-  },
-  {
    "id": "fy_fly_high_5_w",
    "name": "Fly high",
    "gender": "w",
@@ -1812,15 +1288,6 @@
    "variant": "looking back over the shoulder, birds blurred in the foreground"
   },
   {
-   "id": "fy_fly_high_2_m",
-   "name": "Fly high",
-   "gender": "m",
-   "style": "fly_high",
-   "score": 385,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_fly_high_2_m.jpg",
-   "variant": "hair blowing across the face, birds in the pale sky behind"
-  },
-  {
    "id": "fy_fly_high_1_w",
    "name": "Fly high",
    "gender": "w",
@@ -1828,15 +1295,6 @@
    "score": 385,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_fly_high_1_w.jpg",
    "variant": "looking back over the shoulder, birds blurred in the foreground"
-  },
-  {
-   "id": "fy_fly_high_4_m",
-   "name": "Fly high",
-   "gender": "m",
-   "style": "fly_high",
-   "score": 385,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_fly_high_4_m.jpg",
-   "variant": "standing with the jacket open, birds flying past"
   },
   {
    "id": "fy_fly_high_3_w",
@@ -1857,39 +1315,12 @@
    "variant": "green hoodie, glossy orange numbers"
   },
   {
-   "id": "fy_genz_3d_poster_5_m",
-   "name": "Born in 20XX",
-   "gender": "m",
-   "style": "genz_3d_poster",
-   "score": 349,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_genz_3d_poster_5_m.jpg",
-   "variant": "green hoodie, glossy orange numbers"
-  },
-  {
    "id": "fy_genz_3d_poster_1_m",
    "name": "Born in 20XX",
    "gender": "m",
    "style": "genz_3d_poster",
    "score": 349,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_genz_3d_poster_1_m.jpg",
-   "variant": "black hoodie, gold numbers"
-  },
-  {
-   "id": "fy_genz_3d_poster_3_m",
-   "name": "Born in 20XX",
-   "gender": "m",
-   "style": "genz_3d_poster",
-   "score": 349,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_genz_3d_poster_3_m.jpg",
-   "variant": "cream sweater, polished silver numbers"
-  },
-  {
-   "id": "fy_genz_3d_poster_4_w",
-   "name": "Born in 20XX",
-   "gender": "w",
-   "style": "genz_3d_poster",
-   "score": 349,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_genz_3d_poster_4_w.jpg",
    "variant": "black hoodie, gold numbers"
   },
   {
@@ -1902,31 +1333,13 @@
    "variant": "standing next to an open black car door at night, hands in the jacket pockets, looking down at the camera"
   },
   {
-   "id": "fy_night_streetwear_4_w",
-   "name": "Night streetwear",
-   "gender": "w",
-   "style": "night_streetwear",
-   "score": 323,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_night_streetwear_4_w.jpg",
-   "variant": "walking away from a parked car, glancing back"
-  },
-  {
-   "id": "fy_night_streetwear_3_m",
+   "id": "fy_night_streetwear_3z_m",
    "name": "Night streetwear",
    "gender": "m",
    "style": "night_streetwear",
    "score": 323,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_night_streetwear_3_m.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_night_streetwear_3z_m.jpg",
    "variant": "leaning on a car roof under a single streetlight"
-  },
-  {
-   "id": "fy_night_streetwear_1_m",
-   "name": "Night streetwear",
-   "gender": "m",
-   "style": "night_streetwear",
-   "score": 323,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_night_streetwear_1_m.jpg",
-   "variant": "standing next to an open black car door at night, hands in the jacket pockets, looking down at the camera"
   },
   {
    "id": "fy_night_streetwear_2_w",
@@ -1938,69 +1351,6 @@
    "variant": "sitting in a dim music studio beside a speaker, sunglasses on, long hair, looking down"
   },
   {
-   "id": "fy_pool_hall_1_w",
-   "name": "Billiards night",
-   "gender": "w",
-   "style": "pool_hall",
-   "score": 314,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_pool_hall_1_w.jpg",
-   "variant": "lining up a shot, eyes to the camera"
-  },
-  {
-   "id": "fy_pool_hall_2_m",
-   "name": "Billiards night",
-   "gender": "m",
-   "style": "pool_hall",
-   "score": 314,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_pool_hall_2_m.jpg",
-   "variant": "standing tall holding the cue, wood-paneled room behind"
-  },
-  {
-   "id": "fy_pool_hall_3_w",
-   "name": "Billiards night",
-   "gender": "w",
-   "style": "pool_hall",
-   "score": 314,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_pool_hall_3_w.jpg",
-   "variant": "leaning on the table, chalking the cue"
-  },
-  {
-   "id": "fy_pool_hall_4_m",
-   "name": "Billiards night",
-   "gender": "m",
-   "style": "pool_hall",
-   "score": 314,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_pool_hall_4_m.jpg",
-   "variant": "seated on a leather chair beside the table, cue across the knees"
-  },
-  {
-   "id": "fy_flash_street_4_m",
-   "name": "Flash street",
-   "gender": "m",
-   "style": "flash_street",
-   "score": 273,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_flash_street_4_m.jpg",
-   "variant": "crouching on the pavement, looking over the sunglasses"
-  },
-  {
-   "id": "fy_flash_street_3_w",
-   "name": "Flash street",
-   "gender": "w",
-   "style": "flash_street",
-   "score": 273,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_flash_street_3_w.jpg",
-   "variant": "standing against a concrete wall with hands in the hoodie pocket"
-  },
-  {
-   "id": "fy_flash_street_1_w",
-   "name": "Flash street",
-   "gender": "w",
-   "style": "flash_street",
-   "score": 273,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_flash_street_1_w.jpg",
-   "variant": "sitting on a concrete curb with elbows on the knees, looking up at the camera"
-  },
-  {
    "id": "fy_flash_street_2_m",
    "name": "Flash street",
    "gender": "m",
@@ -2008,24 +1358,6 @@
    "score": 273,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_flash_street_2_m.jpg",
    "variant": "a tight crop on the face and shoulders with the sunglasses on, shot from a low tilted angle"
-  },
-  {
-   "id": "fy_flash_street_5_w",
-   "name": "Flash street",
-   "gender": "w",
-   "style": "flash_street",
-   "score": 273,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_flash_street_5_w.jpg",
-   "variant": "sitting on a concrete curb with elbows on the knees, looking up at the camera"
-  },
-  {
-   "id": "fy_cobalt_blur_1_w",
-   "name": "Cobalt blur",
-   "gender": "w",
-   "style": "cobalt_blur",
-   "score": 265,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_cobalt_blur_1_w.jpg",
-   "variant": "walking in profile, motion smear behind"
   },
   {
    "id": "fy_cobalt_blur_2_m",
@@ -2037,102 +1369,30 @@
    "variant": "standing in profile, head slightly lowered, black cap"
   },
   {
-   "id": "fy_cobalt_blur_3_w",
-   "name": "Cobalt blur",
-   "gender": "w",
-   "style": "cobalt_blur",
-   "score": 265,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_cobalt_blur_3_w.jpg",
-   "variant": "turning the head toward the camera, coat swirling"
-  },
-  {
-   "id": "fy_cobalt_blur_4_m",
-   "name": "Cobalt blur",
-   "gender": "m",
-   "style": "cobalt_blur",
-   "score": 265,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_cobalt_blur_4_m.jpg",
-   "variant": "hands in pockets, walking, wavy hair, blue fog"
-  },
-  {
-   "id": "fy_afterparty_flash_5_m",
-   "name": "After-party flash",
-   "gender": "m",
-   "style": "afterparty_flash",
-   "score": 264,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_afterparty_flash_5_m.jpg",
-   "variant": "sitting in a deep green marble bathtub in a leather jacket and a loose tie, head resting on one hand, a glass bottle in the other hand"
-  },
-  {
-   "id": "fy_afterparty_flash_4_w",
+   "id": "fy_afterparty_flash_4z_w",
    "name": "After-party flash",
    "gender": "w",
    "style": "afterparty_flash",
    "score": 264,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_afterparty_flash_4_w.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_afterparty_flash_4z_w.jpg",
    "variant": "sitting on a marble staircase with the jacket off one shoulder"
   },
   {
-   "id": "fy_afterparty_flash_1_m",
-   "name": "After-party flash",
-   "gender": "m",
-   "style": "afterparty_flash",
-   "score": 264,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_afterparty_flash_1_m.jpg",
-   "variant": "sitting in a deep green marble bathtub in a leather jacket and a loose tie, head resting on one hand, a glass bottle in the other hand"
-  },
-  {
-   "id": "fy_afterparty_flash_3_m",
-   "name": "After-party flash",
-   "gender": "m",
-   "style": "afterparty_flash",
-   "score": 264,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_afterparty_flash_3_m.jpg",
-   "variant": "leaning on a velvet sofa in a dim hallway, looking at the camera"
-  },
-  {
-   "id": "fy_afterparty_flash_2_w",
-   "name": "After-party flash",
-   "gender": "w",
-   "style": "afterparty_flash",
-   "score": 264,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_afterparty_flash_2_w.jpg",
-   "variant": "sitting on the floor of an old brass elevator with the doors open, leg up, a small note on the floor"
-  },
-  {
-   "id": "fy_beauty_campaign_3_w",
+   "id": "fy_beauty_campaign_3z_w",
    "name": "Beauty campaign",
    "gender": "w",
    "style": "beauty_campaign",
    "score": 246,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_beauty_campaign_3_w.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_beauty_campaign_3z_w.jpg",
    "variant": "face half hidden in a white knit turtleneck"
   },
   {
-   "id": "fy_beauty_campaign_2_m",
+   "id": "fy_beauty_campaign_4z_m",
    "name": "Beauty campaign",
    "gender": "m",
    "style": "beauty_campaign",
    "score": 246,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_beauty_campaign_2_m.jpg",
-   "variant": "one eye winking, hand on the cheek"
-  },
-  {
-   "id": "fy_beauty_campaign_1_w",
-   "name": "Beauty campaign",
-   "gender": "w",
-   "style": "beauty_campaign",
-   "score": 246,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_beauty_campaign_1_w.jpg",
-   "variant": "hands pressed on both cheeks, lips in a kiss"
-  },
-  {
-   "id": "fy_beauty_campaign_4_m",
-   "name": "Beauty campaign",
-   "gender": "m",
-   "style": "beauty_campaign",
-   "score": 246,
-   "scene": "https://posely-poses.pages.dev/templates/trending/fy_beauty_campaign_4_m.jpg",
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_beauty_campaign_4z_m.jpg",
    "variant": "laughing with the tongue out, shoulder up"
   }
  ]
