@@ -14,101 +14,62 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.launch
 import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.Json
 import org.koin.core.annotation.Single
 
 /**
- * Template catalog from the Remote Config parameter "templates" and AI settings from the "ai"
- * section of "app_plan". The launch templates ship inside the app (assets/templates.json) only as a last
- * resort: the catalog stays EMPTY (the screen shows its loading layout) until the remote catalog, or the copy
- * saved from an earlier launch, is available. Only when the first fetch has failed (no internet) are the
- * bundled templates shown, and a later successful fetch replaces them. A bad console paste keeps whatever was
- * working. Without google-services.json the bundled values show at once.
+ * Template catalog from the Remote Config parameters "templates" and "for_you", and AI settings from the "ai" section
+ * of "app_plan". One simple rule, one thing on screen at a time, driven only by the shared [RemoteConfigSync]:
+ *
+ * - fetch running -> the catalog is EMPTY: the screen shows its loading layout;
+ * - fetch failed  -> the templates bundled in the app (assets/templates.json);
+ * - fetch worked  -> the remote templates (a wrong value in the console falls back to the bundled ones).
+ *
+ * If a failed fetch later succeeds (the sync retries by itself), the remote templates replace the bundled ones.
  */
 @Single(binds = [TemplateRepository::class])
 internal class DefaultTemplateRepository(private val context: Context, private val sync: RemoteConfigSync) : TemplateRepository {
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val json = Json { ignoreUnknownKeys = true }
-    private var base = loadBundled()
+    private val bundled = loadBundled()
     private val legacy = loadLegacy()
-    private var forYou = ForYouDto()
-    /** Empty until remote data (or its saved copy) arrives, or the first fetch has failed. */
     private val _catalog = MutableStateFlow(TemplateCatalog())
-    private var settled = false
     private val _ai = MutableStateFlow(AiConfig())
 
     override val catalog: StateFlow<TemplateCatalog> = _catalog.asStateFlow()
     override val aiConfig: StateFlow<AiConfig> = _ai.asStateFlow()
 
-    private val cacheFile = java.io.File(context.filesDir, "templates_rc_cache.json")
-
     init {
         if (FirebaseApp.getApps(context).isNotEmpty()) {
-            // What the last launch received shows at once; Firebase's own stored copy arrives slowly after a cold start.
-            readCache()?.let { publish(it.catalog, it.plan, it.forYou) }
-            // Again after every fetch the shared sync finishes: at launch, and when the network comes back after a failure.
-            scope.launch { sync.fetches.collect { onSynced(it) } }
-            // The first fetch failed and nothing remote is known yet: only now show the bundled templates.
-            scope.launch { sync.status.collect { if (it == RemoteConfigSync.Status.Failed) showBundledIfNothingRemote() } }
+            scope.launch {
+                sync.status.combine(sync.fetches) { status, _ -> status }.collect { status ->
+                    when (status) {
+                        RemoteConfigSync.Status.Fetching -> Unit // stays empty: loading layout
+                        RemoteConfigSync.Status.Failed -> showBundled()
+                        RemoteConfigSync.Status.Fetched -> showRemote()
+                    }
+                }
+            }
         } else {
-            showBundledIfNothingRemote()
+            showBundled()
         }
     }
 
-    @Synchronized
-    private fun showBundledIfNothingRemote() {
-        if (settled) return
-        settled = true
-        _catalog.value = base.withLegacyGuidance(legacy).withForYou(forYou)
+    private fun showBundled() {
+        _catalog.value = bundled.withLegacyGuidance(legacy)
     }
 
-    @kotlinx.serialization.Serializable
-    private data class RcCache(val catalog: String = "", val plan: String = "", val forYou: String = "")
-
-    private fun readCache(): RcCache? = try {
-        cacheFile.takeIf { it.exists() }?.readText()?.let { json.decodeFromString<RcCache>(it) }
-    } catch (_: Exception) {
-        null
-    }
-
-    private fun saveCache(catalog: String, plan: String, forYou: String) {
-        if (catalog.isBlank() && plan.isBlank() && forYou.isBlank()) return
-        try {
-            val temp = java.io.File(cacheFile.parentFile, cacheFile.name + ".tmp")
-            temp.writeText(json.encodeToString(RcCache.serializer(), RcCache(catalog, plan, forYou)))
-            temp.renameTo(cacheFile)
-        } catch (_: Exception) {
-            // Could not save: next launch simply waits for Firebase.
-        }
-    }
-
-    /** [fetchCount] 0 = nothing fetched yet (show what Firebase stored); above 0 = a fresh fetch worked (also keep a copy). */
-    private fun onSynced(fetchCount: Int) {
+    private fun showRemote() {
         val remote = Firebase.remoteConfig
-        val catalogJson = remote.getString(CATALOG_KEY)
-        val planJson = remote.getString(PLAN_KEY)
-        val forYouJson = remote.getString(FOR_YOU_KEY)
-        publish(catalogJson, planJson, forYouJson)
-        if (fetchCount > 0) saveCache(catalogJson, planJson, forYouJson)
-    }
-
-    @Synchronized
-    private fun publish(catalogJson: String, planJson: String, forYouJson: String) {
-        var gotRemote = false
-        if (catalogJson.isNotBlank()) {
-            decode<CatalogDto>(catalogJson)?.toDomain()?.takeIf { it.categories.isNotEmpty() }?.let { base = it; gotRemote = true }
-        }
-        if (forYouJson.isNotBlank()) {
-            decode<ForYouDto>(forYouJson)?.let { forYou = it; gotRemote = true }
-        }
-        if (gotRemote) settled = true
-        if (settled) _catalog.value = base.withLegacyGuidance(legacy).withForYou(forYou)
-        if (planJson.isNotBlank()) {
-            decode<AiPlanDto>(planJson)?.let { _ai.value = it.ai.toDomain() }
-        }
+        val base = remote.getString(CATALOG_KEY).takeIf { it.isNotBlank() }
+            ?.let { decode<CatalogDto>(it) }?.toDomain()?.takeIf { it.categories.isNotEmpty() } ?: bundled
+        val forYou = remote.getString(FOR_YOU_KEY).takeIf { it.isNotBlank() }?.let { decode<ForYouDto>(it) } ?: ForYouDto()
+        _catalog.value = base.withLegacyGuidance(legacy).withForYou(forYou)
+        remote.getString(PLAN_KEY).takeIf { it.isNotBlank() }?.let { decode<AiPlanDto>(it) }?.let { _ai.value = it.ai.toDomain() }
     }
 
     private inline fun <reified T> decode(raw: String): T? = try {
