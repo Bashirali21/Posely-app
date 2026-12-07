@@ -1,0 +1,53 @@
+POSELY: GOOGLE PLAY LISTING (copy and paste each block)
+Language: English (United States)
+
+APP NAME (30 of 30)
+Posely: Photo Poses & AI Looks
+
+SHORT DESCRIPTION (71 of 80)
+Pose guides for your camera, plus AI templates that put you in a scene.
+
+FULL DESCRIPTION
+Not sure how to pose? Pick a pose in Posely and line yourself up with a see-through guide on your camera.
+
+POSE GUIDE
+• Pick a pose from cafés, streets, travel, birthdays, graduations, nights out and more
+• A see-through guide and a simple outline sit on your camera view, with short hints like "hand in pocket" and "weight on one leg"
+• You match the guide yourself. Posely does not analyze or score your pose
+• Line yourself up, take the shot, and save it to your gallery
+• Poses for women, men or everyone, with a "no face" option for faceless photos
+• Save your favorite poses and find them again in one tap
+
+AI TEMPLATES
+• Pick a look: 80s studio, old money villa, toy box, noir detective and more
+• Add one photo of yourself and AI places you in that scene
+• Type a short change if you like, such as "make the sweater navy"
+• Save it, share it, or report anything that does not look right
+• Results are labeled "AI generated" in the app
+
+BUILT TO RESPECT YOU
+• No account needed
+• Photos from the camera stay on your phone
+• For AI Templates, the photo you choose is sent to an AI service to make your image. We do not keep it
+• You choose the photo with Android's photo picker, so Posely does not need access to your whole gallery
+• AI Templates use automatic safety checks on photos and results, and every result has a Report button
+
+FREE TO USE
+Posely is free to use. It may contain ads, and may offer an optional Pro subscription as an in-app purchase.
+
+Please use only photos of yourself or of people who agreed, and never photos of children. AI results are creative images and may not look like you or the original photo.
+
+Questions or feedback: use the Contact option in the app's Settings.
+
+RELEASE NOTES (first release)
+Welcome to Posely: pose guides for your camera, plus AI templates that put you in a scene.
+
+STORE SETTINGS
+Package name:        com.posely.app   (do not change it)
+Category:            Photography
+Tags:                Photography, Camera, Photo editor (closest ones offered)
+Price:               Free
+Target audience:     13 and over (not designed for children)
+App access:          All features work without login
+PRIVACY POLICY URL:  https://posely-poses.pages.dev/privacy/
+Contact email:       alibalti439@gmail.com
