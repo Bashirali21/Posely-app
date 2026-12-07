@@ -131,4 +131,17 @@
     <string name="splash_tag_cafe">کیفے</string>
     <string name="splash_tag_night">نائٹ آؤٹ</string>
     <string name="template_sample_photos_title">یا سیمپل تصویر چنیں</string>
+
+    <string name="template_status_checking">آپ کی تصویر چیک ہو رہی ہے…</string>
+    <string name="template_status_studying">آپ کا چہرہ سمجھا جا رہا ہے…</string>
+    <string name="template_status_creating">آپ کا لک بن رہا ہے…</string>
+    <string name="template_status_finishing">آخری ٹچ دیے جا رہے ہیں…</string>
+    <string name="template_status_slow">معمول سے کچھ زیادہ وقت لگ رہا ہے، رکیے…</string>
+    <string name="template_discard_generating_title">بنانا روکیں؟</string>
+    <string name="template_discard_generating_body">آپ کی تصویر ابھی بن رہی ہے۔ ابھی جانے پر یہ ضائع ہو جائے گی۔</string>
+    <string name="template_discard_stop">روکیں</string>
+    <string name="template_discard_result_title">یہ تصویر حذف کریں؟</string>
+    <string name="template_discard_result_body">یہ ابھی محفوظ نہیں ہوئی۔ جانے پر یہ ختم ہو جائے گی۔</string>
+    <string name="template_discard_leave">حذف کریں</string>
+    <string name="template_discard_stay">رکیں</string>
 </resources>

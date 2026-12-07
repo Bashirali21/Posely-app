@@ -1,8 +1,8 @@
 {
  "note": "Bundled looks for templates without Remote Config guidance. Built by tools/pose_pipeline/build_legacy_guidance.py.",
  "rules": {
-  "swap": "Use the reference photo ONLY for the person's identity. Keep the exact face: face shape, eyes, nose, mouth, skin tone, age, hair color and length, and facial hair exactly as in the photo; add no accessories of any kind that are not visible on them in the photo (nothing on the face, head, ears or neck unless it is already there); do not beautify, slim, or change age or ethnicity. Create a completely new picture of this person in the look described below; do not reuse the reference photo's background, clothes or pose. One person only, one single full-frame image, no collage, no split panels, no borders, no watermark.",
-  "effect": "Edit the reference photo: keep the same person, face, expression, pose, clothes, framing and background exactly as they are, and only apply the effect described below. Add no accessories that are not already visible in the photo (nothing new on the face, head, ears or neck). Do not beautify, slim or change age. One single full-frame image, no collage, no split panels, no watermark."
+  "swap": "Make a new photograph of the person in the reference photo. The result must be this same person: keep their exact face shape, eyes, nose, mouth, skin tone, age, gender, hair colour and length, and facial hair. Add no accessories that are not in the reference. Do not beautify or slim. Do not reuse the reference background, clothes or pose. One person, one full-frame image, no collage, no borders (unless the scene description itself asks for frames or a grid), no text. If the scene is a photograph, shoot it on an 85mm lens at f/1.8 with soft flattering light: sharp natural face, healthy skin texture, bright detailed eyes, authentic film color grade. Scene: ",
+  "effect": "Edit the reference photo: keep the same person, face, expression, pose, clothes, framing and background exactly as they are, and only apply the effect described below. Add no accessories that are not already visible in the photo (nothing new on the face, head, ears or neck). Do not beautify, slim or change age. One single full-frame image, no collage, no split panels (unless the effect description itself asks for frames or a grid), no watermark."
  },
  "templates": {
   "ae_balletcore_w": {
@@ -31,7 +31,7 @@
   },
   "ae_old_library_m": {
    "mode": "swap",
-   "guidance": "The person in a corduroy jacket between tall wooden bookshelves in an old library, warm light through a window, portrait."
+   "guidance": "The person in a corduroy jacket and round glasses between tall wooden bookshelves in an old library, warm light through a window, portrait."
   },
   "ae_rainy_cafe_m": {
    "mode": "swap",
@@ -115,7 +115,7 @@
   },
   "ci_road_desert_w": {
    "mode": "swap",
-   "guidance": "A road-movie still: the person leaning on a vintage car on an empty desert road at golden hour, warm cinematic light."
+   "guidance": "A road-movie still: the person in sunglasses leaning on a vintage car on an empty desert road at golden hour, warm cinematic light."
   },
   "ci_romance_rain_w": {
    "mode": "swap",
@@ -179,7 +179,7 @@
   },
   "co_vinyl_figure_w": {
    "mode": "swap",
-   "guidance": "A designer vinyl collectible figure of the person: a small glossy figure with an oversized head standing on a wooden bookshelf, shallow depth of field."
+   "guidance": "A designer vinyl collectible figure of the person: a small glossy figure with an oversized head and sunglasses standing on a wooden bookshelf, shallow depth of field."
   },
   "fe_beach_linen_m": {
    "mode": "swap",
@@ -219,7 +219,7 @@
   },
   "fe_street_milan_m": {
    "mode": "swap",
-   "guidance": "Street style photo of the person in a long camel coat walking past a Milan arcade, candid fashion photo."
+   "guidance": "Street style photo of the person in a long camel coat and sunglasses walking past a Milan arcade, candid fashion photo."
   },
   "fe_tailor_shop_m": {
    "mode": "swap",
@@ -335,7 +335,7 @@
   },
   "lf_disposable_beach_w": {
    "mode": "swap",
-   "guidance": "A disposable-camera beach photo of the person sun-kissed skin, bright flash in daylight, ocean behind, warm film grain."
+   "guidance": "A disposable-camera beach photo of the person in sunglasses, sun-kissed skin, bright flash in daylight, ocean behind, warm film grain."
   },
   "lf_mirror_flash_m": {
    "mode": "swap",
@@ -467,7 +467,7 @@
   },
   "po_book_m_stack_carry_m": {
    "mode": "swap",
-   "guidance": "A real, unedited phone photo: the person holds a tall stack of books against the chest with both arms, chin resting near the top, half smile. They wear a cream knit sweater. Bookstore with shelves and hanging lights behind. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+   "guidance": "A real, unedited phone photo: the person holds a tall stack of books against the chest with both arms, chin resting near the top, half smile. They wear a cream knit sweater, glasses. Bookstore with shelves and hanging lights behind. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
   },
   "po_cafe_chin_rest_m_m": {
    "mode": "swap",
@@ -503,11 +503,11 @@
   },
   "po_car_window_out_m_m": {
    "mode": "swap",
-   "guidance": "A real, unedited phone photo: the person sits in the passenger seat with the window down, one arm resting on the door frame and the chin on the arm, smiling at the camera from outside. They wear a red overshirt. Vintage car on a sunny coastal road, blue sky. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+   "guidance": "A real, unedited phone photo: the person sits in the passenger seat with the window down, one arm resting on the door frame and the chin on the arm, smiling at the camera from outside. They wear a red overshirt, sunglasses pushed up on the head. Vintage car on a sunny coastal road, blue sky. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
   },
   "po_car_window_out_w": {
    "mode": "swap",
-   "guidance": "A real, unedited phone photo: the person sits in the passenger seat with the window down, one arm resting on the door frame and the chin on the arm, smiling at the camera from outside. They wear a red cardigan. Vintage car on a sunny coastal road, blue sky. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+   "guidance": "A real, unedited phone photo: the person sits in the passenger seat with the window down, one arm resting on the door frame and the chin on the arm, smiling at the camera from outside. They wear a red cardigan, sunglasses pushed up on the head. Vintage car on a sunny coastal road, blue sky. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
   },
   "po_christmas_market_cheers_mug_m": {
    "mode": "swap",
@@ -547,7 +547,7 @@
   },
   "po_festival_m_wristband_m": {
    "mode": "swap",
-   "guidance": "A real, unedited phone photo: the person raises a festival wristband toward the camera, holding a drink in the other hand, smiling big. They wear a white tee. Festival crowd and stages at sunset. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+   "guidance": "A real, unedited phone photo: the person raises a festival wristband toward the camera, holding a drink in the other hand, smiling big. They wear a white tee, sunglasses on the head. Festival crowd and stages at sunset. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
   },
   "po_flower_market_bike_basket_m": {
    "mode": "swap",
@@ -631,7 +631,7 @@
   },
   "po_picnic_m_slice_m": {
    "mode": "swap",
-   "guidance": "A real, unedited phone photo: the person sits cross-legged on a picnic blanket taking a big bite of a watermelon slice, laughing. They wear a yellow tee. Picnic spread with fruit and lemonade in the sun. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
+   "guidance": "A real, unedited phone photo: the person sits cross-legged on a picnic blanket taking a big bite of a watermelon slice, laughing. They wear a yellow tee, sunglasses on the head. Picnic spread with fruit and lemonade in the sun. Framed from the waist up. Natural light, natural skin texture, no text or watermark."
   },
   "po_picnic_pour_w": {
    "mode": "swap",
@@ -763,7 +763,7 @@
   },
   "tr_amalfi_vespa_w": {
    "mode": "swap",
-   "guidance": "The person in a yellow sundress sitting on a vintage scooter on the Amalfi coast road with lemon trees and sea behind, golden light."
+   "guidance": "The person in a yellow sundress and sunglasses sitting on a vintage scooter on the Amalfi coast road with lemon trees and sea behind, golden light."
   },
   "tr_bali_rice_m": {
    "mode": "swap",

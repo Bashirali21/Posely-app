@@ -38,7 +38,7 @@ class MainActivity : AppCompatActivity() {
     private val consent: AdsConsentGate by inject()
     private val remoteConfig: RemoteConfigSync by inject()
     private var startResolved = false
-    private var remoteSettled = false
+    private var remoteSettled by mutableStateOf(false)
 
     override fun onStart() {
         super.onStart()
@@ -75,7 +75,8 @@ class MainActivity : AppCompatActivity() {
                         SideEffect { startResolved = true }
                         PoselyNavHost(onboardingDone = s.onboardingDone)
                     }
-                    if (showIntro && current != null) {
+                    // Only once the system splash is gone: otherwise the intro would play hidden behind it while Remote Config loads.
+                    if (showIntro && current != null && remoteSettled) {
                         AnimatedSplash(onFinished = { showIntro = false })
                     }
                 }

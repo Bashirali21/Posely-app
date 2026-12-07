@@ -22,18 +22,10 @@ HERE = Path(__file__).resolve().parent
 OUT = HERE.parents[1] / "data" / "templates" / "src" / "main" / "assets" / "template_guidance.json"
 CATALOG = HERE.parents[1] / "remote_config" / "templates.json"
 
+# Same rules as remote_config/for_you.json, so old and new templates are prompted alike.
 RULES = {
-    "swap": (
-        "Use the reference photo ONLY for the person's identity. Keep the exact face: face shape, eyes, nose, mouth, "
-        "skin tone, age, hair color and length, facial hair and glasses; do not beautify, slim, or change age or ethnicity. "
-        "Create a completely new picture of this person in the look described below; do not reuse the reference photo's "
-        "background, clothes or pose. One person only, one single full-frame image, no collage, no split panels, no borders, no watermark."
-    ),
-    "effect": (
-        "Edit the reference photo: keep the same person, face, expression, pose, clothes, framing and background exactly as they are, "
-        "and only apply the effect described below. Do not beautify, slim or change age. One single full-frame image, "
-        "no collage, no split panels, no watermark."
-    ),
+    "swap": "Make a new photograph of the person in the reference photo. The result must be this same person: keep their exact face shape, eyes, nose, mouth, skin tone, age, gender, hair colour and length, and facial hair. Add no accessories that are not in the reference. Do not beautify or slim. Do not reuse the reference background, clothes or pose. One person, one full-frame image, no collage, no borders (unless the scene description itself asks for frames or a grid), no text. If the scene is a photograph, shoot it on an 85mm lens at f/1.8 with soft flattering light: sharp natural face, healthy skin texture, bright detailed eyes, authentic film color grade. Scene: ",
+    "effect": "Edit the reference photo: keep the same person, face, expression, pose, clothes, framing and background exactly as they are, and only apply the effect described below. Add no accessories that are not already visible in the photo (nothing new on the face, head, ears or neck). Do not beautify, slim or change age. One single full-frame image, no collage, no split panels (unless the effect description itself asks for frames or a grid), no watermark."
 }
 
 # id -> (mode, look). "the person" stands for whoever's photo was uploaded.

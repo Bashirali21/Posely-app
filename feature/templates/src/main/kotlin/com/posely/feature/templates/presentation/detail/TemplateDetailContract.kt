@@ -33,6 +33,8 @@ class TemplateDetailUiState(
     val safetyPercent: Int? = null,
     /** The "N free tries left" line only makes sense while Pro exists; hidden when everyone has Pro. */
     val showTries: Boolean = false,
+    /** The "leave and lose this?" dialog, shown on back while a photo is being made or is not saved yet. */
+    val showDiscard: Boolean = false,
 ) : UiState {
     fun copy(
         template: Template? = this.template,
@@ -52,9 +54,10 @@ class TemplateDetailUiState(
         downloadingSafety: Boolean = this.downloadingSafety,
         safetyPercent: Int? = this.safetyPercent,
         showTries: Boolean = this.showTries,
+        showDiscard: Boolean = this.showDiscard,
     ) = TemplateDetailUiState(
         template, aiReady, photoUri, tweak, phase, result, generationId, triesLeft, failure,
-        showConsent, showReport, reported, savedUri, isSaving, downloadingSafety, safetyPercent, showTries,
+        showConsent, showReport, reported, savedUri, isSaving, downloadingSafety, safetyPercent, showTries, showDiscard,
     )
 }
 
@@ -73,6 +76,8 @@ sealed interface TemplateDetailUiAction : UiAction {
     data class OnReportReason(val reason: ReportReason) : TemplateDetailUiAction
     data object OnTryAnotherClick : TemplateDetailUiAction
     data object OnSafetyCancel : TemplateDetailUiAction
+    data object OnDiscardConfirm : TemplateDetailUiAction
+    data object OnDiscardDismiss : TemplateDetailUiAction
     /** Closes the "blocked" dialog; for a blocked photo it also clears it and opens the picker again. */
     data object OnBlockedDismiss : TemplateDetailUiAction
 }

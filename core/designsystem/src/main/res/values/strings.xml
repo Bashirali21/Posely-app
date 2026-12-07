@@ -208,4 +208,17 @@
     <string name="template_safety_title">Getting the safety check ready</string>
     <string name="template_safety_body">One-time download of about 23 MB. Posely checks your photo on your phone before it is sent, so unsafe photos never leave it.</string>
     <string name="template_failure_bad_photo">We couldn\'t read that photo. Try another one.</string>
+
+    <string name="template_status_checking">Checking your photo…</string>
+    <string name="template_status_studying">Studying your face…</string>
+    <string name="template_status_creating">Creating your look…</string>
+    <string name="template_status_finishing">Adding the final touches…</string>
+    <string name="template_status_slow">Taking a little longer than usual, hang tight…</string>
+    <string name="template_discard_generating_title">Stop creating?</string>
+    <string name="template_discard_generating_body">Your photo is still being made. If you leave now it will be lost.</string>
+    <string name="template_discard_stop">Stop</string>
+    <string name="template_discard_result_title">Discard this photo?</string>
+    <string name="template_discard_result_body">It is not saved yet. If you leave, it will be gone.</string>
+    <string name="template_discard_leave">Discard</string>
+    <string name="template_discard_stay">Stay</string>
 </resources>

@@ -42,7 +42,18 @@ class TemplateDetailViewModel(
 
     override fun onAction(action: TemplateDetailUiAction) {
         when (action) {
-            TemplateDetailUiAction.OnBackClick -> sendEffect(TemplateDetailUiEffect.Close)
+            TemplateDetailUiAction.OnBackClick -> {
+                val s = currentState
+                // Leaving now would throw away work: a photo still being made, or a finished one that was never saved.
+                val losesWork = s.phase == DetailPhase.Generating || (s.phase == DetailPhase.Done && s.result != null && s.savedUri == null)
+                if (losesWork) updateState { copy(showDiscard = true) } else sendEffect(TemplateDetailUiEffect.Close)
+            }
+            TemplateDetailUiAction.OnDiscardDismiss -> updateState { copy(showDiscard = false) }
+            TemplateDetailUiAction.OnDiscardConfirm -> {
+                generateJob?.cancel()
+                updateState { copy(showDiscard = false, phase = DetailPhase.Idle, downloadingSafety = false, safetyPercent = null) }
+                sendEffect(TemplateDetailUiEffect.Close)
+            }
             TemplateDetailUiAction.OnAddPhotoClick -> sendEffect(TemplateDetailUiEffect.PickPhoto)
             is TemplateDetailUiAction.OnPhotoPicked -> {
                 analytics.log(AnalyticsEvents.TEMPLATE_PHOTO_PICKED)

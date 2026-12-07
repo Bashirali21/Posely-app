@@ -131,4 +131,17 @@
     <string name="splash_tag_cafe">कैफ़े</string>
     <string name="splash_tag_night">नाइट आउट</string>
     <string name="template_sample_photos_title">या सैंपल फ़ोटो चुनें</string>
+
+    <string name="template_status_checking">आपकी फ़ोटो जाँची जा रही है…</string>
+    <string name="template_status_studying">आपका चेहरा समझा जा रहा है…</string>
+    <string name="template_status_creating">आपका लुक बन रहा है…</string>
+    <string name="template_status_finishing">आख़िरी टच दिए जा रहे हैं…</string>
+    <string name="template_status_slow">सामान्य से थोड़ा ज़्यादा समय लग रहा है, रुकिए…</string>
+    <string name="template_discard_generating_title">बनाना रोकें?</string>
+    <string name="template_discard_generating_body">आपकी फ़ोटो अभी बन रही है। अभी जाने पर यह खो जाएगी।</string>
+    <string name="template_discard_stop">रोकें</string>
+    <string name="template_discard_result_title">यह फ़ोटो हटाएँ?</string>
+    <string name="template_discard_result_body">यह अभी सेव नहीं हुई है। जाने पर यह चली जाएगी।</string>
+    <string name="template_discard_leave">हटाएँ</string>
+    <string name="template_discard_stay">रुकें</string>
 </resources>

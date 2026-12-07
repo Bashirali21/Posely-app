@@ -135,4 +135,17 @@
     <string name="splash_tag_cafe">مقهى</string>
     <string name="splash_tag_night">سهرة</string>
     <string name="template_sample_photos_title">أو جرب صورة توضيحية</string>
+
+    <string name="template_status_checking">جارٍ فحص صورتك…</string>
+    <string name="template_status_studying">جارٍ دراسة ملامح وجهك…</string>
+    <string name="template_status_creating">جارٍ إنشاء إطلالتك…</string>
+    <string name="template_status_finishing">نضيف اللمسات الأخيرة…</string>
+    <string name="template_status_slow">يستغرق الأمر وقتًا أطول من المعتاد، يرجى الانتظار…</string>
+    <string name="template_discard_generating_title">إيقاف الإنشاء؟</string>
+    <string name="template_discard_generating_body">صورتك قيد الإنشاء. إذا غادرت الآن ستضيع.</string>
+    <string name="template_discard_stop">إيقاف</string>
+    <string name="template_discard_result_title">تجاهل هذه الصورة؟</string>
+    <string name="template_discard_result_body">لم تُحفظ بعد. إذا غادرت فستختفي.</string>
+    <string name="template_discard_leave">تجاهل</string>
+    <string name="template_discard_stay">البقاء</string>
 </resources>

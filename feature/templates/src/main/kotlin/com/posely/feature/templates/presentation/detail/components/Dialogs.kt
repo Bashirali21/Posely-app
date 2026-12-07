@@ -147,3 +147,31 @@ internal fun BlockedDialog(kind: FailureKind, onDismiss: () -> Unit) {
         }
     }
 }
+
+/** "Leave and lose this?" shown on back while a photo is being made or has not been saved. */
+@Composable
+internal fun DiscardDialog(@StringRes title: Int, @StringRes body: Int, @StringRes leave: Int, onStay: () -> Unit, onLeave: () -> Unit) {
+    val colors = Posely.colors
+    Dialog(onDismissRequest = onStay) {
+        StickerCard(color = colors.surface) {
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text(stringResource(title), style = Posely.type.headline, color = colors.ink)
+                Text(stringResource(body), style = Posely.type.body, color = colors.inkMuted)
+                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    StickerButton(
+                        text = stringResource(leave),
+                        onClick = onLeave,
+                        style = StickerButtonStyle.Surface,
+                        modifier = Modifier.weight(1f),
+                    )
+                    StickerButton(
+                        text = stringResource(R.string.template_discard_stay),
+                        onClick = onStay,
+                        style = StickerButtonStyle.Yellow,
+                        modifier = Modifier.weight(1f),
+                    )
+                }
+            }
+        }
+    }
+}

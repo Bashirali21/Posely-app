@@ -1,8 +1,8 @@
 {
- "version": 14,
+ "version": 16,
  "note": "Self-contained For you list (no other parameter needed). Ranked by the real likes of the public posts each style came from (score). Final prompt for the image-to-image model = rules[styles[style].mode] + styles[style].guidance + ' Pose and framing for this version: ' + variant. text_input exists ONLY for styles that print the user's own text (birth year, name): the app shows a text box only for those, and {text} in the guidance is replaced by what the user typed.",
  "rules": {
-  "swap": "Use the reference photo ONLY for the person's identity. Keep the exact face: face shape, eyes, nose, mouth, skin tone, age, hair color and length, and facial hair exactly as in the photo; add no accessories of any kind that are not visible on them in the photo (nothing on the face, head, ears or neck unless it is already there); do not beautify, slim, or change age or ethnicity. Create a completely new photograph of this person in the scene described below; do not reuse the reference photo's background, clothes or pose. One person only, one single full-frame image, no collage, no split panels, no borders (unless the scene description itself asks for frames or a grid), no watermark.",
+  "swap": "Make a new photograph of the person in the reference photo. The result must be this same person: keep their exact face shape, eyes, nose, mouth, skin tone, age, gender, hair colour and length, and facial hair. Add no accessories that are not in the reference. Do not beautify or slim. Do not reuse the reference background, clothes or pose. One person, one full-frame image, no collage, no borders (unless the scene description itself asks for frames or a grid), no text. If the scene is a photograph, shoot it on an 85mm lens at f/1.8 with soft flattering light: sharp natural face, healthy skin texture, bright detailed eyes, authentic film color grade. Scene: ",
   "effect": "Edit the reference photo: keep the same person, face, expression, pose, clothes, framing and background exactly as they are, and only apply the effect described below. Add no accessories that are not already visible in the photo (nothing new on the face, head, ears or neck). Do not beautify, slim or change age. One single full-frame image, no collage, no split panels (unless the effect description itself asks for frames or a grid), no watermark."
  },
  "styles": {
@@ -227,6 +227,126 @@
    "mode": "effect",
    "group": "drawn",
    "guidance": "Redraw this photo as a single soft hand-painted watercolor and fine-pen ink illustration on cream paper: loose translucent washes, delicate ink lines, keep the same person, face, hair, clothes and pose. Output only the illustration, not the photo, no split image."
+  },
+  "geometric_poster": {
+   "mode": "effect",
+   "group": "drawn",
+   "guidance": "Redraw this photo as a minimalist geometric vector illustration poster: the person reading on a camping chair, sage green and rust colors, circles and thin lines, warm cream paper, no text; keep the same person's hair and clothes. An illustration, not a photograph, a single image."
+  },
+  "smoke_dissolve": {
+   "mode": "swap",
+   "group": "bw",
+   "guidance": "Black-and-white cinematic portrait: the person in a black leather jacket looking down, one side of the head and shoulders dissolving into fine grain and drifting smoke, high contrast, gritty film grain."
+  },
+  "giant_sunglasses": {
+   "mode": "swap",
+   "group": "portrait",
+   "guidance": "Surreal fashion photo: the person in a long dark trench coat and a flat cap leaning against an enormous oversized black sunglasses object taller than them, in front of a navy-blue door on a London street, reflections in the huge lenses, sharp and realistic."
+  },
+  "raspberry_wall": {
+   "mode": "swap",
+   "group": "red",
+   "guidance": "Surreal street-style photo: the person in a washed grey oversized shirt and wide jeans holding a burgundy bag, standing at a concrete wall covered with huge juicy red raspberries bursting into the frame, bright daylight, sharp."
+  },
+  "halo_skies": {
+   "mode": "swap",
+   "group": "warm",
+   "guidance": "Golden-hour portrait: the person resting the cheek on folded arms on a rooftop railing in a chunky knit sweater, eyes softly closed, a glowing sun flare and a soft rainbow halo of light across the face, warm dreamy sky."
+  },
+  "sunset_motion_blur": {
+   "mode": "swap",
+   "group": "warm",
+   "guidance": "Dreamy cinematic photo: the person walking through warm orange and pink sunset light with a heavy horizontal motion blur smearing the body while the face stays softly readable, flowing light clothing, film grain."
+  },
+  "newspaper_illustration": {
+   "mode": "effect",
+   "group": "drawn",
+   "guidance": "Redraw this photo as a detailed hand-drawn pen-and-watercolor storybook illustration: loose ink lines, soft warm washes, cream paper, a charming everyday moment in a sunny European setting; keep the same person, face, hair, clothes and pose. A painting, not a photograph, a single image."
+  },
+  "sketch_action": {
+   "mode": "effect",
+   "group": "drawn",
+   "guidance": "Redraw this photo as a black ink and watercolor splash sketch: loose crosshatching, a bold teal paint splash ring behind, cream paper, dynamic; keep the same person, face, hair and clothes. A drawing, not a photograph, a single image."
+  },
+  "retro_cafe": {
+   "mode": "swap",
+   "group": "warm",
+   "guidance": "Warm film-look editorial photo: the person at a cafe table with a blue-and-white porcelain teapot and a slice of strawberry cake, wood-paneled wall, a golden lamp, playful gesture, soft grain."
+  },
+  "sketch_portrait": {
+   "mode": "effect",
+   "group": "drawn",
+   "guidance": "Redraw this photo as a rich hand-drawn colored-pencil and ink sketch portrait: expressive crosshatching, warm brown and teal tones, textured paper; keep the same person, face, hair, clothes and pose. A drawing, not a photograph, a single image."
+  },
+  "cozy_cartoon": {
+   "mode": "effect",
+   "group": "drawn",
+   "guidance": "Redraw this photo as a cute clean vector cartoon illustration: warm flat colors, soft shading, thick friendly outlines, keep the same person, face, hair, clothes and pose. A cartoon only, not the photo, a single image."
+  },
+  "floating_sneakers": {
+   "mode": "swap",
+   "group": "portrait",
+   "guidance": "Playful fashion photo: the person in a white tee with red trim and baggy shorts sitting in a bright modern cafe while dozens of red-and-white sneakers float in mid-air all around them, defying gravity; the person sharp and calm, bright window light."
+  },
+  "poppy_field": {
+   "mode": "swap",
+   "group": "warm",
+   "guidance": "Cinematic portrait: the person standing in a field of red poppies, flowers blurred in the foreground, green and teal color grade, fine film grain, looking over the shoulder in a simple linen or knit top."
+  },
+  "charcoal_pencil": {
+   "mode": "effect",
+   "group": "drawn",
+   "guidance": "Redraw this photo as a realistic charcoal and graphite pencil portrait on warm cream paper: soft shading, fine crosshatching, keep the same person, face, hair and expression. A drawing, not a photograph, a single image."
+  },
+  "paper_hole_world": {
+   "mode": "swap",
+   "group": "portrait",
+   "guidance": "Creative photo: the person in a stylish long coat holding a takeaway coffee, seen through a torn hole in a sheet of cream paper that frames them like a window into a street scene, rough torn paper edges."
+  },
+  "hanbok_sketch": {
+   "mode": "effect",
+   "group": "drawn",
+   "guidance": "Redraw this photo as a soft ink-and-watercolor sketch portrait: delicate lines, gentle washes, lattice wooden doors behind; keep the same person, face and hair. A drawing, not a photograph, a single image."
+  },
+  "ink_world": {
+   "mode": "effect",
+   "group": "drawn",
+   "guidance": "Redraw this photo as a minimal Japanese ink-wash and soft watercolor painting: the person in a small wooden boat on a calm misty canal lined with willows, the reflection stretching down the paper, empty cream space; keep the same person and face. A painting, not a photograph, a single image."
+  },
+  "pop_illustration": {
+   "mode": "effect",
+   "group": "drawn",
+   "guidance": "Redraw this photo as a bold pop illustration on aged yellow paper: thick graphic outlines, orange and black accents, halftone texture; keep the same person, face, hair, clothes and pose. An illustration, not a photograph, a single image."
+  },
+  "gouache_portrait": {
+   "mode": "effect",
+   "group": "drawn",
+   "guidance": "Redraw this photo as a bold gouache painting: flat color blocks, visible brush strokes, mid-century poster style, keep the same person, face, hair, clothes and pose. A painting, not a photograph, a single image."
+  },
+  "denim_campaign": {
+   "mode": "swap",
+   "group": "warm",
+   "guidance": "Sunlit campaign photo: the person in a flowing denim-blue outfit on a vintage scooter in front of a wall of hanging woven rugs with red and ochre geometric patterns, warm desert light, editorial and sharp."
+  },
+  "hand_on_glass": {
+   "mode": "swap",
+   "group": "cinema",
+   "guidance": "Moody film portrait: the person in a sheepskin-collar jacket pressing one palm flat against a foggy glass pane, green-tinted background, deep shadows, grainy, intense gaze."
+  },
+  "flame_dream": {
+   "mode": "swap",
+   "group": "red",
+   "guidance": "Cinematic dream portrait: the person in profile looking up, flames and glowing embers curling around the head and shoulders against grey smoke, warm orange light on the face, dramatic and beautiful."
+  },
+  "night_flash_portrait": {
+   "mode": "swap",
+   "group": "flash",
+   "guidance": "Raw direct-flash night portrait: the person outdoors under strings of warm lights in a pale linen shirt, glowing skin, bokeh city lights behind, slightly grainy, candid and confident."
+  },
+  "toy_figure": {
+   "mode": "swap",
+   "group": "portrait",
+   "guidance": "Real photo of a small glossy plastic toy figure of the person (a charming collectible with a slightly oversized head, same face and hair) in a beige trench coat in front of a famous clock tower on a bridge, shallow depth of field."
   }
  },
  "items": [
@@ -1394,6 +1514,348 @@
    "score": 246,
    "scene": "https://posely-poses.pages.dev/templates/trending/fy_beauty_campaign_4z_m.jpg",
    "variant": "laughing with the tongue out, shoulder up"
+  },
+  {
+   "id": "fy_geometric_poster_1_w",
+   "name": "Geometric poster",
+   "gender": "w",
+   "style": "geometric_poster",
+   "score": 24500,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_geometric_poster_1_w.jpg",
+   "variant": "sitting on a camping chair reading, a big circle behind"
+  },
+  {
+   "id": "fy_geometric_poster_2_m",
+   "name": "Geometric poster",
+   "gender": "m",
+   "style": "geometric_poster",
+   "score": 24500,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_geometric_poster_2_m.jpg",
+   "variant": "sitting cross-legged with headphones, thin orbit lines"
+  },
+  {
+   "id": "fy_smoke_dissolve_1_w",
+   "name": "Dissolving in smoke",
+   "gender": "w",
+   "style": "smoke_dissolve",
+   "score": 8800,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_smoke_dissolve_1_w.jpg",
+   "variant": "looking down, the left side dissolving into grain"
+  },
+  {
+   "id": "fy_smoke_dissolve_2_m",
+   "name": "Dissolving in smoke",
+   "gender": "m",
+   "style": "smoke_dissolve",
+   "score": 8800,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_smoke_dissolve_2_m.jpg",
+   "variant": "head tilted, the shoulder fading into smoke"
+  },
+  {
+   "id": "fy_giant_sunglasses_1_w",
+   "name": "Giant sunglasses",
+   "gender": "w",
+   "style": "giant_sunglasses",
+   "score": 7800,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_giant_sunglasses_1_w.jpg",
+   "variant": "leaning on the giant sunglasses, hands in the coat pockets"
+  },
+  {
+   "id": "fy_giant_sunglasses_2_m",
+   "name": "Giant sunglasses",
+   "gender": "m",
+   "style": "giant_sunglasses",
+   "score": 7800,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_giant_sunglasses_2_m.jpg",
+   "variant": "standing beside them with one hand resting on the frame"
+  },
+  {
+   "id": "fy_raspberry_wall_1_w",
+   "name": "Raspberry wall",
+   "gender": "w",
+   "style": "raspberry_wall",
+   "score": 4600,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_raspberry_wall_1_w.jpg",
+   "variant": "standing at the wall, hand raised near the head"
+  },
+  {
+   "id": "fy_raspberry_wall_2_m",
+   "name": "Raspberry wall",
+   "gender": "m",
+   "style": "raspberry_wall",
+   "score": 4600,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_raspberry_wall_2_m.jpg",
+   "variant": "walking past the giant raspberries, bag on the arm"
+  },
+  {
+   "id": "fy_halo_skies_1_w",
+   "name": "Halo skies",
+   "gender": "w",
+   "style": "halo_skies",
+   "score": 3800,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_halo_skies_1_w.jpg",
+   "variant": "resting the cheek on folded arms, rainbow halo across the face"
+  },
+  {
+   "id": "fy_halo_skies_2_m",
+   "name": "Halo skies",
+   "gender": "m",
+   "style": "halo_skies",
+   "score": 3800,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_halo_skies_2_m.jpg",
+   "variant": "standing among red poppies blurred in the foreground, rainbow light flare on the cheek"
+  },
+  {
+   "id": "fy_sunset_motion_blur_1_w",
+   "name": "Sunset motion blur",
+   "gender": "w",
+   "style": "sunset_motion_blur",
+   "score": 792,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_sunset_motion_blur_1_w.jpg",
+   "variant": "walking left to right, the white shirt streaking in the light"
+  },
+  {
+   "id": "fy_sunset_motion_blur_2_m",
+   "name": "Sunset motion blur",
+   "gender": "m",
+   "style": "sunset_motion_blur",
+   "score": 792,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_sunset_motion_blur_2_m.jpg",
+   "variant": "turning the head toward the camera, hair blurring in the glow"
+  },
+  {
+   "id": "fy_newspaper_illustration_1_w",
+   "name": "Storybook moment",
+   "gender": "w",
+   "style": "newspaper_illustration",
+   "score": 442,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_newspaper_illustration_1_w.jpg",
+   "variant": "reading a big newspaper at a breakfast table with coffee cups"
+  },
+  {
+   "id": "fy_newspaper_illustration_2_m",
+   "name": "Storybook moment",
+   "gender": "m",
+   "style": "newspaper_illustration",
+   "score": 442,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_newspaper_illustration_2_m.jpg",
+   "variant": "leaning out from a sailboat rail laughing in the sea breeze"
+  },
+  {
+   "id": "fy_sketch_action_1_w",
+   "name": "Ink splash action",
+   "gender": "w",
+   "style": "sketch_action",
+   "score": 439,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_sketch_action_1_w.jpg",
+   "variant": "jumping a BMX bike mid trick with a teal splash"
+  },
+  {
+   "id": "fy_retro_cafe_1_w",
+   "name": "Retro cafe",
+   "gender": "w",
+   "style": "retro_cafe",
+   "score": 303,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_retro_cafe_1_w.jpg",
+   "variant": "in a cream knit top and a white beret, eating cake from a fork"
+  },
+  {
+   "id": "fy_retro_cafe_2_m",
+   "name": "Retro cafe",
+   "gender": "m",
+   "style": "retro_cafe",
+   "score": 303,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_retro_cafe_2_m.jpg",
+   "variant": "stepping through a doorway in a cream outfit, orange flowers at the door"
+  },
+  {
+   "id": "fy_sketch_portrait_1_w",
+   "name": "Colored-pencil sketch",
+   "gender": "w",
+   "style": "sketch_portrait",
+   "score": 188,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_sketch_portrait_1_w.jpg",
+   "variant": "resting the chin on a hand by a car window, golden light"
+  },
+  {
+   "id": "fy_sketch_portrait_2_m",
+   "name": "Colored-pencil sketch",
+   "gender": "m",
+   "style": "sketch_portrait",
+   "score": 188,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_sketch_portrait_2_m.jpg",
+   "variant": "leaning on a graffiti wall with long hair, looking aside"
+  },
+  {
+   "id": "fy_cozy_cartoon_1_w",
+   "name": "Cozy cartoon",
+   "gender": "w",
+   "style": "cozy_cartoon",
+   "score": 161,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_cozy_cartoon_1_w.jpg",
+   "variant": "in a red plaid pajama shirt holding a yellow mug beside a decorated Christmas tree"
+  },
+  {
+   "id": "fy_cozy_cartoon_2_m",
+   "name": "Cozy cartoon",
+   "gender": "m",
+   "style": "cozy_cartoon",
+   "score": 161,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_cozy_cartoon_2_m.jpg",
+   "variant": "lying on a bed taking a selfie in a white tee, a cozy look"
+  },
+  {
+   "id": "fy_floating_sneakers_1_w",
+   "name": "Floating sneakers",
+   "gender": "w",
+   "style": "floating_sneakers",
+   "score": 143,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_floating_sneakers_1_w.jpg",
+   "variant": "sitting on the bench, a sneaker floating beside the face"
+  },
+  {
+   "id": "fy_poppy_field_1_w",
+   "name": "Poppy field",
+   "gender": "w",
+   "style": "poppy_field",
+   "score": 112,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_poppy_field_1_w.jpg",
+   "variant": "looking over the shoulder among the poppies"
+  },
+  {
+   "id": "fy_poppy_field_2_m",
+   "name": "Poppy field",
+   "gender": "m",
+   "style": "poppy_field",
+   "score": 112,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_poppy_field_2_m.jpg",
+   "variant": "in a cream cable-knit sweater, an orange flower blur across the chest"
+  },
+  {
+   "id": "fy_charcoal_pencil_1_w",
+   "name": "Charcoal portrait",
+   "gender": "w",
+   "style": "charcoal_pencil",
+   "score": 111,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_charcoal_pencil_1_w.jpg",
+   "variant": "smiling warmly, head tilted"
+  },
+  {
+   "id": "fy_paper_hole_world_1_w",
+   "name": "Through the paper",
+   "gender": "w",
+   "style": "paper_hole_world",
+   "score": 106,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_paper_hole_world_1_w.jpg",
+   "variant": "standing on a quiet street, framed by the torn paper"
+  },
+  {
+   "id": "fy_hanbok_sketch_1_w",
+   "name": "Hanbok sketch",
+   "gender": "w",
+   "style": "hanbok_sketch",
+   "score": 100,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_hanbok_sketch_1_w.jpg",
+   "variant": "holding a small plant at a lattice window"
+  },
+  {
+   "id": "fy_hanbok_sketch_2_m",
+   "name": "Hanbok sketch",
+   "gender": "m",
+   "style": "hanbok_sketch",
+   "score": 100,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_hanbok_sketch_2_m.jpg",
+   "variant": "looking aside with a gentle smile"
+  },
+  {
+   "id": "fy_ink_world_1_w",
+   "name": "Ink wash boat",
+   "gender": "w",
+   "style": "ink_world",
+   "score": 82,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_ink_world_1_w.jpg",
+   "variant": "rowing a small boat on a misty canal"
+  },
+  {
+   "id": "fy_pop_illustration_1_w",
+   "name": "Pop illustration",
+   "gender": "w",
+   "style": "pop_illustration",
+   "score": 73,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_pop_illustration_1_w.jpg",
+   "variant": "sipping an iced drink, a city skyline behind"
+  },
+  {
+   "id": "fy_gouache_portrait_1_w",
+   "name": "Gouache poster",
+   "gender": "w",
+   "style": "gouache_portrait",
+   "score": 73,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_gouache_portrait_1_w.jpg",
+   "variant": "standing with hands on the hips"
+  },
+  {
+   "id": "fy_gouache_portrait_2_m",
+   "name": "Gouache poster",
+   "gender": "m",
+   "style": "gouache_portrait",
+   "score": 73,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_gouache_portrait_2_m.jpg",
+   "variant": "leaning against the wall, arms crossed"
+  },
+  {
+   "id": "fy_denim_campaign_1_w",
+   "name": "Denim campaign",
+   "gender": "w",
+   "style": "denim_campaign",
+   "score": 68,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_denim_campaign_1_w.jpg",
+   "variant": "sitting on the scooter, hands in the lap, looking at the camera"
+  },
+  {
+   "id": "fy_denim_campaign_2_m",
+   "name": "Denim campaign",
+   "gender": "m",
+   "style": "denim_campaign",
+   "score": 68,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_denim_campaign_2_m.jpg",
+   "variant": "standing beside the scooter, one hand on the seat"
+  },
+  {
+   "id": "fy_hand_on_glass_1_w",
+   "name": "Hand on the glass",
+   "gender": "w",
+   "style": "hand_on_glass",
+   "score": 64,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_hand_on_glass_1_w.jpg",
+   "variant": "palm pressed on the glass, eyes to the camera"
+  },
+  {
+   "id": "fy_flame_dream_1_w",
+   "name": "Embers",
+   "gender": "w",
+   "style": "flame_dream",
+   "score": 56,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_flame_dream_1_w.jpg",
+   "variant": "in profile looking up, embers swirling around"
+  },
+  {
+   "id": "fy_night_flash_portrait_2_m",
+   "name": "Night flash",
+   "gender": "m",
+   "style": "night_flash_portrait",
+   "score": 53,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_night_flash_portrait_2_m.jpg",
+   "variant": "a small smirk, one shoulder toward the camera"
+  },
+  {
+   "id": "fy_toy_figure_1_w",
+   "name": "Toy figure",
+   "gender": "w",
+   "style": "toy_figure",
+   "score": 2,
+   "scene": "https://posely-poses.pages.dev/templates/trending/fy_toy_figure_1_w.jpg",
+   "variant": "pointing at the camera in front of a clock tower"
   }
  ]
 }

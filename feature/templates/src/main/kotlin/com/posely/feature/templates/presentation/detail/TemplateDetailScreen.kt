@@ -1,6 +1,20 @@
 package com.posely.feature.templates.presentation.detail
 
 import android.graphics.BitmapFactory
+import androidx.activity.compose.BackHandler
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.togetherWith
+import androidx.compose.animation.core.Animatable
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.setValue
+import kotlinx.coroutines.delay
 import androidx.annotation.StringRes
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -50,12 +64,18 @@ import com.posely.designsystem.image.rememberPoseImage
 import com.posely.designsystem.theme.Posely
 import com.posely.feature.templates.presentation.detail.components.BlockedDialog
 import com.posely.feature.templates.presentation.detail.components.ConsentDialog
+import com.posely.feature.templates.presentation.detail.components.DiscardDialog
 import com.posely.feature.templates.presentation.detail.components.ReportDialog
 import com.posely.feature.templates.presentation.detail.components.SafetyDownloadDialog
 
 @Composable
 fun TemplateDetailScreen(state: TemplateDetailUiState, snackbar: SnackbarHostState, onAction: (TemplateDetailUiAction) -> Unit) {
     val colors = Posely.colors
+    val unsavedResult = state.phase == DetailPhase.Done && state.result != null && state.savedUri == null
+    // System back goes through the same guard as the arrow, so work is never thrown away silently.
+    BackHandler(enabled = state.phase == DetailPhase.Generating || unsavedResult || state.showDiscard) {
+        onAction(if (state.showDiscard) TemplateDetailUiAction.OnDiscardDismiss else TemplateDetailUiAction.OnBackClick)
+    }
     Box(modifier = Modifier.fillMaxSize().background(colors.background).safeDrawingPadding()) {
         Column(
             modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 18.dp),
@@ -77,7 +97,7 @@ fun TemplateDetailScreen(state: TemplateDetailUiState, snackbar: SnackbarHostSta
             state.failure?.takeUnless { it.isBlock() }?.let { FailureCard(it) }
         }
         SnackbarHost(snackbar, modifier = Modifier.align(Alignment.BottomCenter))
-        if (state.phase == DetailPhase.Generating && !state.downloadingSafety) GeneratingOverlay()
+        if (state.phase == DetailPhase.Generating && !state.downloadingSafety) GeneratingOverlay(state.template, onCancel = { onAction(TemplateDetailUiAction.OnBackClick) })
         state.failure?.takeIf { it.isBlock() }?.let { kind ->
             BlockedDialog(kind = kind, onDismiss = { onAction(TemplateDetailUiAction.OnBlockedDismiss) })
         }
@@ -86,6 +106,16 @@ fun TemplateDetailScreen(state: TemplateDetailUiState, snackbar: SnackbarHostSta
         }
         if (state.showConsent) {
             ConsentDialog(onAccept = { onAction(TemplateDetailUiAction.OnConsentAccept) }, onDismiss = { onAction(TemplateDetailUiAction.OnConsentDismiss) })
+        }
+        if (state.showDiscard) {
+            val generating = state.phase == DetailPhase.Generating
+            DiscardDialog(
+                title = if (generating) R.string.template_discard_generating_title else R.string.template_discard_result_title,
+                body = if (generating) R.string.template_discard_generating_body else R.string.template_discard_result_body,
+                leave = if (generating) R.string.template_discard_stop else R.string.template_discard_leave,
+                onStay = { onAction(TemplateDetailUiAction.OnDiscardDismiss) },
+                onLeave = { onAction(TemplateDetailUiAction.OnDiscardConfirm) },
+            )
         }
         if (state.showReport) {
             ReportDialog(onReason = { onAction(TemplateDetailUiAction.OnReportReason(it)) }, onDismiss = { onAction(TemplateDetailUiAction.OnReportDismiss) })
@@ -266,14 +296,65 @@ private fun FailureCard(kind: FailureKind) {
     }
 }
 
+/** The status line moves on by itself, so a 10-40 second wait never looks frozen. */
+private val GENERATING_STEPS = listOf(
+    0 to R.string.template_status_checking,
+    3 to R.string.template_status_studying,
+    8 to R.string.template_status_creating,
+    22 to R.string.template_status_finishing,
+    45 to R.string.template_status_slow,
+)
+
 @Composable
-private fun GeneratingOverlay() {
+private fun GeneratingOverlay(template: Template?, onCancel: () -> Unit) {
     val colors = Posely.colors
-    Box(modifier = Modifier.fillMaxSize().background(colors.background.copy(alpha = 0.92f)), contentAlignment = Alignment.Center) {
-        Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp)) {
-            CircularProgressIndicator(color = colors.ink)
+    var seconds by remember { mutableIntStateOf(0) }
+    val progress = remember { Animatable(0.04f) }
+    LaunchedEffect(Unit) {
+        while (true) {
+            delay(1_000)
+            seconds += 1
+        }
+    }
+    // Eases toward 92 % and waits there: honest about not knowing the exact end.
+    LaunchedEffect(Unit) { progress.animateTo(0.92f, tween(durationMillis = 40_000, easing = FastOutSlowInEasing)) }
+    val status = GENERATING_STEPS.last { seconds >= it.first }.second
+    Box(
+        modifier = Modifier.fillMaxSize().background(colors.background.copy(alpha = 0.96f)).padding(horizontal = 28.dp),
+        contentAlignment = Alignment.Center,
+    ) {
+        Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(18.dp)) {
+            if (template != null) {
+                StickerCard(modifier = Modifier.width(150.dp).aspectRatio(3f / 4f), contentPadding = PaddingValues(0.dp)) {
+                    val image = rememberPoseImage(template.imageUrl, maxWidthPx = 500)
+                    if (image != null) {
+                        Image(bitmap = image, contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
+                    } else {
+                        ImagePlaceholder(Modifier.fillMaxSize())
+                    }
+                }
+            }
             Text(stringResource(R.string.template_generating), style = Posely.type.headline, color = colors.ink)
+            AnimatedContent(
+                targetState = status,
+                transitionSpec = { fadeIn(tween(350)) togetherWith fadeOut(tween(250)) },
+                label = "generating-status",
+            ) { id ->
+                Text(stringResource(id), style = Posely.type.body, color = colors.inkMuted)
+            }
+            LinearProgressIndicator(
+                progress = { progress.value },
+                modifier = Modifier.fillMaxWidth(0.7f),
+                color = colors.ink,
+                trackColor = colors.surface,
+            )
             Text(stringResource(R.string.template_generating_hint), style = Posely.type.caption, color = colors.inkMuted)
+            StickerButton(
+                text = stringResource(R.string.action_cancel),
+                onClick = onCancel,
+                style = StickerButtonStyle.Surface,
+                modifier = Modifier.fillMaxWidth(0.6f),
+            )
         }
     }
 }
