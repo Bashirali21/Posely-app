@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "642048664871",
+    "project_id": "pose-9a482",
+    "storage_bucket": "pose-9a482.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:642048664871:android:4ae64188c084da8f1eb502",
+        "android_client_info": {
+          "package_name": "com.posely.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCu4idOnF-1HoTFvSM1Z43pAwd98_i5Wb4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

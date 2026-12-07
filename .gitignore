@@ -4,7 +4,6 @@ local.properties
 .idea/
 *.iml
 .DS_Store
-app/google-services.json
 tools/pose_pipeline/.venv/
 tools/pose_pipeline/.env
 tools/pose_pipeline/raw/
