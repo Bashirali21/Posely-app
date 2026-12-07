@@ -288,6 +288,390 @@
     "looking up at their own little rain cloud"
    ],
    "guidance": "Surreal cinematic photo: the person in a yellow raincoat stands in a bright sunny golden field under a clear blue sky, and directly above only their head floats one small dense grey storm cloud, their own personal cloud, raining soft silver rain only on them with a tiny flash of lightning inside it; the rest of the world stays dry and sunlit; a funny resigned half-smile; whimsical but photorealistic, warm light, film look."
+  },
+  {
+   "id": "floating_sneakers",
+   "name": "Floating sneakers",
+   "source_likes": 143,
+   "source_comments": 1000,
+   "photo": true,
+   "mode": "swap",
+   "group": "portrait",
+   "count": 2,
+   "prompt": "A playful fashion photograph of {p} in a white tee with red trim and baggy shorts sitting on a wooden bench in a bright modern cafe while dozens of red-and-white sneakers float in mid-air all around them, defying gravity, the person sharp and calm, bright window light.",
+   "variants": [
+    "sitting on the bench, a sneaker floating beside the face",
+    "sitting on the floor with sneakers drifting around"
+   ],
+   "guidance": "Playful fashion photo: the person in a white tee with red trim and baggy shorts sitting in a bright modern cafe while dozens of red-and-white sneakers float in mid-air all around them, defying gravity; the person sharp and calm, bright window light."
+  },
+  {
+   "id": "halo_skies",
+   "name": "Halo skies",
+   "source_likes": 3800,
+   "source_comments": 1000,
+   "photo": true,
+   "mode": "swap",
+   "group": "warm",
+   "count": 2,
+   "prompt": "A golden-hour portrait of {p} resting the cheek on folded arms on a rooftop railing in a chunky knit sweater with eyes softly closed, a glowing sun flare and a soft rainbow halo ring of light across the face, warm dreamy sky.",
+   "variants": [
+    "resting the cheek on folded arms, rainbow halo across the face",
+    "standing among red poppies blurred in the foreground, rainbow light flare on the cheek"
+   ],
+   "guidance": "Golden-hour portrait: the person resting the cheek on folded arms on a rooftop railing in a chunky knit sweater, eyes softly closed, a glowing sun flare and a soft rainbow halo of light across the face, warm dreamy sky."
+  },
+  {
+   "id": "giant_sunglasses",
+   "name": "Giant sunglasses",
+   "source_likes": 7800,
+   "source_comments": 1000,
+   "photo": true,
+   "mode": "swap",
+   "group": "portrait",
+   "count": 2,
+   "prompt": "A surreal fashion photograph: {p} in a long dark trench coat and a patterned flat cap leaning against an enormous oversized black sunglasses object taller than them, standing in front of a navy-blue door on a London street, reflections in the huge lenses, sharp and realistic.",
+   "variants": [
+    "leaning on the giant sunglasses, hands in the coat pockets",
+    "standing beside them with one hand resting on the frame"
+   ],
+   "guidance": "Surreal fashion photo: the person in a long dark trench coat and a flat cap leaning against an enormous oversized black sunglasses object taller than them, in front of a navy-blue door on a London street, reflections in the huge lenses, sharp and realistic."
+  },
+  {
+   "id": "newspaper_illustration",
+   "name": "Storybook moment",
+   "source_likes": 442,
+   "source_comments": 1000,
+   "photo": false,
+   "mode": "effect",
+   "group": "drawn",
+   "count": 2,
+   "prompt": "A detailed hand-drawn pen-and-watercolor storybook illustration of {p} in a charming everyday moment in a sunny European setting, loose ink lines, soft warm washes, cream paper, a painting and not a photograph.",
+   "variants": [
+    "reading a big newspaper at a breakfast table with coffee cups",
+    "leaning out from a sailboat rail laughing in the sea breeze"
+   ],
+   "guidance": "Redraw this photo as a detailed hand-drawn pen-and-watercolor storybook illustration: loose ink lines, soft warm washes, cream paper, a charming everyday moment in a sunny European setting; keep the same person, face, hair, clothes and pose. A painting, not a photograph, a single image."
+  },
+  {
+   "id": "sketch_portrait",
+   "name": "Colored-pencil sketch",
+   "source_likes": 188,
+   "source_comments": 1000,
+   "photo": false,
+   "mode": "effect",
+   "group": "drawn",
+   "count": 2,
+   "prompt": "A rich hand-drawn colored-pencil and ink sketch portrait of {p} in a dark hoodie, expressive crosshatching, warm brown and teal tones, textured paper, a drawing and not a photograph.",
+   "variants": [
+    "resting the chin on a hand by a car window, golden light",
+    "leaning on a graffiti wall with long hair, looking aside"
+   ],
+   "guidance": "Redraw this photo as a rich hand-drawn colored-pencil and ink sketch portrait: expressive crosshatching, warm brown and teal tones, textured paper; keep the same person, face, hair, clothes and pose. A drawing, not a photograph, a single image."
+  },
+  {
+   "id": "charcoal_pencil",
+   "name": "Charcoal portrait",
+   "source_likes": 111,
+   "source_comments": 1000,
+   "photo": false,
+   "mode": "effect",
+   "group": "drawn",
+   "count": 2,
+   "prompt": "A realistic charcoal and graphite pencil portrait of {p} smiling warmly, soft shading and fine crosshatching on warm cream paper, a drawing and not a photograph.",
+   "variants": [
+    "smiling warmly, head tilted",
+    "laughing with the head thrown back a little"
+   ],
+   "guidance": "Redraw this photo as a realistic charcoal and graphite pencil portrait on warm cream paper: soft shading, fine crosshatching, keep the same person, face, hair and expression. A drawing, not a photograph, a single image."
+  },
+  {
+   "id": "sunset_motion_blur",
+   "name": "Sunset motion blur",
+   "source_likes": 792,
+   "source_comments": 1000,
+   "photo": true,
+   "mode": "swap",
+   "group": "warm",
+   "count": 2,
+   "prompt": "A dreamy cinematic photograph of {p} walking through warm orange and pink sunset light with a heavy horizontal motion blur smearing the whole body while the face stays softly readable, flowing light clothing, film grain.",
+   "variants": [
+    "walking left to right, the white shirt streaking in the light",
+    "turning the head toward the camera, hair blurring in the glow"
+   ],
+   "guidance": "Dreamy cinematic photo: the person walking through warm orange and pink sunset light with a heavy horizontal motion blur smearing the body while the face stays softly readable, flowing light clothing, film grain."
+  },
+  {
+   "id": "night_flash_portrait",
+   "name": "Night flash",
+   "source_likes": 53,
+   "source_comments": 1000,
+   "photo": true,
+   "mode": "swap",
+   "group": "flash",
+   "count": 2,
+   "prompt": "A raw direct-flash night portrait of {p} outdoors under strings of warm lights, a pale linen shirt, glowing skin, bokeh city lights behind, slightly grainy, candid and confident.",
+   "variants": [
+    "looking straight into the flash with a calm stare",
+    "a small smirk, one shoulder toward the camera"
+   ],
+   "guidance": "Raw direct-flash night portrait: the person outdoors under strings of warm lights in a pale linen shirt, glowing skin, bokeh city lights behind, slightly grainy, candid and confident."
+  },
+  {
+   "id": "denim_campaign",
+   "name": "Denim campaign",
+   "source_likes": 68,
+   "source_comments": 1000,
+   "photo": true,
+   "mode": "swap",
+   "group": "warm",
+   "count": 2,
+   "prompt": "A sunlit campaign photograph: {p} in a flowing denim-blue outfit sitting on a vintage scooter in front of a wall of hanging woven rugs with red and ochre geometric patterns, warm desert light, editorial and sharp.",
+   "variants": [
+    "sitting on the scooter, hands in the lap, looking at the camera",
+    "standing beside the scooter, one hand on the seat"
+   ],
+   "guidance": "Sunlit campaign photo: the person in a flowing denim-blue outfit on a vintage scooter in front of a wall of hanging woven rugs with red and ochre geometric patterns, warm desert light, editorial and sharp."
+  },
+  {
+   "id": "smoke_dissolve",
+   "name": "Dissolving in smoke",
+   "source_likes": 8800,
+   "source_comments": 1000,
+   "photo": true,
+   "mode": "swap",
+   "group": "bw",
+   "count": 2,
+   "prompt": "A black-and-white cinematic portrait of {p} in a black leather jacket looking down, the upper body and head dissolving into fine grain and drifting smoke on one side, high contrast, gritty film grain, dramatic.",
+   "variants": [
+    "looking down, the left side dissolving into grain",
+    "head tilted, the shoulder fading into smoke"
+   ],
+   "guidance": "Black-and-white cinematic portrait: the person in a black leather jacket looking down, one side of the head and shoulders dissolving into fine grain and drifting smoke, high contrast, gritty film grain."
+  },
+  {
+   "id": "paper_hole_world",
+   "name": "Through the paper",
+   "source_likes": 106,
+   "source_comments": 1000,
+   "photo": true,
+   "mode": "swap",
+   "group": "portrait",
+   "count": 2,
+   "prompt": "A creative photograph: {p} in a stylish long coat holding a takeaway coffee, seen through a torn hole in a sheet of cream paper that frames them like a window into a street scene, rough torn paper edges.",
+   "variants": [
+    "standing on a quiet street, framed by the torn paper",
+    "walking with a coffee, framed by the torn paper"
+   ],
+   "guidance": "Creative photo: the person in a stylish long coat holding a takeaway coffee, seen through a torn hole in a sheet of cream paper that frames them like a window into a street scene, rough torn paper edges."
+  },
+  {
+   "id": "poppy_field",
+   "name": "Poppy field",
+   "source_likes": 112,
+   "source_comments": 1000,
+   "photo": true,
+   "mode": "swap",
+   "group": "warm",
+   "count": 2,
+   "prompt": "A cinematic portrait of {p} in an olive linen shirt standing in a field of red poppies with the flowers blurred in the foreground, green and teal color grade, fine film grain, looking over the shoulder.",
+   "variants": [
+    "looking over the shoulder among the poppies",
+    "in a cream cable-knit sweater, an orange flower blur across the chest"
+   ],
+   "guidance": "Cinematic portrait: the person standing in a field of red poppies, flowers blurred in the foreground, green and teal color grade, fine film grain, looking over the shoulder in a simple linen or knit top."
+  },
+  {
+   "id": "flame_dream",
+   "name": "Embers",
+   "source_likes": 56,
+   "source_comments": 1000,
+   "photo": true,
+   "mode": "swap",
+   "group": "red",
+   "count": 2,
+   "prompt": "A cinematic dream portrait of {p} in profile looking up, flames and glowing embers curling around the head and shoulders against grey smoke, warm orange light on the face, dramatic and beautiful.",
+   "variants": [
+    "in profile looking up, embers swirling around",
+    "face turned to the side, a ribbon of flame around the shoulders"
+   ],
+   "guidance": "Cinematic dream portrait: the person in profile looking up, flames and glowing embers curling around the head and shoulders against grey smoke, warm orange light on the face, dramatic and beautiful."
+  },
+  {
+   "id": "cozy_cartoon",
+   "name": "Cozy cartoon",
+   "source_likes": 161,
+   "source_comments": 1000,
+   "photo": false,
+   "mode": "effect",
+   "group": "drawn",
+   "count": 2,
+   "prompt": "A cute clean vector cartoon illustration of {p} in cozy clothes, warm flat colors with soft shading and thick friendly outlines, a charming fashion-magazine feel, a cartoon and not a photograph.",
+   "variants": [
+    "in a red plaid pajama shirt holding a yellow mug beside a decorated Christmas tree",
+    "lying on a bed taking a selfie in a white tee, a cozy look"
+   ],
+   "guidance": "Redraw this photo as a cute clean vector cartoon illustration: warm flat colors, soft shading, thick friendly outlines, keep the same person, face, hair, clothes and pose. A cartoon only, not the photo, a single image."
+  },
+  {
+   "id": "sketch_action",
+   "name": "Ink splash action",
+   "source_likes": 439,
+   "source_comments": 1000,
+   "photo": false,
+   "mode": "effect",
+   "group": "drawn",
+   "count": 2,
+   "prompt": "A black ink and watercolor splash sketch of {p} caught mid-air in an action sport trick, loose crosshatching, a bold paint splash ring behind, cream paper, dynamic, a drawing and not a photograph.",
+   "variants": [
+    "jumping a BMX bike mid trick with a teal splash",
+    "flying on a motocross bike over a jump with an orange splash"
+   ],
+   "guidance": "Redraw this photo as a black ink and watercolor splash sketch: loose crosshatching, a bold teal paint splash ring behind, cream paper, dynamic; keep the same person, face, hair and clothes. A drawing, not a photograph, a single image."
+  },
+  {
+   "id": "hand_on_glass",
+   "name": "Hand on the glass",
+   "source_likes": 64,
+   "source_comments": 1000,
+   "photo": true,
+   "mode": "swap",
+   "group": "cinema",
+   "count": 2,
+   "prompt": "A moody film portrait of {p} in a sheepskin-collar jacket pressing one palm flat against a foggy glass pane, green-tinted background, deep shadows, a rings-on-the-fingers detail, grainy, intense gaze.",
+   "variants": [
+    "palm pressed on the glass, eyes to the camera",
+    "face close to the glass, palm raised beside it"
+   ],
+   "guidance": "Moody film portrait: the person in a sheepskin-collar jacket pressing one palm flat against a foggy glass pane, green-tinted background, deep shadows, grainy, intense gaze."
+  },
+  {
+   "id": "pop_illustration",
+   "name": "Pop illustration",
+   "source_likes": 73,
+   "source_comments": 1000,
+   "photo": false,
+   "mode": "effect",
+   "group": "drawn",
+   "count": 2,
+   "prompt": "A bold pop illustration on aged yellow paper of {p} sipping an iced drink in a city street, thick graphic outlines, orange and black accents, halftone texture, a drawing and not a photograph.",
+   "variants": [
+    "sipping an iced drink, a city skyline behind",
+    "holding a coffee cup, laughing, a cool look"
+   ],
+   "guidance": "Redraw this photo as a bold pop illustration on aged yellow paper: thick graphic outlines, orange and black accents, halftone texture; keep the same person, face, hair, clothes and pose. An illustration, not a photograph, a single image."
+  },
+  {
+   "id": "toy_figure",
+   "name": "Toy figure",
+   "source_likes": 2,
+   "source_comments": 1000,
+   "photo": true,
+   "mode": "swap",
+   "group": "portrait",
+   "count": 2,
+   "prompt": "A real photograph of a small glossy plastic toy figure of {p} (a charming collectible with a slightly oversized head, in a beige trench coat) standing in front of a famous clock tower on a bridge, shallow depth of field, the toy pointing at the camera.",
+   "variants": [
+    "pointing at the camera in front of a clock tower",
+    "holding a toy tote bag, a bridge behind"
+   ],
+   "guidance": "Real photo of a small glossy plastic toy figure of the person (a charming collectible with a slightly oversized head, same face and hair) in a beige trench coat in front of a famous clock tower on a bridge, shallow depth of field."
+  },
+  {
+   "id": "ink_world",
+   "name": "Ink wash boat",
+   "source_likes": 82,
+   "source_comments": 1000,
+   "photo": false,
+   "mode": "effect",
+   "group": "drawn",
+   "count": 2,
+   "prompt": "A minimal Japanese ink-wash and soft watercolor painting of {p} in a small wooden boat on a calm misty canal lined with willow trees, the reflection stretching down the paper, lots of empty cream space, an elegant tiny crane, a painting and not a photograph.",
+   "variants": [
+    "rowing a small boat on a misty canal",
+    "sitting calmly in the boat, willows behind"
+   ],
+   "guidance": "Redraw this photo as a minimal Japanese ink-wash and soft watercolor painting: the person in a small wooden boat on a calm misty canal lined with willows, the reflection stretching down the paper, empty cream space; keep the same person and face. A painting, not a photograph, a single image."
+  },
+  {
+   "id": "retro_cafe",
+   "name": "Retro cafe",
+   "source_likes": 303,
+   "source_comments": 1000,
+   "photo": true,
+   "mode": "swap",
+   "group": "warm",
+   "count": 2,
+   "prompt": "A warm film-look editorial photograph of {p} at a cafe table with a blue-and-white porcelain teapot and a slice of strawberry cake, wood-paneled wall, a golden lamp, playful gesture, soft grain.",
+   "variants": [
+    "in a cream knit top and a white beret, eating cake from a fork",
+    "stepping through a doorway in a cream outfit, orange flowers at the door"
+   ],
+   "guidance": "Warm film-look editorial photo: the person at a cafe table with a blue-and-white porcelain teapot and a slice of strawberry cake, wood-paneled wall, a golden lamp, playful gesture, soft grain."
+  },
+  {
+   "id": "raspberry_wall",
+   "name": "Raspberry wall",
+   "source_likes": 4600,
+   "source_comments": 1000,
+   "photo": true,
+   "mode": "swap",
+   "group": "red",
+   "count": 2,
+   "prompt": "A surreal street-style photograph of {p} in a washed grey oversized shirt and wide jeans holding a burgundy bag, standing at a concrete wall covered with huge juicy red raspberries bursting into the frame, bright daylight, sharp.",
+   "variants": [
+    "standing at the wall, hand raised near the head",
+    "walking past the giant raspberries, bag on the arm"
+   ],
+   "guidance": "Surreal street-style photo: the person in a washed grey oversized shirt and wide jeans holding a burgundy bag, standing at a concrete wall covered with huge juicy red raspberries bursting into the frame, bright daylight, sharp."
+  },
+  {
+   "id": "gouache_portrait",
+   "name": "Gouache poster",
+   "source_likes": 73,
+   "source_comments": 1000,
+   "photo": false,
+   "mode": "effect",
+   "group": "drawn",
+   "count": 2,
+   "prompt": "A bold gouache painting of {p} in a pastel sweater and a cap standing against a wall of grey speaker cones, flat color blocks, visible brush strokes, mid-century poster style, a painting and not a photograph.",
+   "variants": [
+    "standing with hands on the hips",
+    "leaning against the wall, arms crossed"
+   ],
+   "guidance": "Redraw this photo as a bold gouache painting: flat color blocks, visible brush strokes, mid-century poster style, keep the same person, face, hair, clothes and pose. A painting, not a photograph, a single image."
+  },
+  {
+   "id": "hanbok_sketch",
+   "name": "Hanbok sketch",
+   "source_likes": 100,
+   "source_comments": 1000,
+   "photo": false,
+   "mode": "effect",
+   "group": "drawn",
+   "count": 2,
+   "prompt": "A soft ink-and-watercolor sketch portrait of {p} in a pale green traditional hanbok holding a small green plant, wooden lattice doors behind, delicate lines, soft freckles, a drawing and not a photograph.",
+   "variants": [
+    "holding a small plant at a lattice window",
+    "looking aside with a gentle smile"
+   ],
+   "guidance": "Redraw this photo as a soft ink-and-watercolor sketch portrait: delicate lines, gentle washes, lattice wooden doors behind; keep the same person, face and hair. A drawing, not a photograph, a single image."
+  },
+  {
+   "id": "geometric_poster",
+   "name": "Geometric poster",
+   "source_likes": 24500,
+   "source_comments": 1000,
+   "photo": false,
+   "mode": "effect",
+   "group": "drawn",
+   "count": 2,
+   "prompt": "A minimalist geometric vector illustration poster of {p} sitting on a camping chair reading a book, sage green and rust colors, circles and thin lines, warm cream paper, no text, an illustration and not a photograph.",
+   "variants": [
+    "sitting on a camping chair reading, a big circle behind",
+    "sitting cross-legged with headphones, thin orbit lines"
+   ],
+   "guidance": "Redraw this photo as a minimalist geometric vector illustration poster: the person reading on a camping chair, sage green and rust colors, circles and thin lines, warm cream paper, no text; keep the same person's hair and clothes. An illustration, not a photograph, a single image."
   }
  ]
 }

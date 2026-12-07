@@ -228,6 +228,126 @@
    "mode": "swap",
    "guidance": "Surreal cinematic photo: the person in a yellow raincoat stands in a bright sunny golden field under a clear blue sky, and directly above only their head floats one small dense grey storm cloud, their own personal cloud, raining soft silver rain only on them with a tiny flash of lightning inside it; the rest of the world stays dry and sunlit; a funny resigned half-smile; whimsical but photorealistic, warm light, film look.",
    "group": "cinema"
+  },
+  "floating_sneakers": {
+   "mode": "swap",
+   "guidance": "Playful fashion photo: the person in a white tee with red trim and baggy shorts sitting in a bright modern cafe while dozens of red-and-white sneakers float in mid-air all around them, defying gravity; the person sharp and calm, bright window light.",
+   "group": "portrait"
+  },
+  "halo_skies": {
+   "mode": "swap",
+   "guidance": "Golden-hour portrait: the person resting the cheek on folded arms on a rooftop railing in a chunky knit sweater, eyes softly closed, a glowing sun flare and a soft rainbow halo of light across the face, warm dreamy sky.",
+   "group": "warm"
+  },
+  "giant_sunglasses": {
+   "mode": "swap",
+   "guidance": "Surreal fashion photo: the person in a long dark trench coat and a flat cap leaning against an enormous oversized black sunglasses object taller than them, in front of a navy-blue door on a London street, reflections in the huge lenses, sharp and realistic.",
+   "group": "portrait"
+  },
+  "newspaper_illustration": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a detailed hand-drawn pen-and-watercolor storybook illustration: loose ink lines, soft warm washes, cream paper, a charming everyday moment in a sunny European setting; keep the same person, face, hair, clothes and pose. A painting, not a photograph, a single image.",
+   "group": "drawn"
+  },
+  "sketch_portrait": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a rich hand-drawn colored-pencil and ink sketch portrait: expressive crosshatching, warm brown and teal tones, textured paper; keep the same person, face, hair, clothes and pose. A drawing, not a photograph, a single image.",
+   "group": "drawn"
+  },
+  "charcoal_pencil": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a realistic charcoal and graphite pencil portrait on warm cream paper: soft shading, fine crosshatching, keep the same person, face, hair and expression. A drawing, not a photograph, a single image.",
+   "group": "drawn"
+  },
+  "sunset_motion_blur": {
+   "mode": "swap",
+   "guidance": "Dreamy cinematic photo: the person walking through warm orange and pink sunset light with a heavy horizontal motion blur smearing the body while the face stays softly readable, flowing light clothing, film grain.",
+   "group": "warm"
+  },
+  "night_flash_portrait": {
+   "mode": "swap",
+   "guidance": "Raw direct-flash night portrait: the person outdoors under strings of warm lights in a pale linen shirt, glowing skin, bokeh city lights behind, slightly grainy, candid and confident.",
+   "group": "flash"
+  },
+  "denim_campaign": {
+   "mode": "swap",
+   "guidance": "Sunlit campaign photo: the person in a flowing denim-blue outfit on a vintage scooter in front of a wall of hanging woven rugs with red and ochre geometric patterns, warm desert light, editorial and sharp.",
+   "group": "warm"
+  },
+  "smoke_dissolve": {
+   "mode": "swap",
+   "guidance": "Black-and-white cinematic portrait: the person in a black leather jacket looking down, one side of the head and shoulders dissolving into fine grain and drifting smoke, high contrast, gritty film grain.",
+   "group": "bw"
+  },
+  "paper_hole_world": {
+   "mode": "swap",
+   "guidance": "Creative photo: the person in a stylish long coat holding a takeaway coffee, seen through a torn hole in a sheet of cream paper that frames them like a window into a street scene, rough torn paper edges.",
+   "group": "portrait"
+  },
+  "poppy_field": {
+   "mode": "swap",
+   "guidance": "Cinematic portrait: the person standing in a field of red poppies, flowers blurred in the foreground, green and teal color grade, fine film grain, looking over the shoulder in a simple linen or knit top.",
+   "group": "warm"
+  },
+  "flame_dream": {
+   "mode": "swap",
+   "guidance": "Cinematic dream portrait: the person in profile looking up, flames and glowing embers curling around the head and shoulders against grey smoke, warm orange light on the face, dramatic and beautiful.",
+   "group": "red"
+  },
+  "cozy_cartoon": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a cute clean vector cartoon illustration: warm flat colors, soft shading, thick friendly outlines, keep the same person, face, hair, clothes and pose. A cartoon only, not the photo, a single image.",
+   "group": "drawn"
+  },
+  "sketch_action": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a black ink and watercolor splash sketch: loose crosshatching, a bold teal paint splash ring behind, cream paper, dynamic; keep the same person, face, hair and clothes. A drawing, not a photograph, a single image.",
+   "group": "drawn"
+  },
+  "hand_on_glass": {
+   "mode": "swap",
+   "guidance": "Moody film portrait: the person in a sheepskin-collar jacket pressing one palm flat against a foggy glass pane, green-tinted background, deep shadows, grainy, intense gaze.",
+   "group": "cinema"
+  },
+  "pop_illustration": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a bold pop illustration on aged yellow paper: thick graphic outlines, orange and black accents, halftone texture; keep the same person, face, hair, clothes and pose. An illustration, not a photograph, a single image.",
+   "group": "drawn"
+  },
+  "toy_figure": {
+   "mode": "swap",
+   "guidance": "Real photo of a small glossy plastic toy figure of the person (a charming collectible with a slightly oversized head, same face and hair) in a beige trench coat in front of a famous clock tower on a bridge, shallow depth of field.",
+   "group": "portrait"
+  },
+  "ink_world": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a minimal Japanese ink-wash and soft watercolor painting: the person in a small wooden boat on a calm misty canal lined with willows, the reflection stretching down the paper, empty cream space; keep the same person and face. A painting, not a photograph, a single image.",
+   "group": "drawn"
+  },
+  "retro_cafe": {
+   "mode": "swap",
+   "guidance": "Warm film-look editorial photo: the person at a cafe table with a blue-and-white porcelain teapot and a slice of strawberry cake, wood-paneled wall, a golden lamp, playful gesture, soft grain.",
+   "group": "warm"
+  },
+  "raspberry_wall": {
+   "mode": "swap",
+   "guidance": "Surreal street-style photo: the person in a washed grey oversized shirt and wide jeans holding a burgundy bag, standing at a concrete wall covered with huge juicy red raspberries bursting into the frame, bright daylight, sharp.",
+   "group": "red"
+  },
+  "gouache_portrait": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a bold gouache painting: flat color blocks, visible brush strokes, mid-century poster style, keep the same person, face, hair, clothes and pose. A painting, not a photograph, a single image.",
+   "group": "drawn"
+  },
+  "hanbok_sketch": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a soft ink-and-watercolor sketch portrait: delicate lines, gentle washes, lattice wooden doors behind; keep the same person, face and hair. A drawing, not a photograph, a single image.",
+   "group": "drawn"
+  },
+  "geometric_poster": {
+   "mode": "effect",
+   "guidance": "Redraw this photo as a minimalist geometric vector illustration poster: the person reading on a camping chair, sage green and rust colors, circles and thin lines, warm cream paper, no text; keep the same person's hair and clothes. An illustration, not a photograph, a single image.",
+   "group": "drawn"
   }
  }
 }
