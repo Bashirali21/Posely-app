@@ -8,6 +8,9 @@
     <group
         android:pivotX="54"
         android:pivotY="54"
+        android:scaleX="0.77"
+        android:scaleY="0.77"
+        android:translateY="-1.5"
         android:rotation="-6">
         <path
             android:fillColor="#121212"

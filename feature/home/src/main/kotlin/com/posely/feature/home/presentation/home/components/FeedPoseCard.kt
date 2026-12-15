@@ -35,6 +35,7 @@ internal fun FeedPoseCard(pose: FeedPoseUiModel, onClick: () -> Unit, modifier: 
             PoseImage(path = pose.imagePath, contentDescription = null, modifier = Modifier.fillMaxSize())
             StickerTag(
                 text = pose.name,
+                singleLine = true,
                 color = colors.surface,
                 rotation = 0f,
                 modifier = Modifier.align(Alignment.BottomStart).padding(10.dp),

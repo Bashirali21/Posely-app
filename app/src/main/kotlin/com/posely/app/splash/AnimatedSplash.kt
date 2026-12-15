@@ -98,9 +98,6 @@ fun AnimatedSplash(onFinished: () -> Unit, modifier: Modifier = Modifier) {
     ) {
         Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(18.dp)) {
             Box(contentAlignment = Alignment.Center) {
-                PopTag(stringResource(R.string.splash_tag_mirror), colors.pink, tags[0].value, x = (-104).dp, y = (-70).dp, tilt = -10f)
-                PopTag(stringResource(R.string.splash_tag_cafe), colors.orange, tags[1].value, x = 112.dp, y = (-24).dp, tilt = 8f)
-                PopTag(stringResource(R.string.splash_tag_night), colors.lilac, tags[2].value, x = (-88).dp, y = 92.dp, tilt = 6f)
                 StickerCard(
                     modifier = Modifier
                         .size(width = 150.dp, height = 186.dp)
@@ -124,6 +121,9 @@ fun AnimatedSplash(onFinished: () -> Unit, modifier: Modifier = Modifier) {
                         modifier = Modifier.fillMaxSize().padding(6.dp),
                     )
                 }
+                PopTag(stringResource(R.string.splash_tag_mirror), colors.pink, tags[0].value, x = (-104).dp, y = (-70).dp, tilt = -10f)
+                PopTag(stringResource(R.string.splash_tag_cafe), colors.orange, tags[1].value, x = 112.dp, y = (-24).dp, tilt = 8f)
+                PopTag(stringResource(R.string.splash_tag_night), colors.lilac, tags[2].value, x = (-88).dp, y = 92.dp, tilt = 6f)
             }
             Text(
                 text = stringResource(R.string.app_name),
@@ -147,7 +147,7 @@ fun AnimatedSplash(onFinished: () -> Unit, modifier: Modifier = Modifier) {
     }
 }
 
-/** A category sticker that springs out from behind the main sticker. */
+/** A category sticker that springs out over the main sticker. */
 @Composable
 private fun PopTag(text: String, color: Color, progress: Float, x: Dp, y: Dp, tilt: Float) {
     StickerTag(

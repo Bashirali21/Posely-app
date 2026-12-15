@@ -1,58 +1,54 @@
-# Posely: Google Play listing
+# Posely Google Play listing
 
-Written 2026-11-29. English (US) first. Everything below is written to follow Google Play's policies on metadata
-(no misleading claims, no ranking claims, no other companies' trademarks, no keyword stuffing, no emoji spam).
+English (US), December 15, 2026. See [market and keyword research](market-research.md) for positioning and the name overlap to review before launch.
 
-## Text
+**App name (30 of 30)**
 
-**App name** (30 of 30 characters)
 ```
 Posely: Photo Poses & AI Looks
 ```
 
-**Short description** (71 of 80 characters)
+**Short description (79 of 80)**
+
 ```
-Pose guides for your camera, plus AI templates that put you in a scene.
+Follow a live camera pose guide for selfies and portraits, or try AI templates.
 ```
 
-**Full description**
+**Full description (1793 of 4,000)**
+
 ```
-Not sure how to pose? Pick a pose in Posely and line yourself up with a see-through guide on your camera.
+What do I do with my hands? Which way should I turn? Pick a photo pose in Posely and see where to place your hands, angle your shoulders and shift your weight while you’re still in the frame.
 
-POSE GUIDE
-• Pick a pose from cafés, streets, travel, birthdays, graduations, nights out and more
-• A see-through guide and a simple outline sit on your camera view, with short hints like "hand in pocket" and "weight on one leg"
-• You match the guide yourself. Posely does not analyze or score your pose
-• Line yourself up, take the shot, and save it to your gallery
-• Poses for women, men or everyone, with a "no face" option for faceless photos
-• Save your favorite poses and find them again in one tap
+Find a pose for the moment
 
-AI TEMPLATES
-• Pick a look: 80s studio, old money villa, toy box, noir detective and more
-• Add one photo of yourself and AI places you in that scene
-• Type a short change if you like, such as "make the sweater navy"
-• Save it, share it, or report anything that does not look right
-• Results are labeled "AI generated" in the app
+Taking a mirror selfie at home? Trying to get a good photo with a friend at a café? Browse pose ideas by setting, from street photos and beach trips to birthdays and graduation. Explore poses for women and men, find couple poses or choose No face for ideas that keep your face out of the shot.
 
-BUILT TO RESPECT YOU
-• No account needed
-• Photos from the camera stay on your phone
-• For AI Templates, the photo you choose is sent to an AI service to make your image. We do not keep it
-• You choose the photo with Android's photo picker, so Posely does not need access to your whole gallery
-• AI Templates use automatic safety checks on photos and results, and every result has a Report button
+Follow the guide on your camera
 
-FREE TO USE
-Posely is free to use. It may contain ads, and may offer an optional Pro subscription as an in-app purchase.
+1. Choose a reference photo you like.
+2. Line up with the see-through figure and outline on your camera screen. Use the short posing tips to adjust your stance.
+3. Move, resize or mirror the guide to fit your shot. Turn down its visibility when you want a clearer view.
+4. Take the photo, then save it or try another angle.
 
-Please use only photos of yourself or of people who agreed, and never photos of children. AI results are creative images and may not look like you or the original photo.
+You decide when the pose feels right. The guide is a visual reference. It doesn’t track your body or score your pose.
 
-Questions or feedback: use the Contact option in the app's Settings.
+Save ideas for your next shoot
+
+Tap the heart on a pose to find it again. Save a few favorites before a trip or build a shortlist of portrait ideas to show the person taking your photo.
+
+Try a different scene with AI
+
+Start with one photo and choose a look, from a film-inspired portrait to a fashion editorial. You can also try a sample photo first. Save or share your favorite result, or report a problem from the result screen.
+
+AI templates need an internet connection. The photo you select is sent to an AI service to create the image. Use photos of yourself or consenting adults only. Never upload photos of children. AI results may change your appearance.
+
+No account is required. Posely may show ads and offer optional in-app purchases. For help or feedback, open Settings and tap Contact us.
 ```
-(about 2,200 of 4,000 characters)
 
 **Release notes (first release)**
+
 ```
-Welcome to Posely: pose guides for your camera, plus AI templates that put you in a scene.
+Explore photo poses, line up with a live camera guide and try AI portraits from a single photo.
 ```
 
 ## Store settings

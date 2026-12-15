@@ -20,6 +20,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.posely.designsystem.motion.rememberPressScale
 import com.posely.designsystem.theme.Posely
@@ -70,6 +71,7 @@ fun StickerTag(
     modifier: Modifier = Modifier,
     color: Color = Posely.colors.yellow,
     rotation: Float = -3f,
+    singleLine: Boolean = false,
 ) {
     Box(
         modifier = modifier
@@ -79,6 +81,12 @@ fun StickerTag(
             .border(2.dp, Posely.colors.outline, CircleShape)
             .padding(horizontal = 10.dp, vertical = 4.dp),
     ) {
-        Text(text = text, style = Posely.type.caption, color = Posely.colors.onSticker)
+        Text(
+            text = text,
+            style = Posely.type.caption,
+            color = Posely.colors.onSticker,
+            maxLines = if (singleLine) 1 else Int.MAX_VALUE,
+            overflow = if (singleLine) TextOverflow.Ellipsis else TextOverflow.Clip,
+        )
     }
 }

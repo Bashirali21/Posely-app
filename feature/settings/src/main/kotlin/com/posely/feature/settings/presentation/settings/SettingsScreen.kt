@@ -61,6 +61,8 @@ fun SettingsScreen(state: SettingsUiState, snackbar: SnackbarHostState, onAction
             ) {
                 StickerIconButton(
                     icon = PoselyIcons.Back,
+                    size = 32.dp,
+                    iconSize = 16.dp,
                     contentDescription = stringResource(R.string.action_back),
                     onClick = { onAction(SettingsUiAction.OnBackClick) },
                 )

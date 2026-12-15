@@ -101,6 +101,7 @@ fun StickerIconButton(
     fill: Color = Posely.colors.surface,
     tint: Color = Posely.colors.ink,
     size: Dp = 48.dp,
+    iconSize: Dp = 22.dp,
 ) {
     val interaction = remember { MutableInteractionSource() }
     val pressScale by rememberPressScale(interaction)
@@ -123,6 +124,6 @@ fun StickerIconButton(
             ),
         contentAlignment = Alignment.Center,
     ) {
-        Icon(icon, contentDescription = contentDescription, tint = tint, modifier = Modifier.size(22.dp))
+        Icon(icon, contentDescription = contentDescription, tint = tint, modifier = Modifier.size(iconSize))
     }
 }

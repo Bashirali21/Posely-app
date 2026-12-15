@@ -131,7 +131,7 @@ Android Studio's bundled JDK works from a terminal:
 export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
 ./gradlew assembleDebug
 ```
-AGP 9.3.0, Kotlin 2.4.20, Gradle 9.8.0, minSdk 29 (Android 10+).
+AGP 9.2.1, Kotlin 2.4.20, Gradle 9.8.0, minSdk 29 (Android 10+).
 
 ## Before release
 

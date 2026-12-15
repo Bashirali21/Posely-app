@@ -3,6 +3,8 @@ package com.posely.feature.home.presentation.home.components
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -14,9 +16,14 @@ import com.posely.feature.home.presentation.home.model.FeedFilter
 
 /** "For you / Women / Men / No face" chips above the feed. */
 @Composable
-internal fun FeedFilterRow(selected: FeedFilter, onSelect: (FeedFilter) -> Unit, modifier: Modifier = Modifier) {
+internal fun FeedFilterRow(
+    selected: FeedFilter,
+    onSelect: (FeedFilter) -> Unit,
+    contentPadding: PaddingValues,
+    modifier: Modifier = Modifier,
+) {
     Row(
-        modifier = modifier.horizontalScroll(rememberScrollState()),
+        modifier = modifier.horizontalScroll(rememberScrollState()).padding(contentPadding),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
     ) {
         FeedFilter.entries.forEach { filter ->

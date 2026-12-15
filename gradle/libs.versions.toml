@@ -4,7 +4,7 @@
 # the build environment: check them on the first Gradle sync.
 [versions]
 # ---- Build ----
-agp = "9.3.0"
+agp = "9.2.1"
 kotlin = "2.4.20"
 koin = "4.2.2"
 koin-plugin = "1.2.3"

@@ -47,7 +47,9 @@ fun HomeScreen(state: HomeUiState, onAction: (HomeUiAction) -> Unit) {
     val colors = Posely.colors
     val insets = WindowInsets.safeDrawing.asPaddingValues()
     val dir = LocalLayoutDirection.current
-    val side = 18.dp
+    val headerPadding = 18.dp
+    val poseMargin = 14.dp
+    val promoMargin = 18.dp
     Box(modifier = Modifier.fillMaxSize().background(colors.background)) {
         when {
             state.isLoading && state.categories.isEmpty() -> HomeLoading()
@@ -66,23 +68,31 @@ fun HomeScreen(state: HomeUiState, onAction: (HomeUiAction) -> Unit) {
                 // Pinned: the top bar, the categories and the For you filters. Only the feed below scrolls.
                 Column(
                     modifier = Modifier.padding(
-                        start = insets.calculateStartPadding(dir) + side,
-                        end = insets.calculateEndPadding(dir) + side,
+                        start = insets.calculateStartPadding(dir),
+                        end = insets.calculateEndPadding(dir),
                         top = insets.calculateTopPadding() + 12.dp,
                     ),
                     verticalArrangement = Arrangement.spacedBy(16.dp),
                 ) {
-                    HomeTopBar(
-                        isPremium = state.isPremium,
-                        onSettingsClick = { onAction(HomeUiAction.OnSettingsClick) },
-                        onMyPhotosClick = { onAction(HomeUiAction.OnMyPhotosClick) },
-                        onSavedClick = { onAction(HomeUiAction.OnSavedClick) },
-                        onProClick = { onAction(HomeUiAction.OnProClick) },
-                    )
-                    if (!state.isOnline) {
-                        StickerTag(text = stringResource(R.string.offline_banner), color = colors.surface, rotation = -1f)
+                    Column(
+                        modifier = Modifier.padding(horizontal = headerPadding),
+                        verticalArrangement = Arrangement.spacedBy(16.dp),
+                    ) {
+                        HomeTopBar(
+                            isPremium = state.isPremium,
+                            onSettingsClick = { onAction(HomeUiAction.OnSettingsClick) },
+                            onMyPhotosClick = { onAction(HomeUiAction.OnMyPhotosClick) },
+                            onSavedClick = { onAction(HomeUiAction.OnSavedClick) },
+                            onProClick = { onAction(HomeUiAction.OnProClick) },
+                        )
+                        if (!state.isOnline) {
+                            StickerTag(text = stringResource(R.string.offline_banner), color = colors.surface, rotation = -1f)
+                        }
                     }
-                    LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    LazyRow(
+                        contentPadding = PaddingValues(horizontal = headerPadding),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    ) {
                         items(state.categories, key = { it.id }) { category ->
                             CategoryBubble(
                                 category = category,
@@ -92,6 +102,7 @@ fun HomeScreen(state: HomeUiState, onAction: (HomeUiAction) -> Unit) {
                     }
                     FeedFilterRow(
                         selected = state.filter,
+                        contentPadding = PaddingValues(horizontal = headerPadding),
                         onSelect = { onAction(HomeUiAction.OnFilterClick(it)) },
                     )
                 }
@@ -99,18 +110,21 @@ fun HomeScreen(state: HomeUiState, onAction: (HomeUiAction) -> Unit) {
                     columns = StaggeredGridCells.Fixed(2),
                     modifier = Modifier.fillMaxSize(),
                     contentPadding = PaddingValues(
-                        start = insets.calculateStartPadding(dir) + side,
-                        end = insets.calculateEndPadding(dir) + side,
-                        top = 20.dp,
+                        start = insets.calculateStartPadding(dir) + poseMargin,
+                        end = insets.calculateEndPadding(dir) + poseMargin,
+                        top = 12.dp,
                         bottom = insets.calculateBottomPadding() + 100.dp,
                     ),
-                    horizontalArrangement = Arrangement.spacedBy(14.dp),
-                    verticalItemSpacing = 16.dp,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    verticalItemSpacing = 12.dp,
                 ) {
                     // First thing in the feed: what Templates is. It goes away once the user has opened Templates.
                     if (state.showTemplatePromo) {
                         item(span = StaggeredGridItemSpan.FullLine, key = "template_promo") {
-                            TemplatePromoCard(onTryClick = { onAction(HomeUiAction.OnTemplatePromoClick) })
+                            TemplatePromoCard(
+                                modifier = Modifier.padding(horizontal = promoMargin - poseMargin),
+                                onTryClick = { onAction(HomeUiAction.OnTemplatePromoClick) },
+                            )
                         }
                     }
                     items(state.feed, key = { it.key }) { pose ->
