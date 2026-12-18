@@ -17,71 +17,58 @@
   ul { padding-left: 22px; }
   li { margin: 6px 0; }
   a { color: var(--ink); text-underline-offset: 3px; }
-  table { width: 100%; border-collapse: collapse; font-size: 15px; }
-  th, td { text-align: left; vertical-align: top; padding: 9px 8px; border-bottom: 1.5px solid #d8d0f5; }
-  th { font-size: 13px; text-transform: uppercase; letter-spacing: .4px; color: var(--muted); }
-  @media (max-width: 560px) { h1 { font-size: 28px; } table, thead, tbody, tr, th, td { display: block; } thead { display: none; } td { border: 0; padding: 2px 0; } tr { padding: 10px 0; border-bottom: 1.5px solid #d8d0f5; } }
+  a { overflow-wrap:anywhere; }
+  @media (max-width:560px) { h1 { font-size:28px; } }
 </style>
 </head>
 <body>
 <main>
 <h1>Posely Privacy Policy</h1>
-<p class="meta">Effective date: 29 November 2026</p>
+<p class="meta">Android package com.posely.posecamera · Last updated December 15, 2026</p>
+<p>This policy explains how we, the developer of the Posely Android app, handle information when you use the camera, browse poses or create AI portraits. You can use Posely without an account. For privacy questions or deletion requests, email <a href="mailto:playconsole706@gmail.com">playconsole706@gmail.com</a>.</p>
 
-<p>Posely ("we", "us") is a camera app that shows photo poses with a see-through guide on your camera, and lets you put yourself into ready-made scenes with AI ("AI Templates"). This policy explains what information the app handles, why, and the choices you have. Contact: <a href="mailto:alibalti439@gmail.com">alibalti439@gmail.com</a>.</p>
+<div class="card"><strong>Where your photos go</strong>
+<p>Using the camera guide keeps your shots on your device. If you choose AI Templates and start generation, Posely sends the selected image and your instructions to Runware for processing. You can use the camera without using AI Templates.</p></div>
 
-<div class="card"><strong>The short version.</strong> Photos you take with the camera stay on your phone. Photos you choose for AI Templates are sent to an AI service to make your image. We do not keep them. We do not ask you to create an account, and we do not collect your name, email, contacts or location.</div>
+<h2>Camera, gallery and local storage</h2>
+<p>Posely uses camera permission to show a live preview and take pictures. The pose outline is a visual guide. It does not identify you or score your movements. Posely keeps unsaved shots in a temporary app folder. Saving or discarding a shot removes the temporary capture. The app also checks for abandoned captures older than an hour during cleanup.</p>
+<p>Saved pictures appear in your gallery and My photos. On Android 8 and 9, Posely requests storage permission to save pictures. For AI Templates, the Android photo picker gives Posely access to the image you select without requiring access to your whole gallery.</p>
+<p>Posely stores preferences, saved pose references, photo records, usage limits and feature choices on your device. Android backup and gallery sync may copy eligible data to your backup provider depending on your settings. If you share a photo, the receiving app handles it under its own policy.</p>
 
-<h2>1. Information the app handles</h2>
-<table>
-<thead><tr><th>What</th><th>Why</th><th>Where it goes</th></tr></thead>
-<tbody>
-<tr><td><strong>Camera photos</strong> (when you take a pose photo)</td><td>To show your photo and let you save it</td><td>Stays on your phone. If you tap Save, it is stored in your gallery (Pictures/Posely) and in My photos. On Android 8 and 9 the app first asks for permission to save to your phone's storage, used only to write that photo; it does not read your other files.</td></tr>
-<tr><td><strong>A photo you pick for AI Templates</strong>, and the short text you may type to change the result</td><td>To create your AI image</td><td>Sent over an encrypted connection to our AI service provider, Runware, which creates the image and returns it. We do not store it. How Runware handles it is described in Runware's own privacy policy. See section 2.</td></tr>
-<tr><td><strong>App activity and device information</strong> (screens opened, buttons tapped, app version, device model, language, approximate region, app instance identifier)</td><td>To understand how the app is used and to improve it</td><td>Google Firebase Analytics. No photos are included.</td></tr>
-<tr><td><strong>Advertising information</strong> (advertising ID, IP address, device information), if the app shows ads</td><td>To show ads and measure them</td><td>Google AdMob. Where the law requires it, we ask for your consent first (see section 4).</td></tr>
-<tr><td><strong>Purchase status</strong>, if the app offers a subscription</td><td>To unlock Pro features if you subscribe</td><td>Google Play Billing. Google handles your payment; we never see your card details.</td></tr>
-<tr><td><strong>Settings on your phone</strong> (language, who you want poses for, saved poses, whether you accepted the AI note)</td><td>To make the app work the way you set it</td><td>Stays on your phone.</td></tr>
-<tr><td><strong>App settings from our server</strong></td><td>To update the pose and template lists without an app update</td><td>Firebase Remote Config. The app downloads settings. Like other Firebase services, it uses an app instance identifier for this.</td></tr>
-</tbody></table>
+<h2>Optional AI portraits</h2>
+<p>Before your first generation, Posely asks you to agree to AI processing. When you request a portrait, the app checks the input on your device. If it passes, the app sends the selected photo or sample, any scene reference, template instructions and any changes you type to Runware over HTTPS. Runware receives network details such as your IP address and may use model providers to process the request. The image may include your face and other visible personal details.</p>
+<p>Automated safety checks may block inputs or results. Posely receives the generated image directly in the app. The developer does not maintain a separate online gallery of your uploads or results. Processing by Runware and its providers may involve separate retention for service delivery, safety or legal purposes. Retention depends on the model and service settings. See <a href="https://runware.ai/privacy">Runware’s privacy policy</a> and <a href="https://runware.ai/docs/models-api/zero-data-retention">retention information</a>.</p>
+<p>Only use images of yourself or consenting adults. Do not upload pictures of children or include sensitive details in instructions. Reporting a result hides it and logs the reason you select as an analytics event. That report does not attach the photo or prompt.</p>
 
-<h2>2. AI Templates</h2>
+<h2>App operation and analytics</h2>
 <ul>
-<li>You choose one photo with Android's photo picker. The app does not need access to the rest of your gallery.</li>
-<li>Before your first use, the app tells you that your photo is sent to an AI service and asks you to agree.</li>
-<li>Your photo and the scene you picked are sent to Runware to generate the image. Runware's own privacy policy applies to its processing. We do not use your photos to train AI models.</li>
-<li>The finished image is shown to you on your phone. It is saved only if you tap Save or Share.</li>
-<li>Results are made by AI and may look different from real life or from the original photo. Images are marked "AI generated" in the app.</li>
-<li><strong>Safety.</strong> Photos and results are checked automatically for unsafe content, including sexual content and content involving minors. A photo or result that fails the check is refused or not shown. Please only use photos of yourself, or of people who agreed, and never photos of children. Do not use the feature to mislead others or to impersonate someone.</li>
-<li><strong>Report.</strong> Under every result there is a Report button. Tapping it hides the image and records the reason you chose (for example "sexual content") as an anonymous app event. We use reports to improve safety.</li>
+<li><strong>Content delivery.</strong> Posely requests pose guides, previews and template assets from hosting services including Cloudflare. These services receive the requested file address, IP address and request details to deliver content and protect the service. Some assets are cached on your device.</li>
+<li><strong>Configuration.</strong> Google Firebase Remote Config uses installation and app information to deliver catalog updates, feature settings and availability.</li>
+<li><strong>Analytics.</strong> Google Firebase Analytics processes app interactions, session information, app and device identifiers, device model, operating system, language and approximate region to help us measure use and improve features. Posely’s analytics events do not include your photos or prompt text. Posely does not request GPS access.</li>
 </ul>
+<p>See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a> and <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a>.</p>
 
-<h2>3. How we use information</h2>
-<p>To run the app; to create AI images you ask for; to keep the service safe and prevent misuse; and to measure and improve the app; to show ads if the app contains ads; and to process purchases if the app offers Pro. We do not sell your personal information.</p>
+<h2>Ads, purchases and support</h2>
+<p>When ads are enabled, Google AdMob may process your IP address, approximate location, advertising and device identifiers, ad interactions and diagnostic information to deliver and measure ads and prevent fraud. Posely uses Google’s consent tools where applicable. You can manage advertising preferences through Android’s ads settings and your Google account. See <a href="https://policies.google.com/technologies/ads">how Google uses information for advertising</a>.</p>
+<p>If you purchase Pro, Google Play handles payment. Posely uses purchase status and transaction identifiers to verify or restore access. We do not receive your payment card number. Manage subscriptions in Google Play. Uninstalling the app does not cancel a subscription.</p>
+<p>If you email us, we receive your address, message and any attachments. We use them to respond and resolve your request. We keep correspondence as needed for follow-up, dispute resolution or legal obligations.</p>
 
-<h2>4. Ads and Pro (the app may contain them)</h2>
-<p>Posely may contain ads from Google AdMob, including an optional rewarded video that unlocks a pose, and may offer an optional paid subscription ("Posely Pro") through Google Play. Whether they are on can change between versions. Where ads are shown in the European Economic Area, the United Kingdom and other places where it is required, the app shows Google's consent form first. You can change your ad choices there, reset your advertising ID in Android Settings &rsaquo; Google &rsaquo; Ads, or turn off personalised ads in your Google account.</p>
+<h2>Sharing, security and retention</h2>
+<p>We do not sell your personal information. We use the service providers described above and may disclose information when required by law or to protect users. Providers may process information outside your country. Posely uses encrypted connections for network transfers. No storage or transmission method is completely secure.</p>
+<p>Local settings and cached files remain until removed, replaced, cleared or uninstalled. Saved gallery pictures remain until you delete them. Analytics records follow the retention settings of our Firebase project. Google and other providers retain service, billing, security and advertising records under their applicable policies and legal obligations. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
 
-<h2>5. Who we share information with</h2>
-<p>Only service providers that help us run the app, under their own terms: Google (Firebase, AdMob, Google Play) and Runware (AI image creation). We may also disclose information if the law requires it or to protect people's safety.</p>
-
-<h2>6. Storage, security and transfers</h2>
-<p>Data is sent over encrypted connections. Our providers may process information in countries other than yours, including the United States. We do not keep your AI photos or results. Analytics data is kept by Google according to the retention settings we choose in Firebase.</p>
-
-<h2>7. Your choices and rights</h2>
+<h2>Your choices and deletion requests</h2>
 <ul>
-<li>Delete your photos at any time from My photos or your gallery. Uninstalling the app removes its settings from your phone. Photos you saved to your gallery stay there until you delete them.</li>
-<li>Depending on where you live (for example the EEA, the UK or California), you may have the right to access, correct or delete your personal information, or to object to certain processing. Because we do not collect your name or email, most data cannot be tied to you; contact us at the address above and we will help as far as we can.</li>
+<li>Revoke camera access in Android settings. Skip AI Templates to avoid sending a photo for generation.</li>
+<li>Delete saved pictures from My photos or your gallery. Check your gallery trash, shared copies and cloud backups separately.</li>
+<li>Clear Posely’s app storage or uninstall it to remove local app data. This does not erase information already processed by providers.</li>
+<li>To request access, correction, deletion or a restriction on processing, email <a href="mailto:playconsole706@gmail.com">playconsole706@gmail.com</a> with the feature and approximate date involved. Do not send the original photo. We may need to verify the request. Without a user account, we may be unable to associate some records with you.</li>
 </ul>
+<p>Depending on where you live, you may also object to processing, withdraw consent or complain to a local data protection authority.</p>
 
-<h2>8. Children</h2>
-<p>Posely is not directed to children under 13 (or the higher age required in your country). We do not knowingly collect information from children. Please do not upload photos of children to AI Templates. If you believe a child has used the app, contact us and we will help.</p>
-
-<h2>9. Changes</h2>
-<p>If we change this policy we will update the date above and, for important changes, tell you in the app.</p>
-
-<h2>10. Contact</h2>
-<p>Questions or requests: <a href="mailto:alibalti439@gmail.com">alibalti439@gmail.com</a></p>
+<h2>Children and policy updates</h2>
+<p>Posely is intended for people aged 13 and older, subject to higher local age requirements. If you believe a child has provided personal information, contact us so we can investigate and address it.</p>
+<p>We will publish changes on this page and update the date above. We will provide additional notice or request consent where required.</p>
 </main>
 </body>
 </html>

@@ -17,7 +17,7 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.posely.app"
+        applicationId = "com.posely.posecamera"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
